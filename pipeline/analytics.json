@@ -1,55 +1,11 @@
 {
- "generated": "2026-11-28T10:13:58+00:00",
+ "generated": "2026-11-29T10:12:13+00:00",
  "followers": {
   "tiktok": 20,
-  "instagram": 18
+  "instagram": 19
  },
  "channel_median_tiktok_views": 283.0,
  "series": {
-  "Zelda": {
-   "posts": 6,
-   "median_views": 336,
-   "mean_views": 395,
-   "engagement_per_view": 0.0489,
-   "avg_watch_s": 10.5,
-   "follows": 2,
-   "ig_median_views": 1200,
-   "yt_posts": 4,
-   "yt_median_views": 2
-  },
-  "Other": {
-   "posts": 16,
-   "median_views": 104,
-   "mean_views": 120,
-   "engagement_per_view": 0.0753,
-   "avg_watch_s": 7.7,
-   "follows": 3,
-   "ig_median_views": 247,
-   "yt_posts": 11,
-   "yt_median_views": 1
-  },
-  "Resident Evil": {
-   "posts": 3,
-   "median_views": 382,
-   "mean_views": 363,
-   "engagement_per_view": 0.071,
-   "avg_watch_s": 9.4,
-   "follows": 0,
-   "ig_median_views": 1187,
-   "yt_posts": 5,
-   "yt_median_views": 2
-  },
-  "Fire Emblem": {
-   "posts": 4,
-   "median_views": 369,
-   "mean_views": 419,
-   "engagement_per_view": 0.0326,
-   "avg_watch_s": 11.6,
-   "follows": 0,
-   "ig_median_views": 997,
-   "yt_posts": 4,
-   "yt_median_views": 1
-  },
   "WoW": {
    "posts": 15,
    "median_views": 329,
@@ -61,11 +17,55 @@
    "yt_posts": 11,
    "yt_median_views": 2
   },
+  "Other": {
+   "posts": 16,
+   "median_views": 104,
+   "mean_views": 120,
+   "engagement_per_view": 0.0757,
+   "avg_watch_s": 7.7,
+   "follows": 3,
+   "ig_median_views": 252,
+   "yt_posts": 11,
+   "yt_median_views": 1
+  },
+  "Resident Evil": {
+   "posts": 3,
+   "median_views": 382,
+   "mean_views": 363,
+   "engagement_per_view": 0.071,
+   "avg_watch_s": 9.4,
+   "follows": 0,
+   "ig_median_views": 1178,
+   "yt_posts": 5,
+   "yt_median_views": 2
+  },
+  "Zelda": {
+   "posts": 6,
+   "median_views": 336,
+   "mean_views": 395,
+   "engagement_per_view": 0.0489,
+   "avg_watch_s": 10.5,
+   "follows": 2,
+   "ig_median_views": 1200,
+   "yt_posts": 4,
+   "yt_median_views": 2
+  },
+  "Fire Emblem": {
+   "posts": 4,
+   "median_views": 369,
+   "mean_views": 420,
+   "engagement_per_view": 0.0325,
+   "avg_watch_s": 11.7,
+   "follows": 0,
+   "ig_median_views": 997,
+   "yt_posts": 4,
+   "yt_median_views": 1
+  },
   "Final Fantasy": {
    "posts": 8,
-   "median_views": 322,
+   "median_views": 323,
    "mean_views": 334,
-   "engagement_per_view": 0.0532,
+   "engagement_per_view": 0.0537,
    "avg_watch_s": 12.4,
    "follows": 1,
    "ig_median_views": 1209,
@@ -74,9 +74,9 @@
   },
   "Kingdom Hearts": {
    "posts": 4,
-   "median_views": 310,
-   "mean_views": 269,
-   "engagement_per_view": 0.0473,
+   "median_views": 311,
+   "mean_views": 270,
+   "engagement_per_view": 0.0481,
    "avg_watch_s": 10.9,
    "follows": 0,
    "ig_median_views": 152,
@@ -85,9 +85,9 @@
   },
   "OSRS": {
    "posts": 6,
-   "median_views": 311,
-   "mean_views": 510,
-   "engagement_per_view": 0.0454,
+   "median_views": 312,
+   "mean_views": 511,
+   "engagement_per_view": 0.0455,
    "avg_watch_s": 15.8,
    "follows": 3,
    "ig_median_views": 1228,
@@ -97,44 +97,92 @@
  },
  "weights": {
   "WoW": 2.92,
-  "OSRS": 2.67,
-  "Final Fantasy": 2.57,
-  "Kingdom Hearts": 2.31,
+  "OSRS": 2.68,
+  "Final Fantasy": 2.58,
+  "Kingdom Hearts": 2.33,
   "Zelda": 2.49,
-  "Fire Emblem": 2.68,
+  "Fire Emblem": 2.69,
   "Resident Evil": 2.93
  },
  "share": {
   "WoW": 0.157,
   "OSRS": 0.144,
-  "Final Fantasy": 0.138,
-  "Kingdom Hearts": 0.124,
+  "Final Fantasy": 0.139,
+  "Kingdom Hearts": 0.125,
   "Zelda": 0.134,
   "Fire Emblem": 0.144,
-  "Resident Evil": 0.158
+  "Resident Evil": 0.157
  },
  "lessons": [
-  "Series ranked by weight: Resident Evil 16%, WoW 16%, OSRS 14%, Fire Emblem 14%, Final Fantasy 14%, Zelda 13%, Kingdom Hearts 12%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1038v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 997v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
+  "Series ranked by weight: WoW 16%, Resident Evil 16%, OSRS 14%, Fire Emblem 14%, Final Fantasy 14%, Zelda 13%, Kingdom Hearts 12%",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1038v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 999v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
   "Weakest hooks: 32v  | 23v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 9% Nearly 450,000 people voted to bring a 2007 backup | 8% In October 2008 Blizzard turned Stormwind into a z | 7% He never beat the raid but Blizzard made him an ac"
  ],
  "posts": [
+  {
+   "post_id": "6b0b95709a35f04c3bd65dd9",
+   "platform": "instagram",
+   "series": "WoW",
+   "published": "2026-11-29",
+   "hook": "In June 2014 a pandaren named Doubleagent hit WoW's level cap after more than 170 days of ",
+   "views": 1360,
+   "likes": 11,
+   "comments": 0,
+   "shares": 29,
+   "saves": 2,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 27001,
+   "engagement_rate": 3.09
+  },
+  {
+   "post_id": "6b0b5a674230581ad2fb1d2f",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-11-28",
+   "hook": "On March 31, 2014 Google Maps hid wild Pok\u00e9mon across its real map as a prank. The enginee",
+   "views": 1249,
+   "likes": 18,
+   "comments": 0,
+   "shares": 3,
+   "saves": 3,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 17259,
+   "engagement_rate": 1.92
+  },
+  {
+   "post_id": "6b0b1f60cce037db267ea0d8",
+   "platform": "instagram",
+   "series": "Resident Evil",
+   "published": "2026-11-28",
+   "hook": "Shinji Mikami pictured the original Resident Evil in first person, then a 1992 PC game cal",
+   "views": 392,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10097,
+   "engagement_rate": 0.51
+  },
   {
    "post_id": "6b0a35e4554471919a7b68eb",
    "platform": "instagram",
    "series": "Zelda",
    "published": "2026-11-28",
    "hook": "In March 2017 Breath of the Wild sold 925,000 copies on Switch in the US while the Switch ",
-   "views": 1095,
-   "likes": 14,
+   "views": 1196,
+   "likes": 16,
    "comments": 0,
-   "shares": 0,
+   "shares": 2,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13441,
-   "engagement_rate": 1.55
+   "avg_watch_ms": 14477,
+   "engagement_rate": 1.76
   },
   {
    "post_id": "6b09fbde5d709fe8691982e8",
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-11-27",
    "hook": "In 2014 Team Cherry asked Kickstarter for 35,000 Australian dollars to make Hollow Knight,",
-   "views": 330,
-   "likes": 6,
+   "views": 556,
+   "likes": 8,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12366,
-   "engagement_rate": 2.12
+   "avg_watch_ms": 19432,
+   "engagement_rate": 1.62
   },
   {
    "post_id": "6b09c2cae68fa3f4691a39b4",
@@ -158,15 +206,15 @@
    "series": "Resident Evil",
    "published": "2026-11-27",
    "hook": "In 2000 Capcom showed Resident Evil Zero running on a Nintendo 64 cartridge, then the cart",
-   "views": 769,
-   "likes": 6,
+   "views": 1137,
+   "likes": 10,
    "comments": 0,
    "shares": 0,
-   "saves": 0,
+   "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15324,
-   "engagement_rate": 0.78
+   "avg_watch_ms": 13927,
+   "engagement_rate": 0.97
   },
   {
    "post_id": "6b091e2d82d49d15a12c0bc9",
@@ -174,15 +222,15 @@
    "series": "Fire Emblem",
    "published": "2026-11-27",
    "hook": "#fireemblem ",
-   "views": 131,
+   "views": 135,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0072,
-   "avg_watch_ms": 13930,
-   "engagement_rate": 0.76
+   "completion": 0.0069,
+   "avg_watch_ms": 14000,
+   "engagement_rate": 0.8
   },
   {
    "post_id": "6b08e3b0b15f2d37f51aaf2f",
@@ -190,15 +238,15 @@
    "series": "Fire Emblem",
    "published": "2026-11-27",
    "hook": "In January 2017 Lyn, from the 2003 Game Boy Advance Fire Emblem, beat every newer hero wit",
-   "views": 1187,
+   "views": 1195,
    "likes": 19,
    "comments": 0,
    "shares": 2,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 18780,
-   "engagement_rate": 2.19
+   "avg_watch_ms": 18812,
+   "engagement_rate": 2.18
   },
   {
    "post_id": "6b08ac2f2885ddaac750c0d2",
@@ -206,14 +254,14 @@
    "series": "Other",
    "published": "2026-11-26",
    "hook": "On April 27, 2006 Nintendo dropped the name Revolution and announced the Wii, and the inte",
-   "views": 1194,
+   "views": 1195,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11322,
+   "avg_watch_ms": 11320,
    "engagement_rate": 0.5
   },
   {
@@ -230,7 +278,7 @@
    "follows": 0,
    "completion": 0.0926,
    "avg_watch_ms": 23320,
-   "engagement_rate": 3.81
+   "engagement_rate": 2.74
   },
   {
    "post_id": "6b0874fabdb951d0e3a9467a",
@@ -286,15 +334,15 @@
    "series": "Other",
    "published": "2026-11-25",
    "hook": "",
-   "views": 60,
-   "likes": 3,
+   "views": 61,
+   "likes": 4,
    "comments": 0,
    "shares": 6,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0143,
-   "avg_watch_ms": 4030,
-   "engagement_rate": 15
+   "completion": 0.0141,
+   "avg_watch_ms": 4810,
+   "engagement_rate": 16.67
   },
   {
    "post_id": "6b074feeb5feb9b3f87d7334",
@@ -366,14 +414,14 @@
    "series": "Other",
    "published": "2026-11-24",
    "hook": "#pokemon #pokemoncards #deltareign #tcg",
-   "views": 84,
+   "views": 85,
    "likes": 4,
    "comments": 1,
    "shares": 6,
    "saves": 0,
    "follows": 1,
-   "completion": 0.0215,
-   "avg_watch_ms": 7510,
+   "completion": 0.0213,
+   "avg_watch_ms": 7440,
    "engagement_rate": 13.1
   },
   {
@@ -398,14 +446,14 @@
    "series": "WoW",
    "published": "2026-11-24",
    "hook": "On May 11, 2005 a guild called Pals for Life uploaded a WoW raid clip where Leeroy Jenkins",
-   "views": 1299,
+   "views": 1300,
    "likes": 18,
    "comments": 0,
    "shares": 4,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 28788,
+   "avg_watch_ms": 28781,
    "engagement_rate": 2
   },
   {
@@ -452,8 +500,8 @@
    "shares": 3,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0072,
-   "avg_watch_ms": 4480,
+   "completion": 0.0071,
+   "avg_watch_ms": 4400,
    "engagement_rate": 4.39
   },
   {
@@ -1614,7 +1662,7 @@
    "series": "OSRS",
    "published": "2026-11-01",
    "hook": "On October 25, 2011 Jagex flipped on a new bot detector, banned about 1.5 million RuneScap",
-   "views": 317,
+   "views": 320,
    "likes": 9,
    "comments": 0,
    "shares": 0,
@@ -1630,14 +1678,14 @@
    "series": "OSRS",
    "published": "2026-10-31",
    "hook": "On October 25, 2011 Jagex flipped on a new bot detector, banned about 1.5 million RuneScap",
-   "views": 1179,
+   "views": 1180,
    "likes": 2,
    "comments": 3,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17409,
+   "avg_watch_ms": 17455,
    "engagement_rate": 0.42
   },
   {
@@ -1774,15 +1822,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 997,
+   "views": 999,
    "likes": 14,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0803,
-   "avg_watch_ms": 23890,
-   "engagement_rate": 1.72
+   "completion": 0.0798,
+   "avg_watch_ms": 24080,
+   "engagement_rate": 1.71
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -2036,9 +2084,9 @@
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0322,
-   "avg_watch_ms": 15010,
-   "engagement_rate": 4.26
+   "completion": 0.0321,
+   "avg_watch_ms": 14980,
+   "engagement_rate": 4.25
   },
   {
    "post_id": "6ae12f096b03cf2a37fe7dda",
@@ -2446,15 +2494,15 @@
    "series": "Final Fantasy",
    "published": "2026-10-23",
    "hook": "Square spent 137 million dollars on The Spirits Within in 2001 and it made back about 85 m",
-   "views": 487,
+   "views": 488,
    "likes": 17,
    "comments": 4,
    "shares": 0,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0694,
-   "avg_watch_ms": 19360,
-   "engagement_rate": 5.77
+   "completion": 0.0692,
+   "avg_watch_ms": 19320,
+   "engagement_rate": 5.76
   },
   {
    "post_id": "6adbcc2592a56f607a3bebbc",
@@ -2484,8 +2532,8 @@
    "shares": 1,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0563,
-   "avg_watch_ms": 16290,
+   "completion": 0.0561,
+   "avg_watch_ms": 16240,
    "engagement_rate": 1.84
   },
   {
@@ -2910,15 +2958,15 @@
    "series": "Kingdom Hearts",
    "published": "2026-09-12",
    "hook": "The Keyblade exists because Disney said no to a chainsaw. Would you have played chainsaw S",
-   "views": 334,
-   "likes": 7,
+   "views": 336,
+   "likes": 8,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0383,
-   "avg_watch_ms": 7210,
-   "engagement_rate": 2.36
+   "completion": 0.0381,
+   "avg_watch_ms": 7170,
+   "engagement_rate": 2.68
   },
   {
    "post_id": "6ad6115ec15addba9ff16097",
@@ -3118,15 +3166,15 @@
    "series": "Final Fantasy",
    "published": "2026-09-08",
    "hook": "It was supposed to be Square's last game. Instead it became one of the biggest franchises ",
-   "views": 267,
-   "likes": 6,
+   "views": 268,
+   "likes": 7,
    "comments": 0,
    "shares": 1,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0147,
-   "avg_watch_ms": 5460,
-   "engagement_rate": 2.81
+   "completion": 0.0146,
+   "avg_watch_ms": 5450,
+   "engagement_rate": 3.2
   },
   {
    "post_id": "6ad6114dc15addba9ff16085",
@@ -3182,15 +3230,15 @@
    "series": "OSRS",
    "published": "2026-09-06",
    "hook": "June 6, 2006. One party, one bug, and Falador turned into a warzone. Were you online for i",
-   "views": 846,
-   "likes": 28,
+   "views": 847,
+   "likes": 29,
    "comments": 1,
    "shares": 2,
    "saves": 3,
    "follows": 0,
    "completion": 0.0622,
    "avg_watch_ms": 10740,
-   "engagement_rate": 4.69
+   "engagement_rate": 4.83
   },
   {
    "post_id": "6ad6114dc15addba9ff16081",
@@ -3204,8 +3252,8 @@
    "shares": 0,
    "saves": 4,
    "follows": 3,
-   "completion": 0.0726,
-   "avg_watch_ms": 11080,
+   "completion": 0.0725,
+   "avg_watch_ms": 11070,
    "engagement_rate": 6.61
   },
   {
@@ -3214,7 +3262,7 @@
    "series": "WoW",
    "published": "2026-09-05",
    "hook": "WoW had a real pandemic in 2005 and it ended up in a medical journal. Did you play during ",
-   "views": 259,
+   "views": 260,
    "likes": 8,
    "comments": 1,
    "shares": 2,
