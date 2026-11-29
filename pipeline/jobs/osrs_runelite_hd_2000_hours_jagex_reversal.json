@@ -1,0 +1,21 @@
+{
+ "slug": "osrs_runelite_hd_2000_hours_jagex_reversal",
+ "series": "OLD SCHOOL RUNESCAPE",
+ "accent": "#e07a1f",
+ "deep": "#2b1606",
+ "voice": "leigh",
+ "footage": "league_1.mp4",
+ "footage_offset": 22,
+ "title": "A Fan Spent 2,000 Hours Giving RuneScape HD. Jagex Nearly Killed It",
+ "hook": "One developer spent 2,000 hours over two years building free HD graphics for Old School RuneScape, and Jagex pulled the plug hours before launch. Two days of protests in Falador changed that. Would you have joined the sit-in?",
+ "hashtags": "#osrs #gaminghistory #runescape #runelite #jagex",
+ "sources": [
+  "https://www.pcgamer.com/runelite-hd-shut-down/",
+  "https://kotaku.com/huge-runescape-mod-shut-down-just-hours-before-release-1847633064",
+  "https://kotaku.com/runescape-fans-stage-protests-jagex-reverses-controver-1847640169",
+  "https://www.pcgamer.com/Runelite-HD-Jagex-reverses-decision",
+  "https://www.nme.com/news/gaming-news/runescape-community-launches-protests-after-jagex-shuts-down-fan-plugin-days-before-launch-3040235",
+  "https://techraptor.net/gaming/news/jagex-will-allow-117scapes-runelite-hd-plugin-to-launch"
+ ],
+ "script": "Did you know one RuneScape fan spent two thousand hours building HD graphics for Old School, and Jagex nearly killed it right before launch? The developer behind it is a modder who goes by the name One Seventeen. Over two years he built a free plugin for RuneLite, the open source client Jagex already allowed. It redrew the whole game in high definition. Jagex had given RuneLite itself its blessing years earlier. The plugin was finished and set to go live on the sixth of September, twenty twenty one. Hours before launch, Jagex asked him to stop, saying it was exploring an HD version of its own. He offered to take his plugin down the day Jagex shipped theirs. He said they declined outright. Players did not take it well. Crowds gathered in Falador and Varrock for sit in protests, and the story spread across gaming news sites. Two days later Jagex reversed course. It said it had heard the feedback and would act on it. It also agreed to offer his plugin as a bridge until its own version was ready. The plugin launched for free on September thirteenth, exactly one week late. Have you played Old School in HD? Follow for more gaming history."
+}
