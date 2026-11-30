@@ -1,9 +1,9 @@
 {
- "fetched": "2026-11-26T10:20:39+00:00",
+ "fetched": "2026-11-30T10:12:25+00:00",
  "channel_id": "UCvqNyI3jmHN1doZ2xCeEsIg",
  "range": {
-  "startDate": "2026-10-29",
-  "endDate": "2026-11-26"
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-30"
  },
  "columns": [
   "video",
@@ -20,12 +20,24 @@
  "rows": [
   [
    "UTT2g1MzyjE",
-   22,
-   7,
+   20,
+   6,
    2,
-   16.77,
+   19.53,
+   14,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "YcpGnBdRgbk",
    12,
    1,
+   0,
+   34.14,
+   23,
+   0,
    0,
    0,
    0
@@ -37,18 +49,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "YcpGnBdRgbk",
-   11,
-   1,
-   0,
-   34.14,
-   23,
    0,
    0,
    0,
@@ -80,23 +80,11 @@
   ],
   [
    "1L1OZAS5D8Y",
-   7,
-   7,
-   3,
-   44.34,
-   29,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "4ImqfL7pOWY",
    6,
-   3,
-   1,
-   58.86,
-   38,
+   6,
+   2,
+   37.58,
+   25,
    0,
    0,
    0,
@@ -115,12 +103,12 @@
    0
   ],
   [
-   "ZQW_BegNOfc",
+   "FaSCcnH5Kpk",
    6,
-   2,
    0,
-   4.32,
-   2,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -133,6 +121,54 @@
    4,
    405.44,
    275,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "1Esuk5HlWZY",
+   5,
+   2,
+   0,
+   19.36,
+   14,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "73-Zy6NzoMM",
+   5,
+   1,
+   1,
+   94.27,
+   65,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   "FazZgzihB18",
+   5,
+   3,
+   1,
+   28.51,
+   19,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "KY8opUM5PNI",
+   5,
+   2,
+   1,
+   56.720000000000006,
+   38,
    0,
    0,
    0,
@@ -175,7 +211,7 @@
    0
   ],
   [
-   "FaSCcnH5Kpk",
+   "M0pJP7Vlbs0",
    4,
    0,
    0,
@@ -187,36 +223,36 @@
    0
   ],
   [
-   "KY8opUM5PNI",
+   "R0g1KPZj-o8",
    4,
-   2,
    1,
-   56.720000000000006,
-   38,
    0,
-   0,
-   0,
-   0
-  ],
-  [
-   "TcrTJdjNUFU",
-   4,
+   2.03,
    1,
    0,
    0,
    0,
+   0
+  ],
+  [
+   "ZQW_BegNOfc",
+   4,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
    0
   ],
   [
-   "1Esuk5HlWZY",
+   "4ImqfL7pOWY",
    3,
+   1,
    0,
-   0,
-   0,
-   0,
+   70.91,
+   46,
    0,
    0,
    0,
@@ -235,12 +271,12 @@
    0
   ],
   [
-   "AHtgorMJeZs",
+   "BGrl0016XJQ",
    3,
    1,
    0,
-   17.88,
-   12,
+   8.98,
+   6,
    0,
    0,
    0,
@@ -259,24 +295,24 @@
    0
   ],
   [
-   "R0g1KPZj-o8",
+   "TcrTJdjNUFU",
    3,
    1,
    0,
-   2.03,
-   1,
+   0,
+   0,
    0,
    0,
    0,
    0
   ],
   [
-   "S3Xxu5OkhqM",
+   "Uc95cfqNGJs",
    3,
    1,
-   0,
-   53.290000000000006,
-   41,
+   1,
+   89.79,
+   62,
    0,
    0,
    0,
@@ -301,6 +337,18 @@
    1,
    60,
    44,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "afvup1ZqXfk",
+   3,
+   2,
+   1,
+   56.21000000000001,
+   41,
    0,
    0,
    0,
@@ -343,12 +391,24 @@
    0
   ],
   [
-   "uMdcu5MMO14",
-   3,
+   "6z9vkWIGnXg",
+   2,
    1,
    1,
-   99.67,
-   66,
+   88.91,
+   56,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "AHtgorMJeZs",
+   2,
+   1,
+   0,
+   17.88,
+   12,
    0,
    0,
    0,
@@ -391,18 +451,6 @@
    0
   ],
   [
-   "Uc95cfqNGJs",
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "_hWVdF8y4Uw",
    2,
    1,
@@ -415,12 +463,12 @@
    0
   ],
   [
-   "afvup1ZqXfk",
-   2,
+   "bAfbXr3hhQk",
    2,
    1,
-   56.21000000000001,
-   41,
+   2,
+   198.24,
+   134,
    0,
    0,
    0,
@@ -451,30 +499,6 @@
    0
   ],
   [
-   "grmT56Ip1NU",
-   2,
-   2,
-   0,
-   39.62,
-   27,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "lGP-qI6n2MQ",
-   2,
-   2,
-   1,
-   76.1,
-   51,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "1B_Xb_438Dc",
    1,
    1,
@@ -487,19 +511,19 @@
    0
   ],
   [
-   "92M5jIeSLXQ",
+   "89x5Ri2pbDE",
+   1,
    1,
    0,
-   0,
-   0,
-   0,
+   9.22,
+   6,
    0,
    0,
    0,
    0
   ],
   [
-   "BGrl0016XJQ",
+   "92M5jIeSLXQ",
    1,
    0,
    0,
@@ -547,30 +571,6 @@
    0
   ],
   [
-   "FazZgzihB18",
-   1,
-   1,
-   0,
-   13.970000000000002,
-   9,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "HwjJKlQ7MZ4",
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "J-0jpFtwVq8",
    1,
    0,
@@ -583,7 +583,7 @@
    0
   ],
   [
-   "SllKel9r6Sc",
+   "NxZgTpoU_jE",
    1,
    0,
    0,
@@ -595,24 +595,24 @@
    0
   ],
   [
-   "TXNJdqnsW5s",
+   "O7vRIR-A2sI",
    1,
    1,
    0,
-   2.79,
-   1,
+   59.61,
+   39,
    0,
    0,
    0,
    0
   ],
   [
-   "X_tYLaSPVyo",
-   1,
+   "S3Xxu5OkhqM",
    1,
    0,
-   16.9,
-   12,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -929,6 +929,41 @@
    "title": "RE4's Director Said He'd Cut Off His Head If It Hit PS2",
    "hashtags": "#residentevil #gaminghistory #re4 #gamecube #shinjimikami",
    "published": "2026-11-05"
+  },
+  "73-Zy6NzoMM": {
+   "title": "A Fan Corrected Blizzard's Lore and Got Put Into WoW",
+   "hashtags": "#wow #gaminghistory #blizzcon #redshirtguy #warcraftlore",
+   "published": "2026-11-18"
+  },
+  "O7vRIR-A2sI": {
+   "title": "WoW Launched 22 Years Ago Today With No Battlegrounds",
+   "hashtags": "#wow #gaminghistory #tarrenmill #worldofwarcraft #pvp",
+   "published": "2026-11-23"
+  },
+  "M0pJP7Vlbs0": {
+   "title": "WoW's Most Famous Video, Leeroy Jenkins, Was Staged",
+   "hashtags": "#wow #gaminghistory #leeroyjenkins #worldofwarcraft #hearthstone",
+   "published": "2026-11-24"
+  },
+  "6z9vkWIGnXg": {
+   "title": "Blizzard Tried to Put Real Names on WoW's Forums. It Lasted 3 Days",
+   "hashtags": "#wow #gaminghistory #blizzard #realid #warcraft",
+   "published": "2026-11-25"
+  },
+  "NxZgTpoU_jE": {
+   "title": "A Zelda Secret Room Is Named After a Magazine Contest Winner",
+   "hashtags": "#zelda #gaminghistory #alinktothepast #nintendopower #snes",
+   "published": "2026-11-21"
+  },
+  "89x5Ri2pbDE": {
+   "title": "Mortal Kombat Is the Reason Games Have Age Ratings",
+   "hashtags": "#mortalkombat #gamingnews #gaminghistory #esrb #thegameawards",
+   "published": "2026-11-19"
+  },
+  "bAfbXr3hhQk": {
+   "title": "Final Fantasy XIV Got So Popular Square Enix Stopped Selling It",
+   "hashtags": "#finalfantasy #gaminghistory #ffxiv #endwalker #squareenix",
+   "published": "2026-11-26"
   }
  }
 }
