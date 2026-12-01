@@ -1,0 +1,20 @@
+{
+ "slug": "re_engine_reach_for_the_moon_not_resident_evil",
+ "series": "RESIDENT EVIL",
+ "accent": "#e03a3a",
+ "deep": "#2b0707",
+ "voice": "leigh",
+ "footage": "league_1.mp4",
+ "footage_offset": 22,
+ "title": "The RE in Capcom's RE Engine Doesn't Stand for Resident Evil",
+ "hook": "Capcom's RE Engine debuted with Resident Evil 7 in 2017, but Capcom says the RE stands for Reach for the Moon, not Resident Evil. It now runs Street Fighter 6, Dragon's Dogma 2 and Monster Hunter Wilds. Did you know that?",
+ "hashtags": "#residentevil #gaminghistory #capcom #reengine #streetfighter6",
+ "sources": [
+  "https://www.capcom.co.jp/ir/english/data/oar/2025/re-engine.html",
+  "https://www.capcom.co.jp/ir/english/data/pdf/annual/2022/annual_2022_tech.pdf",
+  "https://gameinformer.com/2023/07/03/how-is-capcoms-re-engine-so-versatile",
+  "https://www.thegamer.com/capcoms-re-engine-reach-for-the-moon/",
+  "https://gamingbolt.com/breaking-down-re-engines-technical-brilliance"
+ ],
+ "script": "Did you know the RE in Capcom's RE Engine does not stand for Resident Evil? Capcom says the two letters stand for Reach for the Moon. The company has explained the name in its own investor reports, and the engine's logo shows a hand reaching toward the moon. The engine was built while Resident Evil Seven was in development, and that game came out in twenty seventeen. Capcom's older technology was called MT Framework, and the team wanted a replacement that could power every game the company made. Resident Evil Seven was the first game to ship on the new engine, so most players assumed the name was a tribute to the series. Kazuki Abe, a Capcom technical director, told Game Informer it was just a coincidence that Resident Evil games used it too. Since then the engine has powered far more than horror. Devil May Cry Five, Monster Hunter Rise, Street Fighter Six, Dragon's Dogma Two and Monster Hunter Wilds all run on it. Capcom now says it uses this one engine to create all of its titles. The company is already working on a successor called REX, short for RE Next Engine. Which RE Engine game is your favorite? Follow for more gaming history."
+}
