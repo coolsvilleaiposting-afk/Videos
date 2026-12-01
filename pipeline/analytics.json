@@ -1,22 +1,11 @@
 {
- "generated": "2026-11-30T10:19:08+00:00",
+ "generated": "2026-12-01T10:40:17+00:00",
  "followers": {
-  "instagram": 20,
-  "tiktok": 20
+  "tiktok": 20,
+  "instagram": 21
  },
  "channel_median_tiktok_views": 283.0,
  "series": {
-  "OSRS": {
-   "posts": 6,
-   "median_views": 313,
-   "mean_views": 511,
-   "engagement_per_view": 0.0456,
-   "avg_watch_s": 15.8,
-   "follows": 3,
-   "ig_median_views": 1225,
-   "yt_posts": 3,
-   "yt_median_views": 1
-  },
   "WoW": {
    "posts": 15,
    "median_views": 329,
@@ -28,6 +17,17 @@
    "yt_posts": 14,
    "yt_median_views": 2
   },
+  "Other": {
+   "posts": 16,
+   "median_views": 105,
+   "mean_views": 120,
+   "engagement_per_view": 0.0752,
+   "avg_watch_s": 7.7,
+   "follows": 3,
+   "ig_median_views": 257,
+   "yt_posts": 10,
+   "yt_median_views": 1
+  },
   "Resident Evil": {
    "posts": 3,
    "median_views": 382,
@@ -35,19 +35,19 @@
    "engagement_per_view": 0.0721,
    "avg_watch_s": 9.4,
    "follows": 0,
-   "ig_median_views": 1187,
+   "ig_median_views": 1212,
    "yt_posts": 4,
    "yt_median_views": 2
   },
-  "Other": {
-   "posts": 16,
-   "median_views": 105,
-   "mean_views": 120,
-   "engagement_per_view": 0.0756,
-   "avg_watch_s": 7.7,
+  "OSRS": {
+   "posts": 6,
+   "median_views": 313,
+   "mean_views": 511,
+   "engagement_per_view": 0.0456,
+   "avg_watch_s": 15.7,
    "follows": 3,
-   "ig_median_views": 252,
-   "yt_posts": 10,
+   "ig_median_views": 1225,
+   "yt_posts": 3,
    "yt_median_views": 1
   },
   "Zelda": {
@@ -57,7 +57,7 @@
    "engagement_per_view": 0.0488,
    "avg_watch_s": 10.5,
    "follows": 2,
-   "ig_median_views": 1200,
+   "ig_median_views": 1201,
    "yt_posts": 5,
    "yt_median_views": 1
   },
@@ -97,7 +97,7 @@
  },
  "weights": {
   "WoW": 2.92,
-  "OSRS": 2.69,
+  "OSRS": 2.68,
   "Final Fantasy": 2.58,
   "Kingdom Hearts": 2.33,
   "Zelda": 2.5,
@@ -115,25 +115,73 @@
  },
  "lessons": [
   "Series ranked by weight: Resident Evil 16%, WoW 16%, OSRS 14%, Fire Emblem 14%, Final Fantasy 14%, Zelda 13%, Kingdom Hearts 12%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1003v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1004v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
   "Weakest hooks: 32v  | 23v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 9% Nearly 450,000 people voted to bring a 2007 backup | 8% In October 2008 Blizzard turned Stormwind into a z | 7% He never beat the raid but Blizzard made him an ac"
  ],
  "posts": [
+  {
+   "post_id": "6b0e3c45290921f1e35d5f8c",
+   "platform": "instagram",
+   "series": "WoW",
+   "published": "2026-12-01",
+   "hook": "On October 27, 2010 Blizzard warned that Deathwing would pick zones in Azeroth each day an",
+   "views": 1277,
+   "likes": 19,
+   "comments": 3,
+   "shares": 5,
+   "saves": 2,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 29560,
+   "engagement_rate": 2.27
+  },
+  {
+   "post_id": "6b0e005bc261bbe19072d083",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-11-30",
+   "hook": "In 1992 Super Mario Kart began as a two-player F-Zero, and the first prototype had men in ",
+   "views": 368,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 2,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 11342,
+   "engagement_rate": 1.36
+  },
+  {
+   "post_id": "6b0dc47367bf0f71c0b827d1",
+   "platform": "instagram",
+   "series": "Resident Evil",
+   "published": "2026-11-30",
+   "hook": "In January 2019 Capcom released a Resident Evil 2 demo with a 30-minute clock that never s",
+   "views": 1399,
+   "likes": 24,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 29829,
+   "engagement_rate": 1.79
+  },
   {
    "post_id": "6b0ce977716c40c94982acaf",
    "platform": "instagram",
    "series": "OSRS",
    "published": "2026-11-30",
    "hook": "One developer spent 2,000 hours over two years building free HD graphics for Old School Ru",
-   "views": 126,
+   "views": 127,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12258,
+   "avg_watch_ms": 12193,
    "engagement_rate": 0.79
   },
   {
@@ -149,7 +197,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 7217,
+   "avg_watch_ms": 7163,
    "engagement_rate": 0
   },
   {
@@ -158,15 +206,15 @@
    "series": "Resident Evil",
    "published": "2026-11-29",
    "hook": "Capcom scrapped a 2003 version of Resident Evil 4 where Leon hallucinated a ghost with a h",
-   "views": 1234,
+   "views": 1237,
    "likes": 21,
    "comments": 0,
    "shares": 1,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16863,
-   "engagement_rate": 2.03
+   "avg_watch_ms": 16838,
+   "engagement_rate": 2.02
   },
   {
    "post_id": "6b0b95709a35f04c3bd65dd9",
@@ -174,15 +222,15 @@
    "series": "WoW",
    "published": "2026-11-29",
    "hook": "In June 2014 a pandaren named Doubleagent hit WoW's level cap after more than 170 days of ",
-   "views": 1469,
+   "views": 1472,
    "likes": 12,
    "comments": 0,
    "shares": 29,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 26962,
-   "engagement_rate": 2.93
+   "avg_watch_ms": 26947,
+   "engagement_rate": 2.92
   },
   {
    "post_id": "6b0b5a674230581ad2fb1d2f",
@@ -190,14 +238,14 @@
    "series": "Other",
    "published": "2026-11-28",
    "hook": "On March 31, 2014 Google Maps hid wild Pok\u00e9mon across its real map as a prank. The enginee",
-   "views": 1257,
+   "views": 1259,
    "likes": 18,
    "comments": 0,
    "shares": 3,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17306,
+   "avg_watch_ms": 17294,
    "engagement_rate": 1.91
   },
   {
@@ -213,7 +261,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11606,
+   "avg_watch_ms": 11596,
    "engagement_rate": 1.17
   },
   {
@@ -222,14 +270,14 @@
    "series": "Zelda",
    "published": "2026-11-28",
    "hook": "In March 2017 Breath of the Wild sold 925,000 copies on Switch in the US while the Switch ",
-   "views": 1198,
+   "views": 1199,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 14486,
+   "avg_watch_ms": 14473,
    "engagement_rate": 1.75
   },
   {
@@ -254,15 +302,15 @@
    "series": "Resident Evil",
    "published": "2026-11-27",
    "hook": "In 2000 Capcom showed Resident Evil Zero running on a Nintendo 64 cartridge, then the cart",
-   "views": 1137,
+   "views": 1143,
    "likes": 10,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13927,
-   "engagement_rate": 0.97
+   "avg_watch_ms": 13919,
+   "engagement_rate": 0.96
   },
   {
    "post_id": "6b091e2d82d49d15a12c0bc9",
@@ -278,7 +326,7 @@
    "follows": 0,
    "completion": 0.0069,
    "avg_watch_ms": 14000,
-   "engagement_rate": 0.76
+   "engagement_rate": 0.75
   },
   {
    "post_id": "6b08e3b0b15f2d37f51aaf2f",
@@ -286,15 +334,15 @@
    "series": "Fire Emblem",
    "published": "2026-11-27",
    "hook": "In January 2017 Lyn, from the 2003 Game Boy Advance Fire Emblem, beat every newer hero wit",
-   "views": 1199,
+   "views": 1201,
    "likes": 19,
    "comments": 0,
    "shares": 2,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 18804,
-   "engagement_rate": 2.17
+   "avg_watch_ms": 18795,
+   "engagement_rate": 2.16
   },
   {
    "post_id": "6b08ac2f2885ddaac750c0d2",
@@ -382,14 +430,14 @@
    "series": "Other",
    "published": "2026-11-25",
    "hook": "",
-   "views": 61,
+   "views": 62,
    "likes": 4,
    "comments": 0,
    "shares": 6,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0141,
-   "avg_watch_ms": 4810,
+   "completion": 0.0139,
+   "avg_watch_ms": 4790,
    "engagement_rate": 16.39
   },
   {
@@ -494,14 +542,14 @@
    "series": "WoW",
    "published": "2026-11-24",
    "hook": "On May 11, 2005 a guild called Pals for Life uploaded a WoW raid clip where Leeroy Jenkins",
-   "views": 1300,
+   "views": 1301,
    "likes": 18,
    "comments": 0,
    "shares": 4,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 28781,
+   "avg_watch_ms": 28764,
    "engagement_rate": 2
   },
   {
@@ -542,14 +590,14 @@
    "series": "Other",
    "published": "2026-11-23",
    "hook": "Last card in a Delta Reign pack and it's Meowscarada ex. What's your best pull from this s",
-   "views": 120,
+   "views": 121,
    "likes": 2,
    "comments": 0,
    "shares": 3,
    "saves": 0,
    "follows": 0,
    "completion": 0.007,
-   "avg_watch_ms": 4390,
+   "avg_watch_ms": 4360,
    "engagement_rate": 4.39
   },
   {
@@ -638,7 +686,7 @@
    "series": "OSRS",
    "published": "2026-11-22",
    "hook": "A version of RuneScape frozen in 2007 beat Fortnite and Pokemon Go to win the first BAFTA ",
-   "views": 1130,
+   "views": 1131,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -798,7 +846,7 @@
    "series": "Other",
    "published": "2026-11-18",
    "hook": "In 1999 four Microsoft employees pitched a console built from PC parts and called it the D",
-   "views": 129,
+   "views": 130,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -806,7 +854,7 @@
    "follows": 0,
    "completion": 0,
    "avg_watch_ms": 12753,
-   "engagement_rate": 0.78
+   "engagement_rate": 0.77
   },
   {
    "post_id": "6afde6db2b450bca0b2d81d4",
@@ -894,14 +942,14 @@
    "series": "Zelda",
    "published": "2026-11-16",
    "hook": "In 1997 Miyamoto said Ocarina of Time could get an expansion disk on the 64DD. The add-on ",
-   "views": 1200,
+   "views": 1201,
    "likes": 10,
    "comments": 1,
    "shares": 0,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17963,
+   "avg_watch_ms": 17947,
    "engagement_rate": 1.17
   },
   {
@@ -1022,15 +1070,15 @@
    "series": "Final Fantasy",
    "published": "2026-11-14",
    "hook": "In 1999, Faye Wong's Eyes on Me from Final Fantasy VIII sold over 400,000 copies and won S",
-   "views": 1361,
+   "views": 1363,
    "likes": 17,
    "comments": 1,
    "shares": 3,
    "saves": 7,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9898,
-   "engagement_rate": 2.06
+   "avg_watch_ms": 9891,
+   "engagement_rate": 2.05
   },
   {
    "post_id": "6af777d305e943eeade23dd0",
@@ -1262,14 +1310,14 @@
    "series": "Other",
    "published": "2026-11-09",
    "hook": "Two brothers coded Championship Manager in their bedroom in 1992. Their studio later lost ",
-   "views": 1167,
+   "views": 1168,
    "likes": 10,
    "comments": 0,
    "shares": 0,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15748,
+   "avg_watch_ms": 15737,
    "engagement_rate": 1.11
   },
   {
@@ -1716,9 +1764,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 1,
-   "completion": 0.0457,
-   "avg_watch_ms": 14990,
-   "engagement_rate": 3.16
+   "completion": 0.0456,
+   "avg_watch_ms": 14950,
+   "engagement_rate": 3.15
   },
   {
    "post_id": "6ae687b60da2bf5c5a193e24",
@@ -1838,7 +1886,7 @@
    "series": "Other",
    "published": "2026-10-30",
    "hook": "The first Grand Theft Auto began as a cops and robbers game called Race 'n' Chase, and pub",
-   "views": 142,
+   "views": 143,
    "likes": 3,
    "comments": 0,
    "shares": 0,
@@ -1870,15 +1918,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1003,
+   "views": 1004,
    "likes": 14,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0797,
-   "avg_watch_ms": 24070,
-   "engagement_rate": 1.71
+   "completion": 0.0804,
+   "avg_watch_ms": 24130,
+   "engagement_rate": 1.7
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -2030,15 +2078,15 @@
    "series": "WoW",
    "published": "2026-10-28",
    "hook": "Around 1999 Blizzard scrapped a squad game called Nomad and started World of Warcraft with",
-   "views": 161,
+   "views": 162,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0539,
-   "avg_watch_ms": 13320,
-   "engagement_rate": 0.66
+   "completion": 0.0595,
+   "avg_watch_ms": 13670,
+   "engagement_rate": 0.65
   },
   {
    "post_id": "6ae2a4cd391cbe562127be3b",
@@ -2548,9 +2596,9 @@
    "shares": 0,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0691,
-   "avg_watch_ms": 19290,
-   "engagement_rate": 5.76
+   "completion": 0.069,
+   "avg_watch_ms": 19270,
+   "engagement_rate": 5.75
   },
   {
    "post_id": "6adbcc2592a56f607a3bebbc",
@@ -3044,8 +3092,8 @@
    "shares": 2,
    "saves": 3,
    "follows": 1,
-   "completion": 0.088,
-   "avg_watch_ms": 14190,
+   "completion": 0.0879,
+   "avg_watch_ms": 14180,
    "engagement_rate": 10.9
   },
   {
@@ -3188,9 +3236,9 @@
    "shares": 3,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0423,
-   "avg_watch_ms": 8490,
-   "engagement_rate": 7.96
+   "completion": 0.0421,
+   "avg_watch_ms": 8470,
+   "engagement_rate": 7.93
   },
   {
    "post_id": "6ad6114dc15addba9ff16087",
@@ -3236,9 +3284,9 @@
    "shares": 1,
    "saves": 1,
    "follows": 2,
-   "completion": 0.0885,
+   "completion": 0.0884,
    "avg_watch_ms": 10560,
-   "engagement_rate": 7.16
+   "engagement_rate": 7.15
   },
   {
    "post_id": "6ad6114dc15addba9ff16084",
@@ -3246,7 +3294,7 @@
    "series": "Zelda",
    "published": "2026-09-07",
    "hook": "A 1998 game is still the highest rated of all time. 99 on Metacritic and nothing has touch",
-   "views": 935,
+   "views": 937,
    "likes": 65,
    "comments": 5,
    "shares": 2,
