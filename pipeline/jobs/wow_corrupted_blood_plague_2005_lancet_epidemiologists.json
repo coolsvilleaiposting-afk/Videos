@@ -1,0 +1,20 @@
+{
+ "slug": "wow_corrupted_blood_plague_2005_lancet_epidemiologists",
+ "series": "WORLD OF WARCRAFT",
+ "accent": "#f0b323",
+ "deep": "#2a1a03",
+ "voice": "justin",
+ "footage": "wow_3.mp4",
+ "footage_offset": 12,
+ "title": "A WoW Bug Caused a Plague That Scientists Studied in The Lancet",
+ "hook": "In September 2005 a raid boss debuff escaped Zul'Gurub, killed low-level players in seconds and overran Ironforge, and two epidemiologists later wrote it up in The Lancet Infectious Diseases. Were you online when the cities fell?",
+ "hashtags": "#wow #gaminghistory #corruptedblood #zulgurub #worldofwarcraft",
+ "sources": [
+  "https://www.eurekalert.org/news-releases/815479",
+  "https://www.washingtonpost.com/video-games/2020/04/09/world-warcraft-experienced-pandemic-2005-that-experience-may-help-coronavirus-researchers/",
+  "https://www.euronews.com/2026/11/18/world-of-warcraft-forever-revives-corrupted-blood-virtual-plague-studied-by-epidemiologist",
+  "https://www.pcgamer.com/the-researchers-who-once-studied-wows-corrupted-blood-plague-are-now-fighting-the-coronavirus",
+  "https://www.nbcnews.com/news/amp/wbna20365005"
+ ],
+ "script": "Did you know a World of Warcraft bug once caused a plague that real scientists studied? In September of two thousand five, Blizzard added a brand new raid called Zul'Gurub, built for twenty players. Its final boss, Hakkar, cast a spell called Corrupted Blood. It drained health every few seconds and spread to anyone nearby. It was supposed to end when the fight ended. It did not. Hunters and warlocks could dismiss an infected pet, then summon it again in a capital city. The spell woke back up and jumped to everyone around it. Guards and vendors could not die, so they carried it from player to player. High level characters barely noticed. Low level characters died in seconds. Ironforge and Orgrimmar were overrun. Blizzard tried setting up quarantines, but the disease was too contagious and plenty of players ignored the rules. In the end Blizzard had to reset the servers and fix the bug. Two years later, epidemiologists Eric Lofgren and Nina Fefferman wrote about the outbreak in The Lancet Infectious Diseases. They argued that online worlds could show how real people behave during an epidemic. When COVID arrived in twenty twenty, both of them said that WoW plague still shaped their thinking. Were you online when the cities fell? Follow for more gaming history."
+}
