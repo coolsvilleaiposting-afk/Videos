@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-01T10:40:17+00:00",
+ "generated": "2026-12-02T10:14:33+00:00",
  "followers": {
   "tiktok": 20,
   "instagram": 21
  },
  "channel_median_tiktok_views": 283.0,
  "series": {
-  "WoW": {
-   "posts": 15,
-   "median_views": 329,
-   "mean_views": 673,
-   "engagement_per_view": 0.0533,
-   "avg_watch_s": 16.0,
-   "follows": 10,
-   "ig_median_views": 1185,
-   "yt_posts": 14,
-   "yt_median_views": 2
+  "Kingdom Hearts": {
+   "posts": 4,
+   "median_views": 311,
+   "mean_views": 270,
+   "engagement_per_view": 0.0481,
+   "avg_watch_s": 10.8,
+   "follows": 0,
+   "ig_median_views": 133,
+   "yt_posts": 3,
+   "yt_median_views": 1
   },
   "Other": {
    "posts": 16,
    "median_views": 105,
    "mean_views": 120,
-   "engagement_per_view": 0.0752,
+   "engagement_per_view": 0.0754,
    "avg_watch_s": 7.7,
    "follows": 3,
-   "ig_median_views": 257,
+   "ig_median_views": 270,
    "yt_posts": 10,
    "yt_median_views": 1
   },
@@ -35,8 +35,19 @@
    "engagement_per_view": 0.0721,
    "avg_watch_s": 9.4,
    "follows": 0,
-   "ig_median_views": 1212,
+   "ig_median_views": 1187,
    "yt_posts": 4,
+   "yt_median_views": 2
+  },
+  "WoW": {
+   "posts": 15,
+   "median_views": 329,
+   "mean_views": 673,
+   "engagement_per_view": 0.0533,
+   "avg_watch_s": 16.0,
+   "follows": 10,
+   "ig_median_views": 1185,
+   "yt_posts": 14,
    "yt_median_views": 2
   },
   "OSRS": {
@@ -52,7 +63,7 @@
   },
   "Zelda": {
    "posts": 6,
-   "median_views": 337,
+   "median_views": 338,
    "mean_views": 396,
    "engagement_per_view": 0.0488,
    "avg_watch_s": 10.5,
@@ -82,24 +93,13 @@
    "ig_median_views": 1209,
    "yt_posts": 8,
    "yt_median_views": 1
-  },
-  "Kingdom Hearts": {
-   "posts": 4,
-   "median_views": 311,
-   "mean_views": 270,
-   "engagement_per_view": 0.0481,
-   "avg_watch_s": 10.9,
-   "follows": 0,
-   "ig_median_views": 152,
-   "yt_posts": 3,
-   "yt_median_views": 1
   }
  },
  "weights": {
   "WoW": 2.92,
   "OSRS": 2.68,
   "Final Fantasy": 2.58,
-  "Kingdom Hearts": 2.33,
+  "Kingdom Hearts": 2.32,
   "Zelda": 2.5,
   "Fire Emblem": 2.69,
   "Resident Evil": 2.94
@@ -115,26 +115,74 @@
  },
  "lessons": [
   "Series ranked by weight: Resident Evil 16%, WoW 16%, OSRS 14%, Fire Emblem 14%, Final Fantasy 14%, Zelda 13%, Kingdom Hearts 12%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1004v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1007v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
   "Weakest hooks: 32v  | 23v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 9% Nearly 450,000 people voted to bring a 2007 backup | 8% In October 2008 Blizzard turned Stormwind into a z | 7% He never beat the raid but Blizzard made him an ac"
  ],
  "posts": [
+  {
+   "post_id": "6b0f92293585ba71834bb275",
+   "platform": "instagram",
+   "series": "Kingdom Hearts",
+   "published": "2026-12-02",
+   "hook": "In 2015 Sora topped Nintendo's worldwide Smash Ballot, but Sakurai says the deal only happ",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 0,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b0f561162ba62613110602a",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-01",
+   "hook": "In February 2013 Ubisoft delayed a finished Rayman Legends from Wii U to September so it c",
+   "views": 1113,
+   "likes": 12,
+   "comments": 0,
+   "shares": 1,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 17402,
+   "engagement_rate": 1.26
+  },
+  {
+   "post_id": "6b0f19d60f3dd556f6bb4710",
+   "platform": "instagram",
+   "series": "Resident Evil",
+   "published": "2026-12-01",
+   "hook": "Capcom's RE Engine debuted with Resident Evil 7 in 2017, but Capcom says the RE stands for",
+   "views": 154,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 9644,
+   "engagement_rate": 0
+  },
   {
    "post_id": "6b0e3c45290921f1e35d5f8c",
    "platform": "instagram",
    "series": "WoW",
    "published": "2026-12-01",
    "hook": "On October 27, 2010 Blizzard warned that Deathwing would pick zones in Azeroth each day an",
-   "views": 1277,
-   "likes": 19,
+   "views": 1283,
+   "likes": 20,
    "comments": 3,
    "shares": 5,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 29560,
-   "engagement_rate": 2.27
+   "avg_watch_ms": 29527,
+   "engagement_rate": 2.34
   },
   {
    "post_id": "6b0e005bc261bbe19072d083",
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-11-30",
    "hook": "In 1992 Super Mario Kart began as a two-player F-Zero, and the first prototype had men in ",
-   "views": 368,
+   "views": 437,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11342,
-   "engagement_rate": 1.36
+   "avg_watch_ms": 11415,
+   "engagement_rate": 1.14
   },
   {
    "post_id": "6b0dc47367bf0f71c0b827d1",
@@ -158,15 +206,15 @@
    "series": "Resident Evil",
    "published": "2026-11-30",
    "hook": "In January 2019 Capcom released a Resident Evil 2 demo with a 30-minute clock that never s",
-   "views": 1399,
+   "views": 1416,
    "likes": 24,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 29829,
-   "engagement_rate": 1.79
+   "avg_watch_ms": 29650,
+   "engagement_rate": 1.77
   },
   {
    "post_id": "6b0ce977716c40c94982acaf",
@@ -206,14 +254,14 @@
    "series": "Resident Evil",
    "published": "2026-11-29",
    "hook": "Capcom scrapped a 2003 version of Resident Evil 4 where Leon hallucinated a ghost with a h",
-   "views": 1237,
+   "views": 1238,
    "likes": 21,
    "comments": 0,
    "shares": 1,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16838,
+   "avg_watch_ms": 16824,
    "engagement_rate": 2.02
   },
   {
@@ -222,14 +270,14 @@
    "series": "WoW",
    "published": "2026-11-29",
    "hook": "In June 2014 a pandaren named Doubleagent hit WoW's level cap after more than 170 days of ",
-   "views": 1472,
+   "views": 1475,
    "likes": 12,
    "comments": 0,
    "shares": 29,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 26947,
+   "avg_watch_ms": 26900,
    "engagement_rate": 2.92
   },
   {
@@ -238,15 +286,15 @@
    "series": "Other",
    "published": "2026-11-28",
    "hook": "On March 31, 2014 Google Maps hid wild Pok\u00e9mon across its real map as a prank. The enginee",
-   "views": 1259,
+   "views": 1260,
    "likes": 18,
    "comments": 0,
    "shares": 3,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17294,
-   "engagement_rate": 1.91
+   "avg_watch_ms": 17264,
+   "engagement_rate": 1.9
   },
   {
    "post_id": "6b0b1f60cce037db267ea0d8",
@@ -286,14 +334,14 @@
    "series": "Other",
    "published": "2026-11-27",
    "hook": "In 2014 Team Cherry asked Kickstarter for 35,000 Australian dollars to make Hollow Knight,",
-   "views": 559,
+   "views": 560,
    "likes": 8,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19379,
+   "avg_watch_ms": 19345,
    "engagement_rate": 1.61
   },
   {
@@ -334,14 +382,14 @@
    "series": "Fire Emblem",
    "published": "2026-11-27",
    "hook": "In January 2017 Lyn, from the 2003 Game Boy Advance Fire Emblem, beat every newer hero wit",
-   "views": 1201,
+   "views": 1203,
    "likes": 19,
    "comments": 0,
    "shares": 2,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 18795,
+   "avg_watch_ms": 18787,
    "engagement_rate": 2.16
   },
   {
@@ -350,14 +398,14 @@
    "series": "Other",
    "published": "2026-11-26",
    "hook": "On April 27, 2006 Nintendo dropped the name Revolution and announced the Wii, and the inte",
-   "views": 1195,
+   "views": 1196,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11320,
+   "avg_watch_ms": 11310,
    "engagement_rate": 0.5
   },
   {
@@ -398,15 +446,15 @@
    "series": "Final Fantasy",
    "published": "2026-11-26",
    "hook": "In December 2021 Square Enix pulled Final Fantasy XIV off the shelves for more than a mont",
-   "views": 1254,
+   "views": 1255,
    "likes": 29,
    "comments": 0,
    "shares": 24,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 20069,
-   "engagement_rate": 4.47
+   "avg_watch_ms": 20052,
+   "engagement_rate": 4.46
   },
   {
    "post_id": "6b074feeb5feb9b3f87d7333",
@@ -414,14 +462,14 @@
    "series": "Other",
    "published": "2026-11-25",
    "hook": "Nioh was announced in 2004 with an Akira Kurosawa script and didn't ship until 2017, after",
-   "views": 257,
+   "views": 258,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10806,
+   "avg_watch_ms": 10768,
    "engagement_rate": 0
   },
   {
@@ -438,7 +486,7 @@
    "follows": 0,
    "completion": 0.0139,
    "avg_watch_ms": 4790,
-   "engagement_rate": 16.39
+   "engagement_rate": 16.13
   },
   {
    "post_id": "6b074feeb5feb9b3f87d7334",
@@ -598,7 +646,7 @@
    "follows": 0,
    "completion": 0.007,
    "avg_watch_ms": 4360,
-   "engagement_rate": 4.39
+   "engagement_rate": 4.27
   },
   {
    "post_id": "6b04ac1238395b8f9bf1cb7b",
@@ -693,7 +741,7 @@
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11267,
+   "avg_watch_ms": 11257,
    "engagement_rate": 0.18
   },
   {
@@ -766,14 +814,14 @@
    "series": "WoW",
    "published": "2026-11-20",
    "hook": "Ion Hazzikostas spent several years as a practicing attorney, then quit in 2008 to design ",
-   "views": 1178,
+   "views": 1179,
    "likes": 12,
    "comments": 0,
    "shares": 10,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16159,
+   "avg_watch_ms": 16151,
    "engagement_rate": 2.12
   },
   {
@@ -853,7 +901,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12753,
+   "avg_watch_ms": 12686,
    "engagement_rate": 0.77
   },
   {
@@ -1029,7 +1077,7 @@
    "saves": 6,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13669,
+   "avg_watch_ms": 13658,
    "engagement_rate": 3.4
   },
   {
@@ -1892,9 +1940,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0433,
-   "avg_watch_ms": 6720,
-   "engagement_rate": 2.26
+   "completion": 0.0431,
+   "avg_watch_ms": 6700,
+   "engagement_rate": 2.24
   },
   {
    "post_id": "6ae50902604760eba927faaa",
@@ -1918,15 +1966,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1004,
-   "likes": 14,
+   "views": 1007,
+   "likes": 15,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
    "completion": 0.0804,
    "avg_watch_ms": 24130,
-   "engagement_rate": 1.7
+   "engagement_rate": 1.81
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -1972,8 +2020,8 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0408,
-   "avg_watch_ms": 7470,
+   "completion": 0.04,
+   "avg_watch_ms": 7320,
    "engagement_rate": 4.76
   },
   {
@@ -1982,15 +2030,15 @@
    "series": "Other",
    "published": "2026-10-29",
    "hook": "Sir Patrick Stewart died on October 28 at 86. Before Oblivion players ever left the sewers",
-   "views": 348,
-   "likes": 17,
+   "views": 349,
+   "likes": 18,
    "comments": 0,
    "shares": 3,
    "saves": 1,
    "follows": 2,
-   "completion": 0.0615,
-   "avg_watch_ms": 13820,
-   "engagement_rate": 6.84
+   "completion": 0.0613,
+   "avg_watch_ms": 13790,
+   "engagement_rate": 7.17
   },
   {
    "post_id": "6ae3d798156b40fac105ec2d",
@@ -2174,15 +2222,15 @@
    "series": "Zelda",
    "published": "2026-10-28",
    "hook": "Twilight Princess on Wii is a complete mirror image of the GameCube version, flipped in 20",
-   "views": 394,
+   "views": 396,
    "likes": 12,
    "comments": 2,
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0321,
-   "avg_watch_ms": 14980,
-   "engagement_rate": 4.25
+   "completion": 0.032,
+   "avg_watch_ms": 14940,
+   "engagement_rate": 4.24
   },
   {
    "post_id": "6ae12f096b03cf2a37fe7dda",
@@ -2590,7 +2638,7 @@
    "series": "Final Fantasy",
    "published": "2026-10-23",
    "hook": "Square spent 137 million dollars on The Spirits Within in 2001 and it made back about 85 m",
-   "views": 489,
+   "views": 490,
    "likes": 17,
    "comments": 4,
    "shares": 0,
@@ -3300,9 +3348,9 @@
    "shares": 2,
    "saves": 6,
    "follows": 1,
-   "completion": 0.0835,
-   "avg_watch_ms": 10790,
-   "engagement_rate": 9.23
+   "completion": 0.0834,
+   "avg_watch_ms": 10780,
+   "engagement_rate": 9.22
   },
   {
    "post_id": "6ad6114dc15addba9ff16083",
