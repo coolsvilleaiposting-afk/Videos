@@ -1,9 +1,9 @@
 {
- "fetched": "2026-11-30T10:12:25+00:00",
+ "fetched": "2026-12-03T10:12:11+00:00",
  "channel_id": "UCvqNyI3jmHN1doZ2xCeEsIg",
  "range": {
-  "startDate": "2026-11-02",
-  "endDate": "2026-11-30"
+  "startDate": "2026-11-05",
+  "endDate": "2026-12-03"
  },
  "columns": [
   "video",
@@ -19,12 +19,180 @@
  ],
  "rows": [
   [
-   "UTT2g1MzyjE",
+   "eQdRQKIiME0",
+   1684,
+   1279,
+   820,
+   55.05,
+   37,
+   16,
+   1,
+   2,
+   0
+  ],
+  [
+   "zkNxtMqPrQM",
+   466,
+   329,
+   250,
+   66.44,
+   45,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "p7P6Fz6fRs8",
+   105,
+   54,
    20,
+   31.69,
+   21,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "VF_WiVF8faM",
+   83,
+   38,
+   25,
+   55.58,
+   36,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "MRp1aHPzMBA",
+   79,
+   36,
+   11,
+   26.66,
+   17,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "IbUo7zrVJN8",
+   62,
+   50,
+   11,
+   19.47,
+   13,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "_PXK8ZFQm8c",
+   51,
+   19,
+   9,
+   44.31,
+   29,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Ahj2KBWL0qk",
+   41,
+   20,
+   8,
+   33.91,
+   22,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "Qi2hk819ZPk",
+   34,
+   20,
+   7,
+   35.36,
+   22,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "zhqm9aNdQs8",
+   33,
+   18,
+   2,
+   10.01,
+   7,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "FbK_uPr5ZmQ",
+   23,
+   10,
+   3,
+   27.83,
+   18,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "cjAI7fTiqXE",
+   15,
+   10,
+   5,
+   54.03,
+   35,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "25RsEEYzfoo",
+   14,
    6,
    2,
-   19.53,
-   14,
+   29.66,
+   20,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "JGMgcFvxYNk",
+   13,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "UTT2g1MzyjE",
+   13,
+   3,
+   2,
+   34.56,
+   25,
    1,
    0,
    0,
@@ -43,32 +211,32 @@
    0
   ],
   [
-   "JGMgcFvxYNk",
-   11,
-   0,
-   0,
-   0,
-   0,
+   "FaSCcnH5Kpk",
+   9,
+   1,
+   2,
+   197.29,
+   145,
    0,
    0,
    0,
    0
   ],
   [
-   "25RsEEYzfoo",
-   8,
-   4,
-   1,
-   34,
-   23,
-   1,
+   "1Esuk5HlWZY",
+   7,
+   2,
+   0,
+   19.36,
+   14,
+   0,
    0,
    0,
    0
   ],
   [
    "aKPM-QWOlh8",
-   8,
+   7,
    4,
    3,
    78.22,
@@ -79,12 +247,24 @@
    0
   ],
   [
-   "1L1OZAS5D8Y",
-   6,
-   6,
+   "afvup1ZqXfk",
+   7,
+   4,
    2,
-   37.58,
-   25,
+   47.36,
+   35,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "pZ7VUuboDBg",
+   7,
+   2,
+   0,
+   32.54,
+   22,
    0,
    0,
    0,
@@ -103,12 +283,36 @@
    0
   ],
   [
-   "FaSCcnH5Kpk",
+   "BGrl0016XJQ",
+   6,
+   1,
+   0,
+   8.98,
    6,
    0,
    0,
    0,
+   0
+  ],
+  [
+   "FazZgzihB18",
+   6,
+   3,
+   1,
+   28.51,
+   19,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "KY8opUM5PNI",
+   6,
+   3,
+   1,
+   47.73,
+   31,
    0,
    0,
    0,
@@ -127,12 +331,24 @@
    0
   ],
   [
-   "1Esuk5HlWZY",
+   "-U80Ine6drA",
    5,
-   2,
    0,
-   19.36,
-   14,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "1L1OZAS5D8Y",
+   5,
+   5,
+   1,
+   31.66,
+   21,
    0,
    0,
    0,
@@ -151,24 +367,48 @@
    0
   ],
   [
-   "FazZgzihB18",
+   "89x5Ri2pbDE",
    5,
-   3,
    1,
-   28.51,
-   19,
+   0,
+   9.22,
+   6,
    0,
    0,
    0,
    0
   ],
   [
-   "KY8opUM5PNI",
+   "Ef5zK_0vqrU",
    5,
+   4,
    2,
-   1,
-   56.720000000000006,
-   38,
+   45.53,
+   34,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "M0pJP7Vlbs0",
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "dFVmvk9VCsM",
+   5,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -187,7 +427,19 @@
    0
   ],
   [
-   "-U80Ine6drA",
+   "BsGhWOShZT0",
+   4,
+   4,
+   9,
+   210.54,
+   147,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "J-0jpFtwVq8",
    4,
    0,
    0,
@@ -199,24 +451,12 @@
    0
   ],
   [
-   "Ef5zK_0vqrU",
+   "NhOqORJZ6qc",
    4,
-   3,
-   2,
-   59.28,
-   44,
+   1,
    0,
-   0,
-   0,
-   0
-  ],
-  [
-   "M0pJP7Vlbs0",
-   4,
-   0,
-   0,
-   0,
-   0,
+   20.87,
+   15,
    0,
    0,
    0,
@@ -271,12 +511,24 @@
    0
   ],
   [
-   "BGrl0016XJQ",
+   "AyL6l3YZqIM",
    3,
    1,
    0,
-   8.98,
-   6,
+   2.25,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "CtaNfzyy-z4",
+   3,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -343,12 +595,12 @@
    0
   ],
   [
-   "afvup1ZqXfk",
+   "dzpovdqCS3Y",
    3,
-   2,
    1,
-   56.21000000000001,
-   41,
+   0,
+   25.93,
+   18,
    0,
    0,
    0,
@@ -357,258 +609,6 @@
   [
    "fSQH0kuQM9k",
    3,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "g4enpwVH_L8",
-   3,
-   1,
-   0,
-   6.07,
-   4,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "iKesXfLAybc",
-   3,
-   2,
-   1,
-   77.43,
-   51,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "6z9vkWIGnXg",
-   2,
-   1,
-   1,
-   88.91,
-   56,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "AHtgorMJeZs",
-   2,
-   1,
-   0,
-   17.88,
-   12,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "AyL6l3YZqIM",
-   2,
-   1,
-   0,
-   2.25,
-   1,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "BrO0fYtBX6c",
-   2,
-   1,
-   0,
-   8.41,
-   6,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "NhOqORJZ6qc",
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "_hWVdF8y4Uw",
-   2,
-   1,
-   0,
-   17.78,
-   12,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "bAfbXr3hhQk",
-   2,
-   1,
-   2,
-   198.24,
-   134,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "dzpovdqCS3Y",
-   2,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "fKcYaPfX5o4",
-   2,
-   2,
-   0,
-   31.34,
-   22,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "1B_Xb_438Dc",
-   1,
-   1,
-   0,
-   13.100000000000001,
-   9,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "89x5Ri2pbDE",
-   1,
-   1,
-   0,
-   9.22,
-   6,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "92M5jIeSLXQ",
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "BInpUu46m3E",
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "DuB22I-Z03E",
-   1,
-   1,
-   1,
-   97.8,
-   72,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "F3SRMAwz0JU",
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "J-0jpFtwVq8",
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "NxZgTpoU_jE",
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "O7vRIR-A2sI",
-   1,
-   1,
-   0,
-   59.61,
-   39,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "S3Xxu5OkhqM",
-   1,
    0,
    0,
    0,
@@ -964,6 +964,86 @@
    "title": "Final Fantasy XIV Got So Popular Square Enix Stopped Selling It",
    "hashtags": "#finalfantasy #gaminghistory #ffxiv #endwalker #squareenix",
    "published": "2026-11-26"
+  },
+  "Qi2hk819ZPk": {
+   "title": "Resident Evil 2's Demo Locked You Out After 30 Minutes, Forever",
+   "hashtags": "#residentevil #gaminghistory #re2remake #capcom #survivalhorror",
+   "published": "2026-11-30"
+  },
+  "dFVmvk9VCsM": {
+   "title": "Gears of War Got Microsoft to Double the Xbox 360's RAM",
+   "hashtags": "#gearsofwar #gaminghistory #gamingnews #xbox360 #eday",
+   "published": "2026-11-08"
+  },
+  "pZ7VUuboDBg": {
+   "title": "WoW's Game Director Was a Lawyer Before He Built Raids",
+   "hashtags": "#wow #gaminghistory #blizzard #worldofwarcraft #raiding",
+   "published": "2026-11-20"
+  },
+  "IbUo7zrVJN8": {
+   "title": "Resident Evil Zero Was a Nintendo 64 Game Before the GameCube",
+   "hashtags": "#residentevil #gaminghistory #residentevil0 #nintendo64 #gamecube",
+   "published": "2026-11-27"
+  },
+  "FbK_uPr5ZmQ": {
+   "title": "Mario Kart Started as a Two-Player F-Zero With No Mario in It",
+   "hashtags": "#mariokart #gamingnews #gaminghistory #supermariokart #nintendoswitch2",
+   "published": "2026-11-30"
+  },
+  "zkNxtMqPrQM": {
+   "title": "Blizzard Let a Dragon Kill WoW Players at Random for an Achievement",
+   "hashtags": "#wow #gaminghistory #deathwing #cataclysm #worldofwarcraft",
+   "published": "2026-12-01"
+  },
+  "_PXK8ZFQm8c": {
+   "title": "A Fan Spent 2,000 Hours Giving RuneScape HD. Jagex Nearly Killed It",
+   "hashtags": "#osrs #gaminghistory #runescape #runelite #jagex",
+   "published": "2026-11-30"
+  },
+  "cjAI7fTiqXE": {
+   "title": "Breath of the Wild Outsold the Nintendo Switch in Its Launch Month",
+   "hashtags": "#zelda #gaminghistory #breathofthewild #nintendoswitch #wiiu",
+   "published": "2026-11-28"
+  },
+  "Ahj2KBWL0qk": {
+   "title": "The First Resident Evil Was Supposed to Be a First-Person Game",
+   "hashtags": "#residentevil #gaminghistory #shinjimikami #survivalhorror #capcom",
+   "published": "2026-11-28"
+  },
+  "VF_WiVF8faM": {
+   "title": "Diablo Was a Turn-Based Game Until Its Creator Lost a Kitchen Vote",
+   "hashtags": "#diablo #gamingnews #gaminghistory #diablo4 #blizzard",
+   "published": "2026-11-29"
+  },
+  "BsGhWOShZT0": {
+   "title": "Nioh Was Announced 13 Years Before It Came Out",
+   "hashtags": "#nioh #gaminghistory #gamingnews #teamninja #xbox",
+   "published": "2026-11-25"
+  },
+  "CtaNfzyy-z4": {
+   "title": "GTA V Made a Billion Dollars in Three Days",
+   "hashtags": "#gta #gaminghistory #gamingnews #gta6 #gtav",
+   "published": "2026-11-15"
+  },
+  "p7P6Fz6fRs8": {
+   "title": "Pok\u00e9mon GO Started as a Google Maps April Fools' Joke",
+   "hashtags": "#pokemongo #gamingnews #gaminghistory #pokemon #niantic",
+   "published": "2026-11-28"
+  },
+  "zhqm9aNdQs8": {
+   "title": "Hollow Knight: Silksong Started as DLC for a $35,000 Kickstarter",
+   "hashtags": "#hollowknight #gamingnews #gaminghistory #silksong #kickstarter",
+   "published": "2026-11-27"
+  },
+  "eQdRQKIiME0": {
+   "title": "A WoW Player Hit Level 90 Without Leaving the Starting Island",
+   "hashtags": "#wow #gaminghistory #pandaren #mistsofpandaria #mmorpg",
+   "published": "2026-11-29"
+  },
+  "MRp1aHPzMBA": {
+   "title": "Resident Evil 4 Had a Haunted Mansion Version Capcom Threw Away",
+   "hashtags": "#residentevil #gaminghistory #residentevil4 #capcom #hookman",
+   "published": "2026-11-29"
   }
  }
 }
