@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-04T10:23:20+00:00",
+ "generated": "2026-12-05T10:40:28+00:00",
  "followers": {
   "tiktok": 20,
   "instagram": 20
  },
- "channel_median_tiktok_views": 283.0,
+ "channel_median_tiktok_views": 286,
  "series": {
-  "Final Fantasy": {
-   "posts": 8,
-   "median_views": 323,
-   "mean_views": 335,
-   "engagement_per_view": 0.0538,
-   "avg_watch_s": 12.4,
-   "follows": 1,
-   "ig_median_views": 1155,
-   "yt_posts": 3,
-   "yt_median_views": 1
+  "WoW": {
+   "posts": 14,
+   "median_views": 348,
+   "mean_views": 704,
+   "engagement_per_view": 0.0502,
+   "avg_watch_s": 16.6,
+   "follows": 9,
+   "ig_median_views": 1185,
+   "yt_posts": 14,
+   "yt_median_views": 4
   },
   "Other": {
    "posts": 16,
    "median_views": 106,
-   "mean_views": 120,
-   "engagement_per_view": 0.0753,
+   "mean_views": 121,
+   "engagement_per_view": 0.0752,
    "avg_watch_s": 7.6,
    "follows": 3,
-   "ig_median_views": 270,
+   "ig_median_views": 258,
    "yt_posts": 12,
    "yt_median_views": 3
   },
@@ -35,20 +35,20 @@
    "engagement_per_view": 0.0721,
    "avg_watch_s": 9.4,
    "follows": 0,
-   "ig_median_views": 1187,
+   "ig_median_views": 1178,
    "yt_posts": 8,
    "yt_median_views": 12
   },
-  "WoW": {
-   "posts": 15,
-   "median_views": 329,
-   "mean_views": 674,
-   "engagement_per_view": 0.0533,
-   "avg_watch_s": 16.0,
-   "follows": 10,
-   "ig_median_views": 1185,
-   "yt_posts": 14,
-   "yt_median_views": 4
+  "Final Fantasy": {
+   "posts": 8,
+   "median_views": 323,
+   "mean_views": 335,
+   "engagement_per_view": 0.0538,
+   "avg_watch_s": 12.4,
+   "follows": 1,
+   "ig_median_views": 1155,
+   "yt_posts": 3,
+   "yt_median_views": 1
   },
   "Kingdom Hearts": {
    "posts": 4,
@@ -86,7 +86,7 @@
   "Fire Emblem": {
    "posts": 4,
    "median_views": 369,
-   "mean_views": 420,
+   "mean_views": 421,
    "engagement_per_view": 0.0325,
    "avg_watch_s": 11.7,
    "follows": 0,
@@ -96,45 +96,93 @@
   }
  },
  "weights": {
-  "WoW": 2.92,
-  "OSRS": 2.45,
-  "Final Fantasy": 2.13,
-  "Kingdom Hearts": 2.02,
-  "Zelda": 2.07,
-  "Fire Emblem": 2.45,
-  "Resident Evil": 2.94
+  "WoW": 3.0,
+  "OSRS": 2.43,
+  "Final Fantasy": 2.11,
+  "Kingdom Hearts": 2.0,
+  "Zelda": 2.05,
+  "Fire Emblem": 2.43,
+  "Resident Evil": 2.91
  },
  "share": {
-  "WoW": 0.172,
+  "WoW": 0.177,
   "OSRS": 0.144,
   "Final Fantasy": 0.125,
-  "Kingdom Hearts": 0.119,
-  "Zelda": 0.122,
+  "Kingdom Hearts": 0.118,
+  "Zelda": 0.121,
   "Fire Emblem": 0.144,
-  "Resident Evil": 0.173
+  "Resident Evil": 0.172
  },
  "lessons": [
-  "Series ranked by weight: Resident Evil 17%, WoW 17%, OSRS 14%, Fire Emblem 14%, Final Fantasy 12%, Zelda 12%, Kingdom Hearts 12%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1021v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
+  "Series ranked by weight: WoW 18%, Resident Evil 17%, OSRS 14%, Fire Emblem 14%, Final Fantasy 12%, Zelda 12%, Kingdom Hearts 12%",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1022v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
   "Weakest hooks: 32v  | 24v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 9% Nearly 450,000 people voted to bring a 2007 backup | 8% In October 2008 Blizzard turned Stormwind into a z | 7% He never beat the raid but Blizzard made him an ac"
  ],
  "posts": [
+  {
+   "post_id": "6b138c832009a5de85a58397",
+   "platform": "instagram",
+   "series": "WoW",
+   "published": "2026-12-05",
+   "hook": "In 2011 Blizzard put about 2,000 of World of Warcraft's original server blades on eBay, ea",
+   "views": 1409,
+   "likes": 13,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 24890,
+   "engagement_rate": 0.92
+  },
+  {
+   "post_id": "6b134d9752803ba4f964cda3",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-04",
+   "hook": "On November 9, 2004 Halo 2 sold about 2.4 million copies in 24 hours, around $125 million,",
+   "views": 135,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 9998,
+   "engagement_rate": 0.74
+  },
+  {
+   "post_id": "6b130ef74a2748a7a8491e2e",
+   "platform": "instagram",
+   "series": "Resident Evil",
+   "published": "2026-12-04",
+   "hook": "In 2012 Capcom had more than 600 people working on Resident Evil 6, its biggest production",
+   "views": 139,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10763,
+   "engagement_rate": 0
+  },
   {
    "post_id": "6b123898261a64d9a1759a03",
    "platform": "instagram",
    "series": "Final Fantasy",
    "published": "2026-12-04",
    "hook": "In October 1992 Square shipped Final Fantasy Mystic Quest in America a year before Japan, ",
-   "views": 207,
-   "likes": 3,
+   "views": 267,
+   "likes": 4,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17406,
-   "engagement_rate": 1.93
+   "avg_watch_ms": 17121,
+   "engagement_rate": 1.87
   },
   {
    "post_id": "6b11fa6068c448cafcebdbe4",
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-12-03",
    "hook": "In spring 1996 Looking Glass started Thief as Dark Camelot, a sword game where you played ",
-   "views": 170,
+   "views": 197,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9794,
-   "engagement_rate": 0.59
+   "avg_watch_ms": 9578,
+   "engagement_rate": 0.51
   },
   {
    "post_id": "6b11bca37bc57951598157af",
@@ -158,15 +206,15 @@
    "series": "Resident Evil",
    "published": "2026-12-03",
    "hook": "In 1996 Capcom turned Resident Evil's live-action intro black and white for America and cu",
-   "views": 205,
+   "views": 222,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11497,
-   "engagement_rate": 0.49
+   "avg_watch_ms": 11221,
+   "engagement_rate": 0.45
   },
   {
    "post_id": "6b10e318621471f1a42b2fa9",
@@ -222,14 +270,14 @@
    "series": "Kingdom Hearts",
    "published": "2026-12-02",
    "hook": "In 2015 Sora topped Nintendo's worldwide Smash Ballot, but Sakurai says the deal only happ",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 3540,
+   "avg_watch_ms": 2204,
    "engagement_rate": 0
   },
   {
@@ -302,14 +350,14 @@
    "series": "Resident Evil",
    "published": "2026-11-30",
    "hook": "In January 2019 Capcom released a Resident Evil 2 demo with a 30-minute clock that never s",
-   "views": 1419,
+   "views": 1421,
    "likes": 24,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 29607,
+   "avg_watch_ms": 29563,
    "engagement_rate": 1.76
   },
   {
@@ -366,14 +414,14 @@
    "series": "WoW",
    "published": "2026-11-29",
    "hook": "In June 2014 a pandaren named Doubleagent hit WoW's level cap after more than 170 days of ",
-   "views": 1482,
+   "views": 1484,
    "likes": 12,
    "comments": 0,
    "shares": 29,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 26878,
+   "avg_watch_ms": 26887,
    "engagement_rate": 2.9
   },
   {
@@ -686,14 +734,14 @@
    "series": "WoW",
    "published": "2026-11-24",
    "hook": "On May 11, 2005 a guild called Pals for Life uploaded a WoW raid clip where Leeroy Jenkins",
-   "views": 1301,
+   "views": 1302,
    "likes": 18,
    "comments": 0,
    "shares": 4,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 28764,
+   "avg_watch_ms": 28739,
    "engagement_rate": 2
   },
   {
@@ -734,7 +782,7 @@
    "series": "Other",
    "published": "2026-11-23",
    "hook": "Last card in a Delta Reign pack and it's Meowscarada ex. What's your best pull from this s",
-   "views": 122,
+   "views": 123,
    "likes": 2,
    "comments": 0,
    "shares": 3,
@@ -814,14 +862,14 @@
    "series": "WoW",
    "published": "2026-11-22",
    "hook": "In February 2010 the guild Ensidia killed the 25-man Lich King on the day the fight went l",
-   "views": 1929,
+   "views": 1930,
    "likes": 14,
    "comments": 3,
    "shares": 4,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 36563,
+   "avg_watch_ms": 36580,
    "engagement_rate": 1.14
   },
   {
@@ -1374,7 +1422,7 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 71,
+   "views": 72,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -2030,7 +2078,7 @@
    "series": "Other",
    "published": "2026-10-30",
    "hook": "The first Grand Theft Auto began as a cops and robbers game called Race 'n' Chase, and pub",
-   "views": 143,
+   "views": 144,
    "likes": 3,
    "comments": 0,
    "shares": 0,
@@ -2062,15 +2110,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1021,
+   "views": 1022,
    "likes": 15,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0805,
-   "avg_watch_ms": 24070,
-   "engagement_rate": 1.76
+   "completion": 0.08,
+   "avg_watch_ms": 23940,
+   "engagement_rate": 1.75
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -2142,15 +2190,15 @@
    "series": "Other",
    "published": "2026-10-29",
    "hook": "Two weeks after four people stole the show with No Man's Sky at the 2013 VGX awards, a flo",
-   "views": 162,
+   "views": 163,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0179,
-   "avg_watch_ms": 9110,
-   "engagement_rate": 1.35
+   "completion": 0.0178,
+   "avg_watch_ms": 9080,
+   "engagement_rate": 1.34
   },
   {
    "post_id": "6ae3e2d1306acfe3053b74bb",
@@ -2324,9 +2372,9 @@
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0319,
-   "avg_watch_ms": 14870,
-   "engagement_rate": 4.24
+   "completion": 0.0318,
+   "avg_watch_ms": 14830,
+   "engagement_rate": 4.23
   },
   {
    "post_id": "6ae12f096b03cf2a37fe7dda",
@@ -2414,7 +2462,7 @@
    "series": "Final Fantasy",
    "published": "2026-10-26",
    "hook": "The Final Fantasy III that Americans played on the SNES in 1994 was really Final Fantasy V",
-   "views": 144,
+   "views": 145,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -2452,9 +2500,9 @@
    "shares": 1,
    "saves": 2,
    "follows": 0,
-   "completion": 0.0233,
-   "avg_watch_ms": 11390,
-   "engagement_rate": 4.72
+   "completion": 0.0231,
+   "avg_watch_ms": 11310,
+   "engagement_rate": 4.67
   },
   {
    "post_id": "6adfabb35ac5166b9091f583",
@@ -2517,8 +2565,8 @@
    "saves": 0,
    "follows": 0,
    "completion": 0.037,
-   "avg_watch_ms": 14700,
-   "engagement_rate": 5.05
+   "avg_watch_ms": 14670,
+   "engagement_rate": 5.02
   },
   {
    "post_id": "6adea0963a3f8f7ab1927fc3",
@@ -2670,7 +2718,7 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 365,
+   "views": 367,
    "likes": 13,
    "comments": 1,
    "shares": 0,
@@ -2740,9 +2788,9 @@
    "shares": 0,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0688,
-   "avg_watch_ms": 19240,
-   "engagement_rate": 5.73
+   "completion": 0.0685,
+   "avg_watch_ms": 19200,
+   "engagement_rate": 5.71
   },
   {
    "post_id": "6adbcc2592a56f607a3bebbc",
@@ -2772,8 +2820,8 @@
    "shares": 1,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0561,
-   "avg_watch_ms": 16240,
+   "completion": 0.0559,
+   "avg_watch_ms": 16200,
    "engagement_rate": 1.84
   },
   {
@@ -2830,15 +2878,15 @@
    "series": "Fire Emblem",
    "published": "2026-10-22",
    "hook": "Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
-   "views": 809,
+   "views": 812,
    "likes": 16,
    "comments": 1,
    "shares": 1,
    "saves": 2,
    "follows": 0,
    "completion": 0.0545,
-   "avg_watch_ms": 19140,
-   "engagement_rate": 2.71
+   "avg_watch_ms": 19180,
+   "engagement_rate": 2.7
   },
   {
    "post_id": "6ada7e408062f400a7c959dc",
@@ -3029,8 +3077,8 @@
    "saves": 0,
    "follows": 0,
    "completion": 0.0193,
-   "avg_watch_ms": 13870,
-   "engagement_rate": 3.89
+   "avg_watch_ms": 13980,
+   "engagement_rate": 3.88
   },
   {
    "post_id": "6ad7e0597da23a6a32468e3e",
@@ -3045,8 +3093,8 @@
    "saves": 1,
    "follows": 0,
    "completion": 0.0182,
-   "avg_watch_ms": 11790,
-   "engagement_rate": 4.17
+   "avg_watch_ms": 11760,
+   "engagement_rate": 4.15
   },
   {
    "post_id": "6ad7df3d554c3ac405ea55fc",
@@ -3495,22 +3543,6 @@
    "completion": 0.0725,
    "avg_watch_ms": 11070,
    "engagement_rate": 6.61
-  },
-  {
-   "post_id": "6ad6114dc15addba9ff16080",
-   "platform": "tiktok",
-   "series": "WoW",
-   "published": "2026-09-05",
-   "hook": "WoW had a real pandemic in 2005 and it ended up in a medical journal. Did you play during ",
-   "views": 260,
-   "likes": 8,
-   "comments": 1,
-   "shares": 2,
-   "saves": 2,
-   "follows": 1,
-   "completion": 0.0436,
-   "avg_watch_ms": 7730,
-   "engagement_rate": 5.6
   },
   {
    "post_id": "eQdRQKIiME0",
