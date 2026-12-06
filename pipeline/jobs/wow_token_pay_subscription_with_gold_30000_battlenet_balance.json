@@ -1,0 +1,23 @@
+{
+ "slug": "wow_token_pay_subscription_with_gold_30000_battlenet_balance",
+ "series": "WORLD OF WARCRAFT",
+ "accent": "#f0b323",
+ "deep": "#2a1a03",
+ "voice": "justin",
+ "footage": "wow_3.mp4",
+ "footage_offset": 14,
+ "title": "WoW Let You Pay Your Subscription With Gold, Starting at 30,000",
+ "hook": "In 2015 Blizzard set the first WoW Token at 30,000 gold, and suddenly a month of Warcraft could be paid for without touching a credit card. Have you ever bought game time with gold?",
+ "hashtags": "#wow #gaminghistory #wowtoken #blizzard #worldofwarcraft",
+ "sources": [
+  "https://worldofwarcraft.blizzard.com/en-us/news/18141101/introducing-the-wow-token",
+  "https://www.gameinformer.com/b/news/archive/2015/03/02/blizzard-to-allow-players-to-buy-gold-with-real-money.aspx",
+  "https://www.gamespot.com/articles/wow-s-new-token-system-goes-live-tomorrow/1100-6426435/",
+  "https://gameinformer.com/b/news/archive/2015/04/07/world-of-warcraft-subscription-tokens-now-live",
+  "https://blizzardwatch.com/2015/04/07/wow-token-arriving-on-us-realms-april-7/",
+  "https://www.pcgamesn.com/world-of-warcraft/blizzard-introduce-wow-token-which-is-like-eves-plex-for-world-of-warcraft",
+  "https://worldofwarcraft.blizzard.com/en-us/news/20542016/trade-a-wow-token-for-battle-net-balance",
+  "https://www.pcgamer.com/wow-tokens-can-now-be-converted-into-battlenet-balance-and-spent-in-other-blizzard-games/"
+ ],
+ "script": "Did you know you can pay for World of Warcraft with gold instead of real money? On March second, 2015, Blizzard announced the WoW Token. It went live on American realms in April of that year. The idea was simple. One player buys a token from the shop for twenty dollars and lists it on the auction house. Another player buys it with gold and redeems it for thirty days of game time. Blizzard set the opening price at thirty thousand gold. After that the price moved with supply and demand, and players could not set their own price. Outlets compared it to PLEX in EVE Online, which had let players trade game time for years. Blizzard had another reason too. It said most gold sold by third party services came from stolen accounts, and the token gave players a safe way to buy gold. In February 2017 the token got a second use. You could convert one into fifteen dollars of Battle.net balance and spend it on other Blizzard games, like Hearthstone and Overwatch. So a player who farmed enough gold could buy things in Hearthstone without spending a cent. Have you ever paid for a month of WoW with gold? Follow for more gaming history."
+}
