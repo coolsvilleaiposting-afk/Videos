@@ -1,32 +1,43 @@
 {
- "generated": "2026-12-05T10:40:28+00:00",
+ "generated": "2026-12-06T10:18:12+00:00",
  "followers": {
   "tiktok": 20,
   "instagram": 20
  },
- "channel_median_tiktok_views": 286,
+ "channel_median_tiktok_views": 280,
  "series": {
-  "WoW": {
-   "posts": 14,
-   "median_views": 348,
-   "mean_views": 704,
-   "engagement_per_view": 0.0502,
-   "avg_watch_s": 16.6,
-   "follows": 9,
-   "ig_median_views": 1185,
-   "yt_posts": 14,
-   "yt_median_views": 4
+  "Fire Emblem": {
+   "posts": 4,
+   "median_views": 369,
+   "mean_views": 421,
+   "engagement_per_view": 0.0325,
+   "avg_watch_s": 11.4,
+   "follows": 0,
+   "ig_median_views": 1084,
+   "yt_posts": 3,
+   "yt_median_views": 2
   },
   "Other": {
    "posts": 16,
    "median_views": 106,
    "mean_views": 121,
    "engagement_per_view": 0.0752,
-   "avg_watch_s": 7.6,
+   "avg_watch_s": 7.5,
    "follows": 3,
-   "ig_median_views": 258,
+   "ig_median_views": 252,
    "yt_posts": 12,
    "yt_median_views": 3
+  },
+  "WoW": {
+   "posts": 13,
+   "median_views": 329,
+   "mean_views": 683,
+   "engagement_per_view": 0.0479,
+   "avg_watch_s": 17.0,
+   "follows": 6,
+   "ig_median_views": 1185,
+   "yt_posts": 14,
+   "yt_median_views": 4
   },
   "Resident Evil": {
    "posts": 3,
@@ -62,11 +73,11 @@
    "yt_median_views": 1
   },
   "OSRS": {
-   "posts": 6,
-   "median_views": 313,
-   "mean_views": 511,
-   "engagement_per_view": 0.0456,
-   "avg_watch_s": 15.7,
+   "posts": 5,
+   "median_views": 305,
+   "mean_views": 444,
+   "engagement_per_view": 0.0446,
+   "avg_watch_s": 16.7,
    "follows": 3,
    "ig_median_views": 1225,
    "yt_posts": 4,
@@ -76,65 +87,102 @@
    "posts": 6,
    "median_views": 338,
    "mean_views": 397,
-   "engagement_per_view": 0.0487,
+   "engagement_per_view": 0.0491,
    "avg_watch_s": 10.5,
    "follows": 2,
    "ig_median_views": 1201,
    "yt_posts": 5,
    "yt_median_views": 1
-  },
-  "Fire Emblem": {
-   "posts": 4,
-   "median_views": 369,
-   "mean_views": 421,
-   "engagement_per_view": 0.0325,
-   "avg_watch_s": 11.7,
-   "follows": 0,
-   "ig_median_views": 997,
-   "yt_posts": 3,
-   "yt_median_views": 2
   }
  },
  "weights": {
-  "WoW": 3.0,
-  "OSRS": 2.43,
-  "Final Fantasy": 2.11,
-  "Kingdom Hearts": 2.0,
-  "Zelda": 2.05,
-  "Fire Emblem": 2.43,
-  "Resident Evil": 2.91
+  "WoW": 2.98,
+  "OSRS": 2.47,
+  "Final Fantasy": 2.16,
+  "Kingdom Hearts": 2.04,
+  "Zelda": 2.09,
+  "Fire Emblem": 2.45,
+  "Resident Evil": 2.97
  },
  "share": {
-  "WoW": 0.177,
+  "WoW": 0.174,
   "OSRS": 0.144,
-  "Final Fantasy": 0.125,
-  "Kingdom Hearts": 0.118,
-  "Zelda": 0.121,
-  "Fire Emblem": 0.144,
-  "Resident Evil": 0.172
+  "Final Fantasy": 0.126,
+  "Kingdom Hearts": 0.119,
+  "Zelda": 0.122,
+  "Fire Emblem": 0.143,
+  "Resident Evil": 0.173
  },
  "lessons": [
-  "Series ranked by weight: WoW 18%, Resident Evil 17%, OSRS 14%, Fire Emblem 14%, Final Fantasy 12%, Zelda 12%, Kingdom Hearts 12%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1022v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
+  "Series ranked by weight: WoW 17%, Resident Evil 17%, OSRS 14%, Fire Emblem 14%, Final Fantasy 13%, Zelda 12%, Kingdom Hearts 12%",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1027v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
   "Weakest hooks: 32v  | 24v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
-  "Best completion: 9% Nearly 450,000 people voted to bring a 2007 backup | 8% In October 2008 Blizzard turned Stormwind into a z | 7% He never beat the raid but Blizzard made him an ac"
+  "Best completion: 9% Nearly 450,000 people voted to bring a 2007 backup | 8% In October 2008 Blizzard turned Stormwind into a z | 8% A 1998 game is still the highest rated of all time"
  ],
  "posts": [
+  {
+   "post_id": "6b14e3e0e88af05f67fced6d",
+   "platform": "instagram",
+   "series": "Fire Emblem",
+   "published": "2026-12-06",
+   "hook": "In 1996 Fire Emblem: Genealogy of the Holy War invented the weapon triangle and the marria",
+   "views": 1084,
+   "likes": 21,
+   "comments": 0,
+   "shares": 0,
+   "saves": 7,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 11607,
+   "engagement_rate": 2.58
+  },
+  {
+   "post_id": "6b14a4556768f126b0830c6d",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-05",
+   "hook": "The first Monster Hunter hit the PlayStation 2 in 2004 and only really caught on in Japan,",
+   "views": 132,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 14379,
+   "engagement_rate": 0.76
+  },
+  {
+   "post_id": "6b1465084f235e12e5eb41b2",
+   "platform": "instagram",
+   "series": "WoW",
+   "published": "2026-12-05",
+   "hook": "Every October since 2010, thousands of pink-haired gnomes have raced from Dun Morogh to Bo",
+   "views": 121,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 12530,
+   "engagement_rate": 0.83
+  },
   {
    "post_id": "6b138c832009a5de85a58397",
    "platform": "instagram",
    "series": "WoW",
    "published": "2026-12-05",
    "hook": "In 2011 Blizzard put about 2,000 of World of Warcraft's original server blades on eBay, ea",
-   "views": 1409,
-   "likes": 13,
+   "views": 1472,
+   "likes": 14,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 24890,
-   "engagement_rate": 0.92
+   "avg_watch_ms": 24715,
+   "engagement_rate": 0.95
   },
   {
    "post_id": "6b134d9752803ba4f964cda3",
@@ -142,14 +190,14 @@
    "series": "Other",
    "published": "2026-12-04",
    "hook": "On November 9, 2004 Halo 2 sold about 2.4 million copies in 24 hours, around $125 million,",
-   "views": 135,
+   "views": 136,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9998,
+   "avg_watch_ms": 9926,
    "engagement_rate": 0.74
   },
   {
@@ -158,14 +206,14 @@
    "series": "Resident Evil",
    "published": "2026-12-04",
    "hook": "In 2012 Capcom had more than 600 people working on Resident Evil 6, its biggest production",
-   "views": 139,
+   "views": 140,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10763,
+   "avg_watch_ms": 10685,
    "engagement_rate": 0
   },
   {
@@ -190,14 +238,14 @@
    "series": "Other",
    "published": "2026-12-03",
    "hook": "In spring 1996 Looking Glass started Thief as Dark Camelot, a sword game where you played ",
-   "views": 197,
+   "views": 198,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9578,
+   "avg_watch_ms": 9547,
    "engagement_rate": 0.51
   },
   {
@@ -238,15 +286,15 @@
    "series": "Other",
    "published": "2026-12-02",
    "hook": "Kirby's creator was 19, the character was named Twinkle Popo until the game was finished, ",
-   "views": 283,
+   "views": 284,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11101,
-   "engagement_rate": 0.71
+   "avg_watch_ms": 11060,
+   "engagement_rate": 0.7
   },
   {
    "post_id": "6b10694657f9d86866063f84",
@@ -254,14 +302,14 @@
    "series": "Resident Evil",
    "published": "2026-12-02",
    "hook": "In 2012 Capcom shipped about 90,000 copies of Resident Evil Revelations with the title pri",
-   "views": 1252,
+   "views": 1253,
    "likes": 19,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 21322,
+   "avg_watch_ms": 21304,
    "engagement_rate": 1.68
   },
   {
@@ -286,14 +334,14 @@
    "series": "Other",
    "published": "2026-12-01",
    "hook": "In February 2013 Ubisoft delayed a finished Rayman Legends from Wii U to September so it c",
-   "views": 1120,
+   "views": 1121,
    "likes": 12,
    "comments": 0,
    "shares": 1,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17440,
+   "avg_watch_ms": 17427,
    "engagement_rate": 1.25
   },
   {
@@ -318,14 +366,14 @@
    "series": "WoW",
    "published": "2026-12-01",
    "hook": "On October 27, 2010 Blizzard warned that Deathwing would pick zones in Azeroth each day an",
-   "views": 1289,
+   "views": 1290,
    "likes": 20,
    "comments": 3,
    "shares": 5,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 29596,
+   "avg_watch_ms": 29572,
    "engagement_rate": 2.33
   },
   {
@@ -350,14 +398,14 @@
    "series": "Resident Evil",
    "published": "2026-11-30",
    "hook": "In January 2019 Capcom released a Resident Evil 2 demo with a 30-minute clock that never s",
-   "views": 1421,
+   "views": 1423,
    "likes": 24,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 29563,
+   "avg_watch_ms": 29567,
    "engagement_rate": 1.76
   },
   {
@@ -414,15 +462,15 @@
    "series": "WoW",
    "published": "2026-11-29",
    "hook": "In June 2014 a pandaren named Doubleagent hit WoW's level cap after more than 170 days of ",
-   "views": 1484,
+   "views": 1487,
    "likes": 12,
    "comments": 0,
    "shares": 29,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 26887,
-   "engagement_rate": 2.9
+   "avg_watch_ms": 26886,
+   "engagement_rate": 2.89
   },
   {
    "post_id": "6b0b5a674230581ad2fb1d2f",
@@ -517,7 +565,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0.0069,
-   "avg_watch_ms": 14000,
+   "avg_watch_ms": 13150,
    "engagement_rate": 0.75
   },
   {
@@ -629,7 +677,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0.0139,
-   "avg_watch_ms": 4790,
+   "avg_watch_ms": 4150,
    "engagement_rate": 16.13
   },
   {
@@ -782,14 +830,14 @@
    "series": "Other",
    "published": "2026-11-23",
    "hook": "Last card in a Delta Reign pack and it's Meowscarada ex. What's your best pull from this s",
-   "views": 123,
+   "views": 124,
    "likes": 2,
    "comments": 0,
    "shares": 3,
    "saves": 0,
    "follows": 0,
-   "completion": 0.007,
-   "avg_watch_ms": 3540,
+   "completion": 0.0069,
+   "avg_watch_ms": 3500,
    "engagement_rate": 4.27
   },
   {
@@ -862,14 +910,14 @@
    "series": "WoW",
    "published": "2026-11-22",
    "hook": "In February 2010 the guild Ensidia killed the 25-man Lich King on the day the fight went l",
-   "views": 1930,
+   "views": 1935,
    "likes": 14,
    "comments": 3,
    "shares": 4,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 36580,
+   "avg_watch_ms": 36534,
    "engagement_rate": 1.14
   },
   {
@@ -1428,9 +1476,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0278,
-   "avg_watch_ms": 13810,
-   "engagement_rate": 1.49
+   "completion": 0.0274,
+   "avg_watch_ms": 13660,
+   "engagement_rate": 1.47
   },
   {
    "post_id": "6af3c64c994354f4e9cf2d17",
@@ -1956,9 +2004,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 1,
-   "completion": 0.0456,
-   "avg_watch_ms": 14950,
-   "engagement_rate": 3.15
+   "completion": 0.0455,
+   "avg_watch_ms": 14920,
+   "engagement_rate": 3.14
   },
   {
    "post_id": "6ae687b60da2bf5c5a193e24",
@@ -2110,14 +2158,14 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1022,
+   "views": 1027,
    "likes": 15,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.08,
-   "avg_watch_ms": 23940,
+   "completion": 0.0799,
+   "avg_watch_ms": 23910,
    "engagement_rate": 1.75
   },
   {
@@ -2468,9 +2516,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0333,
-   "avg_watch_ms": 12530,
-   "engagement_rate": 0.75
+   "completion": 0.0331,
+   "avg_watch_ms": 12460,
+   "engagement_rate": 0.74
   },
   {
    "post_id": "6adff8c2a33bdc030e1d36dd",
@@ -2718,15 +2766,15 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 367,
+   "views": 369,
    "likes": 13,
    "comments": 1,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0381,
-   "avg_watch_ms": 21240,
-   "engagement_rate": 4.15
+   "completion": 0.0379,
+   "avg_watch_ms": 21250,
+   "engagement_rate": 4.12
   },
   {
    "post_id": "6adcd60dc67f18dfbce3f748",
@@ -2884,8 +2932,8 @@
    "shares": 1,
    "saves": 2,
    "follows": 0,
-   "completion": 0.0545,
-   "avg_watch_ms": 19180,
+   "completion": 0.0543,
+   "avg_watch_ms": 19140,
    "engagement_rate": 2.7
   },
   {
@@ -3486,15 +3534,15 @@
    "series": "Zelda",
    "published": "2026-09-07",
    "hook": "A 1998 game is still the highest rated of all time. 99 on Metacritic and nothing has touch",
-   "views": 937,
+   "views": 938,
    "likes": 65,
    "comments": 5,
    "shares": 2,
-   "saves": 6,
+   "saves": 7,
    "follows": 1,
    "completion": 0.0832,
    "avg_watch_ms": 10780,
-   "engagement_rate": 9.22
+   "engagement_rate": 9.34
   },
   {
    "post_id": "6ad6114dc15addba9ff16083",
@@ -3511,38 +3559,6 @@
    "completion": 0.0479,
    "avg_watch_ms": 10860,
    "engagement_rate": 7.8
-  },
-  {
-   "post_id": "6ad6114dc15addba9ff16082",
-   "platform": "tiktok",
-   "series": "OSRS",
-   "published": "2026-09-06",
-   "hook": "June 6, 2006. One party, one bug, and Falador turned into a warzone. Were you online for i",
-   "views": 848,
-   "likes": 29,
-   "comments": 1,
-   "shares": 2,
-   "saves": 3,
-   "follows": 0,
-   "completion": 0.0621,
-   "avg_watch_ms": 10720,
-   "engagement_rate": 4.82
-  },
-  {
-   "post_id": "6ad6114dc15addba9ff16081",
-   "platform": "tiktok",
-   "series": "WoW",
-   "published": "2026-09-06",
-   "hook": "He never beat the raid but Blizzard made him an achievement anyway. Do you still yell his ",
-   "views": 991,
-   "likes": 50,
-   "comments": 3,
-   "shares": 0,
-   "saves": 4,
-   "follows": 3,
-   "completion": 0.0725,
-   "avg_watch_ms": 11070,
-   "engagement_rate": 6.61
   },
   {
    "post_id": "eQdRQKIiME0",
