@@ -1,11 +1,33 @@
 {
- "generated": "2026-12-07T10:33:12+00:00",
+ "generated": "2026-12-08T10:14:12+00:00",
  "followers": {
   "tiktok": 20,
   "instagram": 20
  },
- "channel_median_tiktok_views": 268,
+ "channel_median_tiktok_views": 257,
  "series": {
+  "Zelda": {
+   "posts": 5,
+   "median_views": 280,
+   "mean_views": 289,
+   "engagement_per_view": 0.0375,
+   "avg_watch_s": 10.4,
+   "follows": 1,
+   "ig_median_views": 1201,
+   "yt_posts": 5,
+   "yt_median_views": 2
+  },
+  "Other": {
+   "posts": 16,
+   "median_views": 106,
+   "mean_views": 121,
+   "engagement_per_view": 0.0751,
+   "avg_watch_s": 7.5,
+   "follows": 3,
+   "ig_median_views": 247,
+   "yt_posts": 14,
+   "yt_median_views": 7
+  },
   "Resident Evil": {
    "posts": 3,
    "median_views": 382,
@@ -13,27 +35,16 @@
    "engagement_per_view": 0.0721,
    "avg_watch_s": 9.4,
    "follows": 0,
-   "ig_median_views": 1187,
+   "ig_median_views": 1178,
    "yt_posts": 12,
    "yt_median_views": 21
-  },
-  "Other": {
-   "posts": 16,
-   "median_views": 106,
-   "mean_views": 121,
-   "engagement_per_view": 0.0752,
-   "avg_watch_s": 7.5,
-   "follows": 3,
-   "ig_median_views": 247,
-   "yt_posts": 14,
-   "yt_median_views": 7
   },
   "WoW": {
    "posts": 12,
    "median_views": 325,
    "mean_views": 657,
    "engagement_per_view": 0.0445,
-   "avg_watch_s": 17.4,
+   "avg_watch_s": 17.3,
    "follows": 5,
    "ig_median_views": 1185,
    "yt_posts": 13,
@@ -51,11 +62,11 @@
    "yt_median_views": 2
   },
   "Final Fantasy": {
-   "posts": 8,
-   "median_views": 323,
-   "mean_views": 335,
-   "engagement_per_view": 0.0538,
-   "avg_watch_s": 12.4,
+   "posts": 7,
+   "median_views": 379,
+   "mean_views": 345,
+   "engagement_per_view": 0.0561,
+   "avg_watch_s": 13.4,
    "follows": 1,
    "ig_median_views": 1155,
    "yt_posts": 3,
@@ -73,68 +84,105 @@
    "yt_median_views": 62
   },
   "OSRS": {
-   "posts": 5,
-   "median_views": 305,
-   "mean_views": 444,
-   "engagement_per_view": 0.0446,
-   "avg_watch_s": 16.7,
-   "follows": 3,
+   "posts": 4,
+   "median_views": 303,
+   "mean_views": 296,
+   "engagement_per_view": 0.0364,
+   "avg_watch_s": 18.3,
+   "follows": 1,
    "ig_median_views": 1225,
    "yt_posts": 1,
    "yt_median_views": 28
-  },
-  "Zelda": {
-   "posts": 5,
-   "median_views": 280,
-   "mean_views": 289,
-   "engagement_per_view": 0.0375,
-   "avg_watch_s": 10.4,
-   "follows": 1,
-   "ig_median_views": 1201,
-   "yt_posts": 5,
-   "yt_median_views": 2
   }
  },
  "weights": {
-  "WoW": 2.8,
-  "OSRS": 2.46,
-  "Final Fantasy": 2.25,
-  "Kingdom Hearts": 2.13,
-  "Zelda": 1.73,
-  "Fire Emblem": 2.44,
+  "WoW": 2.92,
+  "OSRS": 2.59,
+  "Final Fantasy": 2.86,
+  "Kingdom Hearts": 2.22,
+  "Zelda": 1.81,
+  "Fire Emblem": 2.55,
   "Resident Evil": 3.0
  },
  "share": {
-  "WoW": 0.167,
-  "OSRS": 0.146,
-  "Final Fantasy": 0.134,
-  "Kingdom Hearts": 0.127,
-  "Zelda": 0.103,
-  "Fire Emblem": 0.145,
-  "Resident Evil": 0.178
+  "WoW": 0.163,
+  "OSRS": 0.144,
+  "Final Fantasy": 0.159,
+  "Kingdom Hearts": 0.124,
+  "Zelda": 0.101,
+  "Fire Emblem": 0.142,
+  "Resident Evil": 0.167
  },
  "lessons": [
-  "Series ranked by weight: Resident Evil 18%, WoW 17%, OSRS 15%, Fire Emblem 14%, Final Fantasy 13%, Kingdom Hearts 13%, Zelda 10%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1039v Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m | 1030v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
+  "Series ranked by weight: Resident Evil 17%, WoW 16%, Final Fantasy 16%, OSRS 14%, Fire Emblem 14%, Kingdom Hearts 12%, Zelda 10%",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1032v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 812v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
   "Weakest hooks: 32v  | 24v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
-  "Best completion: 9% Nearly 450,000 people voted to bring a 2007 backup | 8% In October 2008 Blizzard turned Stormwind into a z | 8% 12 million subscribers, all paying $15 a month. Mo"
+  "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 8% 12 million subscribers, all paying $15 a month. Mo | 9% No last words. No warning. That was the point. Did"
  ],
  "posts": [
+  {
+   "post_id": "6b174bbb96aaab3f7cb814f6",
+   "platform": "instagram",
+   "series": "Zelda",
+   "published": "2026-12-08",
+   "hook": "In December 2011 Nintendo finally published the official Zelda timeline, and it splits int",
+   "views": 1131,
+   "likes": 14,
+   "comments": 0,
+   "shares": 0,
+   "saves": 4,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 12596,
+   "engagement_rate": 1.59
+  },
+  {
+   "post_id": "6b174bbb96aaab3f7cb814f5",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-07",
+   "hook": "Epic revealed Fortnite in December 2011, but the Battle Royale mode that made it famous wa",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 3438,
+   "engagement_rate": 33.33
+  },
+  {
+   "post_id": "6b170b689976a37702d23318",
+   "platform": "instagram",
+   "series": "Resident Evil",
+   "published": "2026-12-07",
+   "hook": "In 1998 Capcom hid a Resident Evil 2 mode where you play as a six foot block of tofu armed",
+   "views": 184,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 9682,
+   "engagement_rate": 0.54
+  },
   {
    "post_id": "6b16227e366782d983795d36",
    "platform": "instagram",
    "series": "Resident Evil",
    "published": "2026-12-07",
    "hook": "Resident Evil Outbreak put four players online on the PS2 in 2004 with no voice chat, just",
-   "views": 1348,
+   "views": 1365,
    "likes": 21,
    "comments": 0,
    "shares": 2,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19623,
-   "engagement_rate": 1.93
+   "avg_watch_ms": 19574,
+   "engagement_rate": 1.9
   },
   {
    "post_id": "6b15e2724118c44fd063cd10",
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-12-06",
    "hook": "Dragon Quest V let monsters join your party in 1992, nearly four years before Pok\u00e9mon reac",
-   "views": 112,
+   "views": 113,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 7866,
-   "engagement_rate": 0.89
+   "avg_watch_ms": 7799,
+   "engagement_rate": 0.88
   },
   {
    "post_id": "6b15a2d7a2be4426f0e8d179",
@@ -158,14 +206,14 @@
    "series": "WoW",
    "published": "2026-12-06",
    "hook": "In 2015 Blizzard set the first WoW Token at 30,000 gold, and suddenly a month of Warcraft ",
-   "views": 1227,
+   "views": 1229,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19331,
+   "avg_watch_ms": 19303,
    "engagement_rate": 0.57
   },
   {
@@ -174,15 +222,15 @@
    "series": "Fire Emblem",
    "published": "2026-12-06",
    "hook": "In 1996 Fire Emblem: Genealogy of the Holy War invented the weapon triangle and the marria",
-   "views": 1186,
-   "likes": 23,
+   "views": 1192,
+   "likes": 24,
    "comments": 0,
-   "shares": 0,
+   "shares": 1,
    "saves": 7,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11333,
-   "engagement_rate": 2.53
+   "avg_watch_ms": 11397,
+   "engagement_rate": 2.68
   },
   {
    "post_id": "6b14a4556768f126b0830c6d",
@@ -238,15 +286,15 @@
    "series": "Other",
    "published": "2026-12-04",
    "hook": "On November 9, 2004 Halo 2 sold about 2.4 million copies in 24 hours, around $125 million,",
-   "views": 136,
+   "views": 137,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9926,
-   "engagement_rate": 0.74
+   "avg_watch_ms": 9855,
+   "engagement_rate": 0.73
   },
   {
    "post_id": "6b130ef74a2748a7a8491e2e",
@@ -350,15 +398,15 @@
    "series": "Resident Evil",
    "published": "2026-12-02",
    "hook": "In 2012 Capcom shipped about 90,000 copies of Resident Evil Revelations with the title pri",
-   "views": 1253,
+   "views": 1254,
    "likes": 19,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 21304,
-   "engagement_rate": 1.68
+   "avg_watch_ms": 21286,
+   "engagement_rate": 1.67
   },
   {
    "post_id": "6b0f92293585ba71834bb275",
@@ -398,14 +446,14 @@
    "series": "Resident Evil",
    "published": "2026-12-01",
    "hook": "Capcom's RE Engine debuted with Resident Evil 7 in 2017, but Capcom says the RE stands for",
-   "views": 176,
+   "views": 177,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10052,
+   "avg_watch_ms": 10002,
    "engagement_rate": 0
   },
   {
@@ -430,14 +478,14 @@
    "series": "Other",
    "published": "2026-11-30",
    "hook": "In 1992 Super Mario Kart began as a two-player F-Zero, and the first prototype had men in ",
-   "views": 438,
+   "views": 439,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11408,
+   "avg_watch_ms": 11381,
    "engagement_rate": 1.14
   },
   {
@@ -884,8 +932,8 @@
    "shares": 3,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0069,
-   "avg_watch_ms": 3500,
+   "completion": 0.0068,
+   "avg_watch_ms": 3480,
    "engagement_rate": 4.27
   },
   {
@@ -958,15 +1006,15 @@
    "series": "WoW",
    "published": "2026-11-22",
    "hook": "In February 2010 the guild Ensidia killed the 25-man Lich King on the day the fight went l",
-   "views": 1938,
+   "views": 1939,
    "likes": 14,
    "comments": 3,
    "shares": 4,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 36468,
-   "engagement_rate": 1.14
+   "avg_watch_ms": 36445,
+   "engagement_rate": 1.13
   },
   {
    "post_id": "6b0238950d1793d4d124272a",
@@ -1102,14 +1150,14 @@
    "series": "WoW",
    "published": "2026-11-19",
    "hook": "Players built WoW's one life Hardcore challenge themselves with a fan addon, and on August",
-   "views": 1236,
+   "views": 1237,
    "likes": 6,
    "comments": 0,
    "shares": 2,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 49257,
+   "avg_watch_ms": 49238,
    "engagement_rate": 0.73
   },
   {
@@ -1518,7 +1566,7 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 72,
+   "views": 74,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -2180,9 +2228,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0431,
-   "avg_watch_ms": 6700,
-   "engagement_rate": 2.24
+   "completion": 0.043,
+   "avg_watch_ms": 6680,
+   "engagement_rate": 2.22
   },
   {
    "post_id": "6ae50902604760eba927faaa",
@@ -2206,15 +2254,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1030,
+   "views": 1032,
    "likes": 15,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0796,
-   "avg_watch_ms": 23950,
-   "engagement_rate": 1.75
+   "completion": 0.0793,
+   "avg_watch_ms": 23910,
+   "engagement_rate": 1.73
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -2420,9 +2468,9 @@
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0734,
+   "completion": 0.0732,
    "avg_watch_ms": 19090,
-   "engagement_rate": 5.6
+   "engagement_rate": 5.59
   },
   {
    "post_id": "6ae25181894ff6512f1c0f2e",
@@ -2468,9 +2516,9 @@
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0318,
-   "avg_watch_ms": 14830,
-   "engagement_rate": 4.23
+   "completion": 0.0316,
+   "avg_watch_ms": 14760,
+   "engagement_rate": 4.21
   },
   {
    "post_id": "6ae12f096b03cf2a37fe7dda",
@@ -3038,15 +3086,15 @@
    "series": "WoW",
    "published": "2026-10-22",
    "hook": "#worldofwarcraft #ahnqiraj #didyouknow #gaminghistory ",
-   "views": 40,
+   "views": 41,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0455,
-   "avg_watch_ms": 16610,
-   "engagement_rate": 2.94
+   "completion": 0.0444,
+   "avg_watch_ms": 16290,
+   "engagement_rate": 2.86
   },
   {
    "post_id": "6ad97a374d406f12a36de45f",
@@ -3102,15 +3150,15 @@
    "series": "OSRS",
    "published": "2026-10-21",
    "hook": "#runescape #osrs #pvp #wilderness #didyouknow",
-   "views": 305,
+   "views": 306,
    "likes": 5,
    "comments": 3,
    "shares": 1,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0579,
-   "avg_watch_ms": 19080,
-   "engagement_rate": 3.56
+   "completion": 0.0577,
+   "avg_watch_ms": 19040,
+   "engagement_rate": 3.55
   },
   {
    "post_id": "6ad8e2ea96845fa7ac6e6792",
@@ -3172,9 +3220,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0193,
-   "avg_watch_ms": 13980,
-   "engagement_rate": 3.88
+   "completion": 0.0192,
+   "avg_watch_ms": 13960,
+   "engagement_rate": 3.87
   },
   {
    "post_id": "6ad7e0597da23a6a32468e3e",
@@ -3543,38 +3591,6 @@
    "completion": 0.0415,
    "avg_watch_ms": 8220,
    "engagement_rate": 4.21
-  },
-  {
-   "post_id": "6ad6114dc15addba9ff16086",
-   "platform": "tiktok",
-   "series": "Final Fantasy",
-   "published": "2026-09-08",
-   "hook": "It was supposed to be Square's last game. Instead it became one of the biggest franchises ",
-   "views": 268,
-   "likes": 7,
-   "comments": 0,
-   "shares": 1,
-   "saves": 0,
-   "follows": 0,
-   "completion": 0.0146,
-   "avg_watch_ms": 5450,
-   "engagement_rate": 3.2
-  },
-  {
-   "post_id": "6ad6114dc15addba9ff16085",
-   "platform": "tiktok",
-   "series": "OSRS",
-   "published": "2026-09-08",
-   "hook": "Nearly 450,000 people voted to bring a 2007 backup back online. Now it's bigger than the m",
-   "views": 1039,
-   "likes": 55,
-   "comments": 5,
-   "shares": 1,
-   "saves": 1,
-   "follows": 2,
-   "completion": 0.0884,
-   "avg_watch_ms": 10560,
-   "engagement_rate": 7.15
   },
   {
    "post_id": "eQdRQKIiME0",
