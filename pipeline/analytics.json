@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-12T10:12:13+00:00",
+ "generated": "2026-12-13T10:11:55+00:00",
  "followers": {
   "instagram": 21,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 163,
  "series": {
+  "OSRS": {
+   "posts": 4,
+   "median_views": 303,
+   "mean_views": 296,
+   "engagement_per_view": 0.0364,
+   "avg_watch_s": 18.3,
+   "follows": 1,
+   "ig_median_views": 1223,
+   "yt_posts": 1,
+   "yt_median_views": 28
+  },
+  "Other": {
+   "posts": 16,
+   "median_views": 106,
+   "mean_views": 121,
+   "engagement_per_view": 0.075,
+   "avg_watch_s": 7.5,
+   "follows": 3,
+   "ig_median_views": 199,
+   "yt_posts": 15,
+   "yt_median_views": 10
+  },
+  "WoW": {
+   "posts": 11,
+   "median_views": 324,
+   "mean_views": 652,
+   "engagement_per_view": 0.0403,
+   "avg_watch_s": 17.9,
+   "follows": 2,
+   "ig_median_views": 1185,
+   "yt_posts": 12,
+   "yt_median_views": 10
+  },
   "Zelda": {
    "posts": 4,
    "median_views": 295,
@@ -16,17 +49,6 @@
    "ig_median_views": 1201,
    "yt_posts": 4,
    "yt_median_views": 8
-  },
-  "Other": {
-   "posts": 16,
-   "median_views": 106,
-   "mean_views": 121,
-   "engagement_per_view": 0.075,
-   "avg_watch_s": 7.5,
-   "follows": 3,
-   "ig_median_views": 223,
-   "yt_posts": 15,
-   "yt_median_views": 10
   },
   "Fire Emblem": {
    "posts": 3,
@@ -61,17 +83,6 @@
    "yt_posts": 1,
    "yt_median_views": 61
   },
-  "OSRS": {
-   "posts": 4,
-   "median_views": 303,
-   "mean_views": 296,
-   "engagement_per_view": 0.0364,
-   "avg_watch_s": 18.3,
-   "follows": 1,
-   "ig_median_views": 1225,
-   "yt_posts": 1,
-   "yt_median_views": 28
-  },
   "Resident Evil": {
    "posts": 1,
    "median_views": 455,
@@ -82,17 +93,6 @@
    "ig_median_views": 1169,
    "yt_posts": 12,
    "yt_median_views": 23
-  },
-  "WoW": {
-   "posts": 11,
-   "median_views": 323,
-   "mean_views": 652,
-   "engagement_per_view": 0.0403,
-   "avg_watch_s": 17.9,
-   "follows": 2,
-   "ig_median_views": 1185,
-   "yt_posts": 12,
-   "yt_median_views": 10
   }
  },
  "weights": {
@@ -115,26 +115,74 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1041v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1042v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
   "Weakest hooks: 32v  | 24v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
+  {
+   "post_id": "6b1de50c14ea1dcd3812f5b4",
+   "platform": "instagram",
+   "series": "OSRS",
+   "published": "2026-12-13",
+   "hook": "On June 6, 2006 a RuneScape house party for the first level 99 Construction turned into th",
+   "views": 138,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 15084,
+   "engagement_rate": 0.72
+  },
+  {
+   "post_id": "6b1de50c14ea1dcd3812f5b3",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-12",
+   "hook": "In February 2021 Josef Fares offered a thousand dollars to anyone who got bored of It Take",
+   "views": 129,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 15381,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b1da284d54222c915c759f8",
+   "platform": "instagram",
+   "series": "WoW",
+   "published": "2026-12-12",
+   "hook": "In October 2006 Blizzard sent its own staff to the South Park offices to help shoot Make L",
+   "views": 143,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 17979,
+   "engagement_rate": 0.7
+  },
   {
    "post_id": "6b1cc0795770ea005a3bb37d",
    "platform": "instagram",
    "series": "Zelda",
    "published": "2026-12-12",
    "hook": "Tears of the Kingdom started out as a pile of DLC ideas for Breath of the Wild, then sold ",
-   "views": 469,
-   "likes": 3,
+   "views": 1150,
+   "likes": 9,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13947,
-   "engagement_rate": 0.85
+   "avg_watch_ms": 14211,
+   "engagement_rate": 0.87
   },
   {
    "post_id": "6b1c7e6e33f509bc9f3d00cd",
@@ -142,14 +190,14 @@
    "series": "Other",
    "published": "2026-12-11",
    "hook": "The Simpsons Hit & Run was pitched to its publisher as GTA for kids back in 2003, and a se",
-   "views": 120,
+   "views": 121,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13324,
+   "avg_watch_ms": 13215,
    "engagement_rate": 0
   },
   {
@@ -158,15 +206,15 @@
    "series": "Fire Emblem",
    "published": "2026-12-11",
    "hook": "In December 2008 Europe got Fire Emblem: Shadow Dragon, the first Fire Emblem you could pl",
-   "views": 273,
-   "likes": 4,
+   "views": 638,
+   "likes": 6,
    "comments": 0,
    "shares": 2,
-   "saves": 3,
+   "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12071,
-   "engagement_rate": 3.3
+   "avg_watch_ms": 12562,
+   "engagement_rate": 1.88
   },
   {
    "post_id": "6b1b77f451ea0cfcd5982e49",
@@ -414,14 +462,14 @@
    "series": "Fire Emblem",
    "published": "2026-12-06",
    "hook": "In 1996 Fire Emblem: Genealogy of the Holy War invented the weapon triangle and the marria",
-   "views": 1192,
+   "views": 1193,
    "likes": 24,
    "comments": 0,
    "shares": 1,
    "saves": 7,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11397,
+   "avg_watch_ms": 11395,
    "engagement_rate": 2.68
   },
   {
@@ -1422,14 +1470,14 @@
    "series": "Other",
    "published": "2026-11-17",
    "hook": "Riot announced its first game on October 7, 2008 as League of Legends: Clash of Fates. The",
-   "views": 1301,
+   "views": 1302,
    "likes": 11,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 27209,
+   "avg_watch_ms": 27186,
    "engagement_rate": 1
   },
   {
@@ -2446,14 +2494,14 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1041,
+   "views": 1042,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0797,
-   "avg_watch_ms": 23950,
+   "completion": 0.0794,
+   "avg_watch_ms": 23880,
    "engagement_rate": 1.82
   },
   {
@@ -2660,9 +2708,9 @@
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0732,
-   "avg_watch_ms": 19090,
-   "engagement_rate": 5.59
+   "completion": 0.0729,
+   "avg_watch_ms": 19010,
+   "engagement_rate": 5.56
   },
   {
    "post_id": "6ae25181894ff6512f1c0f2e",
@@ -2686,14 +2734,14 @@
    "series": "Final Fantasy",
    "published": "2026-10-28",
    "hook": "Final Fantasy VII started life as a Super Nintendo game in 1994, and Square only jumped to",
-   "views": 1362,
+   "views": 1363,
    "likes": 11,
    "comments": 0,
    "shares": 4,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15227,
+   "avg_watch_ms": 15215,
    "engagement_rate": 1.17
   },
   {
@@ -2798,7 +2846,7 @@
    "series": "Final Fantasy",
    "published": "2026-10-26",
    "hook": "The Final Fantasy III that Americans played on the SNES in 1994 was really Final Fantasy V",
-   "views": 145,
+   "views": 146,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -3029,7 +3077,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 5410,
+   "avg_watch_ms": 5370,
    "engagement_rate": 3.45
   },
   {
@@ -3054,7 +3102,7 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 369,
+   "views": 372,
    "likes": 13,
    "comments": 1,
    "shares": 0,
@@ -3246,7 +3294,7 @@
    "series": "OSRS",
    "published": "2026-10-22",
    "hook": "#gaminghistory #didyouknow #runescape #millennial ",
-   "views": 257,
+   "views": 258,
    "likes": 4,
    "comments": 1,
    "shares": 0,
@@ -3300,9 +3348,9 @@
    "shares": 1,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0631,
-   "avg_watch_ms": 20690,
-   "engagement_rate": 7.61
+   "completion": 0.0629,
+   "avg_watch_ms": 20660,
+   "engagement_rate": 7.59
   },
   {
    "post_id": "6ad952c874c167bb5d779e4c",
@@ -3422,15 +3470,15 @@
    "series": "WoW",
    "published": "2026-10-20",
    "hook": "Blizzard announced the pandaren as an April Fools prank in 2002. Ten years later the panda",
-   "views": 323,
+   "views": 324,
    "likes": 10,
    "comments": 1,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0.0181,
-   "avg_watch_ms": 11730,
-   "engagement_rate": 4.14
+   "avg_watch_ms": 11690,
+   "engagement_rate": 4.12
   },
   {
    "post_id": "6ad7df3d554c3ac405ea55fc",
