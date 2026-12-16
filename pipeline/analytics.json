@@ -1,66 +1,11 @@
 {
- "generated": "2026-12-15T10:17:08+00:00",
+ "generated": "2026-12-16T10:18:11+00:00",
  "followers": {
   "instagram": 22,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 164,
  "series": {
-  "Fire Emblem": {
-   "posts": 3,
-   "median_views": 336,
-   "mean_views": 428,
-   "engagement_per_view": 0.0226,
-   "avg_watch_s": 13.3,
-   "follows": 0,
-   "ig_median_views": 997,
-   "yt_posts": 2,
-   "yt_median_views": 17
-  },
-  "Other": {
-   "posts": 16,
-   "median_views": 106,
-   "mean_views": 122,
-   "engagement_per_view": 0.0745,
-   "avg_watch_s": 7.5,
-   "follows": 3,
-   "ig_median_views": 146,
-   "yt_posts": 13,
-   "yt_median_views": 18
-  },
-  "Final Fantasy": {
-   "posts": 6,
-   "median_views": 281,
-   "mean_views": 301,
-   "engagement_per_view": 0.0434,
-   "avg_watch_s": 13.3,
-   "follows": 0,
-   "ig_median_views": 1155,
-   "yt_posts": 3,
-   "yt_median_views": 9
-  },
-  "Resident Evil": {
-   "posts": 1,
-   "median_views": 456,
-   "mean_views": 456,
-   "engagement_per_view": 0.0461,
-   "avg_watch_s": 14.7,
-   "follows": 0,
-   "ig_median_views": 1168,
-   "yt_posts": 13,
-   "yt_median_views": 24
-  },
-  "Kingdom Hearts": {
-   "posts": 2,
-   "median_views": 230,
-   "mean_views": 230,
-   "engagement_per_view": 0.0648,
-   "avg_watch_s": 14.0,
-   "follows": 0,
-   "ig_median_views": 136,
-   "yt_posts": 2,
-   "yt_median_views": 37
-  },
   "OSRS": {
    "posts": 4,
    "median_views": 303,
@@ -68,20 +13,20 @@
    "engagement_per_view": 0.0364,
    "avg_watch_s": 18.3,
    "follows": 1,
-   "ig_median_views": 1223,
+   "ig_median_views": 1201,
    "yt_posts": 2,
    "yt_median_views": 67
   },
-  "WoW": {
-   "posts": 11,
-   "median_views": 325,
-   "mean_views": 653,
-   "engagement_per_view": 0.0402,
-   "avg_watch_s": 17.9,
-   "follows": 2,
-   "ig_median_views": 1185,
-   "yt_posts": 10,
-   "yt_median_views": 61
+  "Other": {
+   "posts": 16,
+   "median_views": 106,
+   "mean_views": 122,
+   "engagement_per_view": 0.0744,
+   "avg_watch_s": 7.5,
+   "follows": 3,
+   "ig_median_views": 145,
+   "yt_posts": 13,
+   "yt_median_views": 18
   },
   "Zelda": {
    "posts": 4,
@@ -90,9 +35,64 @@
    "engagement_per_view": 0.0325,
    "avg_watch_s": 11.2,
    "follows": 0,
-   "ig_median_views": 1201,
+   "ig_median_views": 1193,
    "yt_posts": 5,
    "yt_median_views": 10
+  },
+  "Fire Emblem": {
+   "posts": 3,
+   "median_views": 336,
+   "mean_views": 429,
+   "engagement_per_view": 0.0226,
+   "avg_watch_s": 13.3,
+   "follows": 0,
+   "ig_median_views": 1163,
+   "yt_posts": 2,
+   "yt_median_views": 17
+  },
+  "Final Fantasy": {
+   "posts": 6,
+   "median_views": 281,
+   "mean_views": 301,
+   "engagement_per_view": 0.0434,
+   "avg_watch_s": 13.3,
+   "follows": 0,
+   "ig_median_views": 1159,
+   "yt_posts": 3,
+   "yt_median_views": 9
+  },
+  "Resident Evil": {
+   "posts": 1,
+   "median_views": 456,
+   "mean_views": 456,
+   "engagement_per_view": 0.0461,
+   "avg_watch_s": 14.6,
+   "follows": 0,
+   "ig_median_views": 1168,
+   "yt_posts": 13,
+   "yt_median_views": 24
+  },
+  "Kingdom Hearts": {
+   "posts": 2,
+   "median_views": 231,
+   "mean_views": 231,
+   "engagement_per_view": 0.0647,
+   "avg_watch_s": 14.0,
+   "follows": 0,
+   "ig_median_views": 139,
+   "yt_posts": 2,
+   "yt_median_views": 37
+  },
+  "WoW": {
+   "posts": 11,
+   "median_views": 326,
+   "mean_views": 653,
+   "engagement_per_view": 0.0402,
+   "avg_watch_s": 17.8,
+   "follows": 2,
+   "ig_median_views": 1185,
+   "yt_posts": 10,
+   "yt_median_views": 61
   }
  },
  "weights": {
@@ -115,26 +115,74 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1045v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
-  "Weakest hooks: 32v  | 24v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
+  "Top hooks: 4137v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1046v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Weakest hooks: 32v  | 26v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
+  {
+   "post_id": "6b21d6426b45c4ecd4162343",
+   "platform": "instagram",
+   "series": "OSRS",
+   "published": "2026-12-16",
+   "hook": "In 2002 Andrew Gower hoped maybe 5,000 players would pay $5 a month for RuneScape members.",
+   "views": 118,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 9598,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b21d6426b45c4ecd4162344",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-15",
+   "hook": "LucasArts offered BioWare a Star Wars RPG set in the movie era, and about 75 developers ch",
+   "views": 125,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10719,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b219235174175712d3cacd9",
+   "platform": "instagram",
+   "series": "Zelda",
+   "published": "2026-12-15",
+   "hook": "In 2000 Nintendo showed a realistic Link fighting Ganondorf on GameCube, then in 2001 it r",
+   "views": 1128,
+   "likes": 11,
+   "comments": 0,
+   "shares": 1,
+   "saves": 3,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 16231,
+   "engagement_rate": 1.33
+  },
   {
    "post_id": "6b20c6d7fe743fe2931b867f",
    "platform": "instagram",
    "series": "Fire Emblem",
    "published": "2026-12-15",
    "hook": "In 1997 Nintendo broadcast four Fire Emblem episodes by satellite to the Super Famicom, wi",
-   "views": 614,
-   "likes": 23,
+   "views": 1258,
+   "likes": 44,
    "comments": 0,
-   "shares": 2,
-   "saves": 6,
+   "shares": 8,
+   "saves": 13,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15179,
-   "engagement_rate": 5.05
+   "avg_watch_ms": 16425,
+   "engagement_rate": 5.17
   },
   {
    "post_id": "6b20836abf48bb265982d237",
@@ -158,15 +206,15 @@
    "series": "Final Fantasy",
    "published": "2026-12-14",
    "hook": "Final Fantasy Crystal Chronicles brought the series back to Nintendo in 2004 after nearly ",
-   "views": 1086,
+   "views": 1110,
    "likes": 14,
    "comments": 0,
    "shares": 0,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15006,
-   "engagement_rate": 1.66
+   "avg_watch_ms": 14824,
+   "engagement_rate": 1.62
   },
   {
    "post_id": "6b1f3338fed8ea0a0704702c",
@@ -174,14 +222,14 @@
    "series": "Resident Evil",
    "published": "2026-12-14",
    "hook": "Alone in the Dark came out in 1992 and Sweet Home in 1989, but the genre had no name until",
-   "views": 131,
+   "views": 132,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9294,
+   "avg_watch_ms": 9305,
    "engagement_rate": 0.76
   },
   {
@@ -190,14 +238,14 @@
    "series": "Other",
    "published": "2026-12-13",
    "hook": "Irrational's 2002 pitch for BioShock had no Rapture at all. You were a cult deprogrammer s",
-   "views": 139,
+   "views": 140,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10726,
+   "avg_watch_ms": 10674,
    "engagement_rate": 0
   },
   {
@@ -206,14 +254,14 @@
    "series": "Kingdom Hearts",
    "published": "2026-12-13",
    "hook": "Kingdom Hearts launched on PlayStation 2 in 2002, and Xbox owners could not play a single ",
-   "views": 136,
+   "views": 139,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11493,
+   "avg_watch_ms": 11317,
    "engagement_rate": 0
   },
   {
@@ -222,15 +270,15 @@
    "series": "OSRS",
    "published": "2026-12-13",
    "hook": "On June 6, 2006 a RuneScape house party for the first level 99 Construction turned into th",
-   "views": 139,
+   "views": 140,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 14977,
-   "engagement_rate": 0.72
+   "avg_watch_ms": 15235,
+   "engagement_rate": 0.71
   },
   {
    "post_id": "6b1de50c14ea1dcd3812f5b3",
@@ -238,14 +286,14 @@
    "series": "Other",
    "published": "2026-12-12",
    "hook": "In February 2021 Josef Fares offered a thousand dollars to anyone who got bored of It Take",
-   "views": 132,
+   "views": 133,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15036,
+   "avg_watch_ms": 14923,
    "engagement_rate": 0
   },
   {
@@ -254,15 +302,15 @@
    "series": "WoW",
    "published": "2026-12-12",
    "hook": "In October 2006 Blizzard sent its own staff to the South Park offices to help shoot Make L",
-   "views": 145,
+   "views": 146,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17857,
-   "engagement_rate": 0.69
+   "avg_watch_ms": 17735,
+   "engagement_rate": 0.68
   },
   {
    "post_id": "6b1cc0795770ea005a3bb37d",
@@ -286,14 +334,14 @@
    "series": "Other",
    "published": "2026-12-11",
    "hook": "The Simpsons Hit & Run was pitched to its publisher as GTA for kids back in 2003, and a se",
-   "views": 122,
+   "views": 124,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13108,
+   "avg_watch_ms": 13062,
    "engagement_rate": 0
   },
   {
@@ -302,14 +350,14 @@
    "series": "Fire Emblem",
    "published": "2026-12-11",
    "hook": "In December 2008 Europe got Fire Emblem: Shadow Dragon, the first Fire Emblem you could pl",
-   "views": 639,
+   "views": 640,
    "likes": 6,
    "comments": 0,
    "shares": 2,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12542,
+   "avg_watch_ms": 12540,
    "engagement_rate": 1.88
   },
   {
@@ -318,15 +366,15 @@
    "series": "Final Fantasy",
    "published": "2026-12-11",
    "hook": "Final Fantasy III launched in Japan in 1990 and nobody outside Japan could buy it until th",
-   "views": 121,
+   "views": 122,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 8915,
-   "engagement_rate": 0.83
+   "avg_watch_ms": 8839,
+   "engagement_rate": 0.82
   },
   {
    "post_id": "6b1b365265777d71ac0f4f47",
@@ -334,14 +382,14 @@
    "series": "Other",
    "published": "2026-12-10",
    "hook": "In 2001 Onimusha became the first PlayStation 2 game to pass a million copies, and this we",
-   "views": 119,
+   "views": 121,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 5122,
+   "avg_watch_ms": 5649,
    "engagement_rate": 0
   },
   {
@@ -350,14 +398,14 @@
    "series": "Kingdom Hearts",
    "published": "2026-12-10",
    "hook": "Haley Joel Osment was an Oscar nominee at eleven and has voiced Sora in every Kingdom Hear",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 2282,
+   "avg_watch_ms": 1925,
    "engagement_rate": 0
   },
   {
@@ -366,15 +414,15 @@
    "series": "OSRS",
    "published": "2026-12-10",
    "hook": "A game frozen in 2007 passed 240,000 players online at once in August 2025, enough to rank",
-   "views": 298,
+   "views": 299,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12076,
-   "engagement_rate": 1.01
+   "avg_watch_ms": 12040,
+   "engagement_rate": 1
   },
   {
    "post_id": "6b19ede2d03e7f048bf1404e",
@@ -414,14 +462,14 @@
    "series": "WoW",
    "published": "2026-12-09",
    "hook": "On April 15, 2010 Blizzard put a 25 dollar flying horse in the WoW store and more than 140",
-   "views": 135,
+   "views": 137,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15453,
+   "avg_watch_ms": 15611,
    "engagement_rate": 0
   },
   {
@@ -462,14 +510,14 @@
    "series": "Zelda",
    "published": "2026-12-08",
    "hook": "In December 2011 Nintendo finally published the official Zelda timeline, and it splits int",
-   "views": 1147,
+   "views": 1148,
    "likes": 14,
    "comments": 0,
    "shares": 0,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12586,
+   "avg_watch_ms": 12574,
    "engagement_rate": 1.57
   },
   {
@@ -558,15 +606,15 @@
    "series": "Fire Emblem",
    "published": "2026-12-06",
    "hook": "In 1996 Fire Emblem: Genealogy of the Holy War invented the weapon triangle and the marria",
-   "views": 1193,
-   "likes": 24,
+   "views": 1194,
+   "likes": 25,
    "comments": 0,
    "shares": 1,
    "saves": 7,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11395,
-   "engagement_rate": 2.68
+   "avg_watch_ms": 11390,
+   "engagement_rate": 2.76
   },
   {
    "post_id": "6b14a4556768f126b0830c6d",
@@ -574,15 +622,15 @@
    "series": "Other",
    "published": "2026-12-05",
    "hook": "The first Monster Hunter hit the PlayStation 2 in 2004 and only really caught on in Japan,",
-   "views": 134,
+   "views": 135,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 14277,
-   "engagement_rate": 0.75
+   "avg_watch_ms": 14723,
+   "engagement_rate": 0.74
   },
   {
    "post_id": "6b1465084f235e12e5eb41b2",
@@ -590,15 +638,15 @@
    "series": "WoW",
    "published": "2026-12-05",
    "hook": "Every October since 2010, thousands of pink-haired gnomes have raced from Dun Morogh to Bo",
-   "views": 122,
+   "views": 124,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12431,
-   "engagement_rate": 0.82
+   "avg_watch_ms": 12636,
+   "engagement_rate": 0.81
   },
   {
    "post_id": "6b138c832009a5de85a58397",
@@ -606,14 +654,14 @@
    "series": "WoW",
    "published": "2026-12-05",
    "hook": "In 2011 Blizzard put about 2,000 of World of Warcraft's original server blades on eBay, ea",
-   "views": 1477,
+   "views": 1479,
    "likes": 14,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 24669,
+   "avg_watch_ms": 24702,
    "engagement_rate": 0.95
   },
   {
@@ -702,14 +750,14 @@
    "series": "WoW",
    "published": "2026-12-03",
    "hook": "In September 2005 a raid boss debuff escaped Zul'Gurub, killed low-level players in second",
-   "views": 151,
+   "views": 152,
    "likes": 0,
    "comments": 0,
    "shares": 1,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16110,
+   "avg_watch_ms": 15995,
    "engagement_rate": 0.66
   },
   {
@@ -782,15 +830,15 @@
    "series": "Resident Evil",
    "published": "2026-12-01",
    "hook": "Capcom's RE Engine debuted with Resident Evil 7 in 2017, but Capcom says the RE stands for",
-   "views": 178,
-   "likes": 0,
+   "views": 179,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10058,
-   "engagement_rate": 0
+   "avg_watch_ms": 10374,
+   "engagement_rate": 0.56
   },
   {
    "post_id": "6b0e3c45290921f1e35d5f8c",
@@ -990,14 +1038,14 @@
    "series": "Fire Emblem",
    "published": "2026-11-27",
    "hook": "#fireemblem ",
-   "views": 136,
+   "views": 138,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0.0069,
-   "avg_watch_ms": 13150,
+   "avg_watch_ms": 13060,
    "engagement_rate": 0.75
   },
   {
@@ -1262,14 +1310,14 @@
    "series": "Other",
    "published": "2026-11-23",
    "hook": "Last card in a Delta Reign pack and it's Meowscarada ex. What's your best pull from this s",
-   "views": 128,
+   "views": 129,
    "likes": 2,
    "comments": 0,
    "shares": 3,
    "saves": 0,
    "follows": 0,
    "completion": 0.0068,
-   "avg_watch_ms": 3460,
+   "avg_watch_ms": 3430,
    "engagement_rate": 4.27
   },
   {
@@ -1886,14 +1934,14 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 24,
+   "views": 26,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 3170,
+   "avg_watch_ms": 3250,
    "engagement_rate": 0
   },
   {
@@ -1902,7 +1950,7 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 75,
+   "views": 79,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -2590,14 +2638,14 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1045,
+   "views": 1046,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0792,
-   "avg_watch_ms": 23870,
+   "completion": 0.0789,
+   "avg_watch_ms": 23780,
    "engagement_rate": 1.82
   },
   {
@@ -2676,9 +2724,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0178,
-   "avg_watch_ms": 9080,
-   "engagement_rate": 1.34
+   "completion": 0.0176,
+   "avg_watch_ms": 9040,
+   "engagement_rate": 1.33
   },
   {
    "post_id": "6ae3e2d1306acfe3053b74bb",
@@ -3044,9 +3092,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0369,
-   "avg_watch_ms": 14670,
-   "engagement_rate": 5.01
+   "completion": 0.0368,
+   "avg_watch_ms": 14630,
+   "engagement_rate": 5
   },
   {
    "post_id": "6adea0963a3f8f7ab1927fc3",
@@ -3141,8 +3189,8 @@
    "saves": 1,
    "follows": 0,
    "completion": 0.0116,
-   "avg_watch_ms": 7760,
-   "engagement_rate": 2.99
+   "avg_watch_ms": 7740,
+   "engagement_rate": 2.98
   },
   {
    "post_id": "6add46379fe4f7b81da38a83",
@@ -3230,7 +3278,7 @@
    "series": "WoW",
    "published": "2026-10-23",
    "hook": "WoW sold 240,000 copies in its first 24 hours in November 2004 and all 40 launch servers f",
-   "views": 433,
+   "views": 434,
    "likes": 19,
    "comments": 1,
    "shares": 0,
@@ -3428,9 +3476,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0435,
-   "avg_watch_ms": 15980,
-   "engagement_rate": 2.78
+   "completion": 0.0426,
+   "avg_watch_ms": 15640,
+   "engagement_rate": 2.7
   },
   {
    "post_id": "6ad97a374d406f12a36de45f",
@@ -3438,15 +3486,15 @@
    "series": "Kingdom Hearts",
    "published": "2026-10-22",
    "hook": "#didyouknow #disney #mickeymouse #kingdomhearts ",
-   "views": 414,
+   "views": 415,
    "likes": 23,
    "comments": 1,
    "shares": 1,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0629,
-   "avg_watch_ms": 20660,
-   "engagement_rate": 7.59
+   "completion": 0.0628,
+   "avg_watch_ms": 20610,
+   "engagement_rate": 7.57
   },
   {
    "post_id": "6ad952c874c167bb5d779e4c",
@@ -3566,15 +3614,15 @@
    "series": "WoW",
    "published": "2026-10-20",
    "hook": "Blizzard announced the pandaren as an April Fools prank in 2002. Ten years later the panda",
-   "views": 325,
+   "views": 326,
    "likes": 10,
    "comments": 1,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0.018,
-   "avg_watch_ms": 11660,
-   "engagement_rate": 4.11
+   "avg_watch_ms": 11630,
+   "engagement_rate": 4.1
   },
   {
    "post_id": "6ad7df3d554c3ac405ea55fc",
