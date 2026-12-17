@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-14T10:20:00+00:00",
+ "fetched": "2026-12-17T10:11:51+00:00",
  "channel_id": "UCvqNyI3jmHN1doZ2xCeEsIg",
  "range": {
-  "startDate": "2026-11-16",
-  "endDate": "2026-12-14"
+  "startDate": "2026-11-19",
+  "endDate": "2026-12-17"
  },
  "columns": [
   "video",
@@ -20,10 +20,10 @@
  "rows": [
   [
    "eQdRQKIiME0",
-   1423,
-   1055,
-   645,
-   52.35999999999999,
+   1428,
+   1058,
+   647,
+   52.33,
    36,
    16,
    1,
@@ -32,7 +32,7 @@
   ],
   [
    "zkNxtMqPrQM",
-   1199,
+   1200,
    877,
    691,
    68.83,
@@ -44,10 +44,10 @@
   ],
   [
    "b3DasE8UDUQ",
-   862,
-   620,
-   299,
-   42.19,
+   866,
+   623,
+   301,
+   42.3,
    28,
    9,
    3,
@@ -56,7 +56,7 @@
   ],
   [
    "7jkV7uKepew",
-   679,
+   681,
    468,
    151,
    25.670000000000005,
@@ -68,13 +68,25 @@
   ],
   [
    "XR8y2IKKHwo",
-   487,
+   490,
    355,
    188,
    48.1,
    31,
    2,
    0,
+   0,
+   0
+  ],
+  [
+   "ICYHK3hvopg",
+   465,
+   326,
+   137,
+   35.1,
+   24,
+   5,
+   1,
    0,
    0
   ],
@@ -86,6 +98,18 @@
    70.63,
    55,
    3,
+   0,
+   0,
+   0
+  ],
+  [
+   "n8UrvsTtxbw",
+   184,
+   68,
+   36,
+   33.84,
+   23,
+   1,
    0,
    0,
    0
@@ -104,10 +128,10 @@
   ],
   [
    "mXz5vx5M01E",
-   170,
-   62,
+   172,
+   64,
    25,
-   30.930000000000003,
+   30.17,
    21,
    1,
    0,
@@ -116,7 +140,7 @@
   ],
   [
    "iiDv5tPsvCM",
-   162,
+   165,
    106,
    71,
    57.85,
@@ -128,10 +152,10 @@
   ],
   [
    "IZnxdmsdUEk",
-   141,
-   67,
-   26,
-   29.109999999999996,
+   140,
+   66,
+   25,
+   29.299999999999997,
    21,
    1,
    0,
@@ -140,7 +164,7 @@
   ],
   [
    "gwqjp4oCOqU",
-   136,
+   138,
    76,
    40,
    45.37,
@@ -152,7 +176,7 @@
   ],
   [
    "p7P6Fz6fRs8",
-   110,
+   113,
    56,
    21,
    31.53,
@@ -176,7 +200,7 @@
   ],
   [
    "Qi2hk819ZPk",
-   95,
+   97,
    50,
    19,
    33.63,
@@ -188,10 +212,10 @@
   ],
   [
    "dWdO_aRmHEI",
-   95,
-   59,
+   97,
+   60,
    17,
-   25.7,
+   25.55,
    16,
    2,
    0,
@@ -200,10 +224,10 @@
   ],
   [
    "wEd0Abk5z5s",
-   92,
-   45,
+   95,
+   46,
    39,
-   75.92,
+   74.82,
    50,
    0,
    0,
@@ -211,20 +235,8 @@
    0
   ],
   [
-   "ICYHK3hvopg",
-   91,
-   64,
-   25,
-   32.64,
-   22,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "MRp1aHPzMBA",
-   90,
+   91,
    38,
    12,
    26.479999999999997,
@@ -248,7 +260,7 @@
   ],
   [
    "_PXK8ZFQm8c",
-   76,
+   78,
    29,
    12,
    37.81,
@@ -260,10 +272,10 @@
   ],
   [
    "IbUo7zrVJN8",
-   67,
+   68,
    51,
    11,
-   19.12,
+   19.08,
    13,
    0,
    0,
@@ -271,20 +283,8 @@
    0
   ],
   [
-   "n8UrvsTtxbw",
-   65,
-   22,
-   22,
-   58.28,
-   40,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "FbK_uPr5ZmQ",
-   60,
+   61,
    18,
    4,
    19.57,
@@ -295,12 +295,72 @@
    0
   ],
   [
+   "goJu1Unw6OU",
+   56,
+   25,
+   8,
+   27.810000000000002,
+   18,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "uWGgH2jKeWg",
-   52,
-   28,
-   9,
-   30.459999999999997,
-   20,
+   56,
+   31,
+   11,
+   32.47,
+   21,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "7HjubXn9ng8",
+   51,
+   14,
+   6,
+   34.59,
+   22,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "8Dw2gGHfEX0",
+   48,
+   19,
+   10,
+   40.24,
+   30,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "onNgim5znx8",
+   48,
+   22,
+   5,
+   19.54,
+   13,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "zhqm9aNdQs8",
+   45,
+   23,
+   7,
+   23.38,
+   17,
    0,
    0,
    0,
@@ -343,18 +403,6 @@
    0
   ],
   [
-   "7HjubXn9ng8",
-   40,
-   13,
-   4,
-   29.15,
-   19,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "Gi88lXg6tgU",
    40,
    16,
@@ -367,12 +415,12 @@
    0
   ],
   [
-   "zhqm9aNdQs8",
+   "UAsLJudMKsI",
    39,
-   21,
+   12,
    5,
-   20.86,
-   15,
+   35.67,
+   25,
    0,
    0,
    0,
@@ -380,11 +428,23 @@
   ],
   [
    "9RpinnrOVLU",
-   37,
-   24,
+   38,
+   25,
+   7,
+   23.28,
+   16,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "qAvcOozJdk0",
+   38,
+   10,
+   1,
+   7.86,
    5,
-   19.77,
-   14,
    0,
    0,
    0,
@@ -392,7 +452,7 @@
   ],
   [
    "uKdFKPa7S9E",
-   37,
+   38,
    23,
    7,
    28.53,
@@ -403,12 +463,48 @@
    0
   ],
   [
-   "UAsLJudMKsI",
-   34,
-   11,
+   "A239GosB1lA",
+   35,
+   14,
+   4,
+   23.14,
+   15,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "AuubVh1YQ38",
+   33,
+   13,
+   4,
+   29.25,
+   20,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "7lyusFNRxXo",
+   32,
    5,
-   38.6,
-   27,
+   2,
+   30.11,
+   21,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "BztTdXMm-VM",
+   28,
+   11,
+   4,
+   30.03,
+   20,
    0,
    0,
    0,
@@ -427,32 +523,8 @@
    0
   ],
   [
-   "qAvcOozJdk0",
-   28,
-   8,
-   1,
-   8.59,
-   5,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "BztTdXMm-VM",
-   27,
-   11,
-   4,
-   30.03,
-   20,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "dssj7C7NEUE",
-   26,
+   27,
    11,
    2,
    12.47,
@@ -475,20 +547,20 @@
    0
   ],
   [
-   "25RsEEYzfoo",
-   23,
-   9,
-   3,
-   33.87,
-   23,
-   1,
+   "ruypZcISpRM",
+   24,
+   5,
+   2,
+   43.42,
+   29,
+   0,
    0,
    0,
    0
   ],
   [
    "FaSCcnH5Kpk",
-   22,
+   23,
    6,
    5,
    67.58,
@@ -500,7 +572,7 @@
   ],
   [
    "SRJf7o7hxRk",
-   22,
+   23,
    8,
    2,
    28.1,
@@ -511,24 +583,24 @@
    0
   ],
   [
-   "84jF9p7sBuY",
-   20,
-   4,
-   1,
-   12.689999999999998,
-   8,
+   "yS7SnY2kSaw",
+   23,
+   11,
+   5,
+   38.89,
+   28,
    0,
    0,
    0,
    0
   ],
   [
-   "ruypZcISpRM",
-   20,
-   5,
+   "25RsEEYzfoo",
+   22,
+   8,
    2,
-   43.42,
-   29,
+   24.59,
+   16,
    0,
    0,
    0,
@@ -536,83 +608,11 @@
   ],
   [
    "1Esuk5HlWZY",
-   18,
-   6,
-   3,
-   43.6,
-   32,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "A239GosB1lA",
-   18,
-   9,
-   3,
-   29.189999999999998,
-   19,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "J-0jpFtwVq8",
-   18,
-   3,
-   0,
-   15.629999999999999,
-   10,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "NhOqORJZ6qc",
-   18,
-   3,
-   1,
-   41.05,
-   29,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "M0pJP7Vlbs0",
-   17,
-   3,
-   1,
-   36.3,
-   23,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "cjAI7fTiqXE",
-   16,
-   10,
-   5,
-   54.03,
-   35,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
-   "maaLZR7SZj8",
-   16,
-   3,
-   0,
-   6.58,
+   21,
+   8,
    4,
+   37.85,
+   28,
    0,
    0,
    0,
@@ -1219,6 +1219,36 @@
    "title": "The Simpsons Hit & Run Was Pitched as GTA for Kids",
    "hashtags": "#simpsonshitandrun #gamingnews #gaminghistory #thesimpsons #ps2",
    "published": "2026-12-11"
+  },
+  "goJu1Unw6OU": {
+   "title": "It Takes Two's Director Bet $1,000 You Wouldn't Get Bored",
+   "hashtags": "#ittakestwo #gamingnews #gaminghistory #hazelight #coopgames",
+   "published": "2026-12-12"
+  },
+  "8Dw2gGHfEX0": {
+   "title": "BioShock Began as a Cult Rescue on an Island, Not Rapture",
+   "hashtags": "#bioshock #gamingnews #gaminghistory #rapture #bioshockremake",
+   "published": "2026-12-13"
+  },
+  "onNgim5znx8": {
+   "title": "Spyro Was Green and Almost Named Pete Before He Turned Purple",
+   "hashtags": "#spyro #gamingnews #gaminghistory #spyrothedragon #arealmbeyond",
+   "published": "2026-12-14"
+  },
+  "AuubVh1YQ38": {
+   "title": "The First Online Fire Emblem Hit Europe Before America",
+   "hashtags": "#fireemblem #gaminghistory #nintendods #marth #shadowdragon",
+   "published": "2026-12-11"
+  },
+  "7lyusFNRxXo": {
+   "title": "Blizzard Helped South Park Make a WoW Episode. It Won an Emmy",
+   "hashtags": "#wow #gaminghistory #southpark #worldofwarcraft #blizzard",
+   "published": "2026-12-12"
+  },
+  "yS7SnY2kSaw": {
+   "title": "RuneScape's Falador Massacre Started at a House Party on 6/6/06",
+   "hashtags": "#osrs #gaminghistory #runescape #faladormassacre #mmorpg",
+   "published": "2026-12-13"
   }
  }
 }
