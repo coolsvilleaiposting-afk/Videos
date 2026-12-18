@@ -1,37 +1,59 @@
 {
- "generated": "2026-12-17T10:12:11+00:00",
+ "generated": "2026-12-18T10:11:44+00:00",
  "followers": {
   "instagram": 23,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 164,
  "series": {
-  "Kingdom Hearts": {
-   "posts": 2,
-   "median_views": 231,
-   "mean_views": 231,
-   "engagement_per_view": 0.0647,
-   "avg_watch_s": 14.0,
+  "Resident Evil": {
+   "posts": 1,
+   "median_views": 457,
+   "mean_views": 457,
+   "engagement_per_view": 0.046,
+   "avg_watch_s": 14.6,
    "follows": 0,
-   "ig_median_views": 136,
-   "yt_posts": 2,
+   "ig_median_views": 1167,
+   "yt_posts": 11,
    "yt_median_views": 38
   },
   "Other": {
    "posts": 16,
    "median_views": 106,
    "mean_views": 122,
-   "engagement_per_view": 0.0744,
-   "avg_watch_s": 7.5,
+   "engagement_per_view": 0.0742,
+   "avg_watch_s": 7.4,
    "follows": 3,
-   "ig_median_views": 144,
+   "ig_median_views": 142,
    "yt_posts": 16,
    "yt_median_views": 20
   },
+  "Final Fantasy": {
+   "posts": 6,
+   "median_views": 281,
+   "mean_views": 301,
+   "engagement_per_view": 0.0433,
+   "avg_watch_s": 13.3,
+   "follows": 0,
+   "ig_median_views": 1111,
+   "yt_posts": 2,
+   "yt_median_views": 318
+  },
+  "Kingdom Hearts": {
+   "posts": 2,
+   "median_views": 231,
+   "mean_views": 231,
+   "engagement_per_view": 0.0647,
+   "avg_watch_s": 13.9,
+   "follows": 0,
+   "ig_median_views": 136,
+   "yt_posts": 2,
+   "yt_median_views": 38
+  },
   "WoW": {
    "posts": 11,
-   "median_views": 326,
-   "mean_views": 653,
+   "median_views": 327,
+   "mean_views": 654,
    "engagement_per_view": 0.0402,
    "avg_watch_s": 17.8,
    "follows": 2,
@@ -63,36 +85,14 @@
   },
   "Fire Emblem": {
    "posts": 3,
-   "median_views": 336,
+   "median_views": 337,
    "mean_views": 429,
-   "engagement_per_view": 0.0226,
-   "avg_watch_s": 13.3,
+   "engagement_per_view": 0.0255,
+   "avg_watch_s": 13.2,
    "follows": 0,
    "ig_median_views": 1163,
    "yt_posts": 3,
    "yt_median_views": 13
-  },
-  "Final Fantasy": {
-   "posts": 6,
-   "median_views": 281,
-   "mean_views": 301,
-   "engagement_per_view": 0.0433,
-   "avg_watch_s": 13.3,
-   "follows": 0,
-   "ig_median_views": 1160,
-   "yt_posts": 2,
-   "yt_median_views": 318
-  },
-  "Resident Evil": {
-   "posts": 1,
-   "median_views": 456,
-   "mean_views": 456,
-   "engagement_per_view": 0.0461,
-   "avg_watch_s": 14.6,
-   "follows": 0,
-   "ig_median_views": 1168,
-   "yt_posts": 11,
-   "yt_median_views": 38
   }
  },
  "weights": {
@@ -115,25 +115,73 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4138v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1048v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
-  "Weakest hooks: 32v  | 26v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
+  "Top hooks: 4139v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1049v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Weakest hooks: 32v  | 27v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
   {
-   "post_id": "6b2356ea149c874075e7c50e",
+   "post_id": "6b248d71d5296447a75d43d4",
    "platform": "instagram",
-   "series": "Kingdom Hearts",
+   "series": "Resident Evil",
+   "published": "2026-12-18",
+   "hook": "Capcom and NubyTech shipped a GameCube controller shaped like a bloody chainsaw alongside ",
+   "views": 6,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10320,
+   "engagement_rate": 50
+  },
+  {
+   "post_id": "6b2456ee0607607537c097c5",
+   "platform": "instagram",
+   "series": "Other",
    "published": "2026-12-17",
-   "hook": "Seth Kearsley spent most of 2003 making an 11-minute Kingdom Hearts pilot for Disney, with",
-   "views": 121,
+   "hook": "Game Informer listed a side-scrolling Metroid called Dread in June 2005, Nintendo shelved ",
+   "views": 130,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10637,
+   "engagement_rate": 0.77
+  },
+  {
+   "post_id": "6b24230041df495453720007",
+   "platform": "instagram",
+   "series": "Final Fantasy",
+   "published": "2026-12-17",
+   "hook": "In late December 2015 Louis Vuitton's Nicolas Ghesqui\u00e8re revealed his new campaign model o",
+   "views": 115,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11429,
+   "avg_watch_ms": 7544,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b2356ea149c874075e7c50e",
+   "platform": "instagram",
+   "series": "Kingdom Hearts",
+   "published": "2026-12-17",
+   "hook": "Seth Kearsley spent most of 2003 making an 11-minute Kingdom Hearts pilot for Disney, with",
+   "views": 122,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 11349,
    "engagement_rate": 0
   },
   {
@@ -142,14 +190,14 @@
    "series": "Other",
    "published": "2026-12-16",
    "hook": "Capcom printed a disclaimer on Dead Rising's box in 2006 saying it had nothing to do with ",
-   "views": 126,
+   "views": 127,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16130,
+   "avg_watch_ms": 15999,
    "engagement_rate": 0
   },
   {
@@ -158,15 +206,15 @@
    "series": "WoW",
    "published": "2026-12-16",
    "hook": "In January 2010 Blizzard started handing out a bonus loot bag, two extra badges and a shot",
-   "views": 142,
+   "views": 143,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 24076,
-   "engagement_rate": 1.41
+   "avg_watch_ms": 24132,
+   "engagement_rate": 1.4
   },
   {
    "post_id": "6b21d6426b45c4ecd4162343",
@@ -222,15 +270,15 @@
    "series": "Fire Emblem",
    "published": "2026-12-15",
    "hook": "In 1997 Nintendo broadcast four Fire Emblem episodes by satellite to the Super Famicom, wi",
-   "views": 1260,
+   "views": 1261,
    "likes": 44,
    "comments": 0,
    "shares": 8,
    "saves": 13,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16408,
-   "engagement_rate": 5.16
+   "avg_watch_ms": 16395,
+   "engagement_rate": 5.15
   },
   {
    "post_id": "6b20836abf48bb265982d237",
@@ -606,14 +654,14 @@
    "series": "Resident Evil",
    "published": "2026-12-07",
    "hook": "Resident Evil Outbreak put four players online on the PS2 in 2004 with no voice chat, just",
-   "views": 1366,
+   "views": 1367,
    "likes": 21,
    "comments": 0,
    "shares": 2,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19559,
+   "avg_watch_ms": 19547,
    "engagement_rate": 1.9
   },
   {
@@ -1092,9 +1140,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0069,
-   "avg_watch_ms": 13060,
-   "engagement_rate": 0.75
+   "completion": 0.0068,
+   "avg_watch_ms": 12890,
+   "engagement_rate": 0.74
   },
   {
    "post_id": "6b08e3b0b15f2d37f51aaf2f",
@@ -1358,14 +1406,14 @@
    "series": "Other",
    "published": "2026-11-23",
    "hook": "Last card in a Delta Reign pack and it's Meowscarada ex. What's your best pull from this s",
-   "views": 130,
+   "views": 133,
    "likes": 2,
    "comments": 0,
    "shares": 3,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0066,
-   "avg_watch_ms": 3380,
+   "completion": 0.0065,
+   "avg_watch_ms": 3330,
    "engagement_rate": 4.27
   },
   {
@@ -1982,14 +2030,14 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 3250,
+   "avg_watch_ms": 3120,
    "engagement_rate": 0
   },
   {
@@ -2004,9 +2052,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0263,
-   "avg_watch_ms": 13200,
-   "engagement_rate": 1.41
+   "completion": 0.025,
+   "avg_watch_ms": 12560,
+   "engagement_rate": 1.37
   },
   {
    "post_id": "6af3c64c994354f4e9cf2d17",
@@ -2484,9 +2532,9 @@
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0344,
-   "avg_watch_ms": 14190,
-   "engagement_rate": 4.18
+   "completion": 0.0343,
+   "avg_watch_ms": 14150,
+   "engagement_rate": 4.17
   },
   {
    "post_id": "6ae7b135779e852a76a7f68e",
@@ -2654,7 +2702,7 @@
    "series": "Other",
    "published": "2026-10-30",
    "hook": "The first Grand Theft Auto began as a cops and robbers game called Race 'n' Chase, and pub",
-   "views": 144,
+   "views": 145,
    "likes": 3,
    "comments": 0,
    "shares": 0,
@@ -2686,14 +2734,14 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1048,
+   "views": 1049,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0789,
-   "avg_watch_ms": 23780,
+   "completion": 0.0787,
+   "avg_watch_ms": 23840,
    "engagement_rate": 1.82
   },
   {
@@ -3134,7 +3182,7 @@
    "series": "Resident Evil",
    "published": "2026-10-26",
    "hook": "Capcom had Resident Evil 2 about 70 percent done in 1997, with a motorcycle racer named El",
-   "views": 456,
+   "views": 457,
    "likes": 21,
    "comments": 0,
    "shares": 0,
@@ -3230,15 +3278,15 @@
    "series": "Fire Emblem",
    "published": "2026-10-24",
    "hook": "The original Fire Emblem launched on the Famicom in April 1990 and did not get an official",
-   "views": 336,
-   "likes": 8,
+   "views": 337,
+   "likes": 9,
    "comments": 0,
    "shares": 0,
-   "saves": 1,
+   "saves": 2,
    "follows": 0,
    "completion": 0.0116,
    "avg_watch_ms": 7740,
-   "engagement_rate": 2.98
+   "engagement_rate": 3.64
   },
   {
    "post_id": "6add46379fe4f7b81da38a83",
@@ -3262,7 +3310,7 @@
    "series": "Other",
    "published": "2026-10-24",
    "hook": "Shigeru Miyamoto spent more than ten years on one idea: an island everyone would recognize",
-   "views": 145,
+   "views": 146,
    "likes": 1,
    "comments": 0,
    "shares": 3,
@@ -3332,9 +3380,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 2,
-   "completion": 0.0563,
-   "avg_watch_ms": 21030,
-   "engagement_rate": 5.01
+   "completion": 0.0561,
+   "avg_watch_ms": 20960,
+   "engagement_rate": 4.98
   },
   {
    "post_id": "6adbf2530637ff42535ee7bc",
@@ -3422,14 +3470,14 @@
    "series": "WoW",
    "published": "2026-10-22",
    "hook": "In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f",
-   "views": 4138,
+   "views": 4139,
    "likes": 87,
    "comments": 6,
    "shares": 22,
    "saves": 7,
    "follows": 0,
    "completion": 0.0652,
-   "avg_watch_ms": 27630,
+   "avg_watch_ms": 27620,
    "engagement_rate": 3.16
   },
   {
@@ -3540,9 +3588,9 @@
    "shares": 1,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0628,
-   "avg_watch_ms": 20610,
-   "engagement_rate": 7.57
+   "completion": 0.0626,
+   "avg_watch_ms": 20580,
+   "engagement_rate": 7.55
   },
   {
    "post_id": "6ad952c874c167bb5d779e4c",
@@ -3662,15 +3710,15 @@
    "series": "WoW",
    "published": "2026-10-20",
    "hook": "Blizzard announced the pandaren as an April Fools prank in 2002. Ten years later the panda",
-   "views": 326,
+   "views": 327,
    "likes": 10,
    "comments": 1,
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.018,
-   "avg_watch_ms": 11630,
-   "engagement_rate": 4.1
+   "completion": 0.0179,
+   "avg_watch_ms": 11590,
+   "engagement_rate": 4.08
   },
   {
    "post_id": "6ad7df3d554c3ac405ea55fc",
