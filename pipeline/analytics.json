@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-18T10:11:44+00:00",
+ "generated": "2026-12-19T10:18:19+00:00",
  "followers": {
-  "instagram": 23,
+  "instagram": 24,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 164,
  "series": {
+  "Zelda": {
+   "posts": 4,
+   "median_views": 295,
+   "mean_views": 292,
+   "engagement_per_view": 0.0325,
+   "avg_watch_s": 11.2,
+   "follows": 0,
+   "ig_median_views": 1186,
+   "yt_posts": 4,
+   "yt_median_views": 34
+  },
+  "Other": {
+   "posts": 16,
+   "median_views": 106,
+   "mean_views": 123,
+   "engagement_per_view": 0.0742,
+   "avg_watch_s": 7.4,
+   "follows": 3,
+   "ig_median_views": 140,
+   "yt_posts": 16,
+   "yt_median_views": 20
+  },
+  "Fire Emblem": {
+   "posts": 3,
+   "median_views": 337,
+   "mean_views": 429,
+   "engagement_per_view": 0.0255,
+   "avg_watch_s": 13.2,
+   "follows": 0,
+   "ig_median_views": 1157,
+   "yt_posts": 3,
+   "yt_median_views": 13
+  },
   "Resident Evil": {
    "posts": 1,
    "median_views": 457,
@@ -17,23 +50,12 @@
    "yt_posts": 11,
    "yt_median_views": 38
   },
-  "Other": {
-   "posts": 16,
-   "median_views": 106,
-   "mean_views": 122,
-   "engagement_per_view": 0.0742,
-   "avg_watch_s": 7.4,
-   "follows": 3,
-   "ig_median_views": 142,
-   "yt_posts": 16,
-   "yt_median_views": 20
-  },
   "Final Fantasy": {
    "posts": 6,
    "median_views": 281,
    "mean_views": 301,
    "engagement_per_view": 0.0433,
-   "avg_watch_s": 13.3,
+   "avg_watch_s": 13.2,
    "follows": 0,
    "ig_median_views": 1111,
    "yt_posts": 2,
@@ -54,7 +76,7 @@
    "posts": 11,
    "median_views": 327,
    "mean_views": 654,
-   "engagement_per_view": 0.0402,
+   "engagement_per_view": 0.0401,
    "avg_watch_s": 17.8,
    "follows": 2,
    "ig_median_views": 1182,
@@ -71,28 +93,6 @@
    "ig_median_views": 1201,
    "yt_posts": 3,
    "yt_median_views": 29
-  },
-  "Zelda": {
-   "posts": 4,
-   "median_views": 295,
-   "mean_views": 292,
-   "engagement_per_view": 0.0325,
-   "avg_watch_s": 11.2,
-   "follows": 0,
-   "ig_median_views": 1193,
-   "yt_posts": 4,
-   "yt_median_views": 34
-  },
-  "Fire Emblem": {
-   "posts": 3,
-   "median_views": 337,
-   "mean_views": 429,
-   "engagement_per_view": 0.0255,
-   "avg_watch_s": 13.2,
-   "follows": 0,
-   "ig_median_views": 1163,
-   "yt_posts": 3,
-   "yt_median_views": 13
   }
  },
  "weights": {
@@ -121,6 +121,54 @@
  ],
  "posts": [
   {
+   "post_id": "6b25d167f11f8b5ae11aa906",
+   "platform": "instagram",
+   "series": "Zelda",
+   "published": "2026-12-19",
+   "hook": "In 1999 Capcom's Yoshiki Okamoto talked Nintendo into a Game Boy Color Zelda trilogy, one ",
+   "views": 559,
+   "likes": 13,
+   "comments": 0,
+   "shares": 2,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 20843,
+   "engagement_rate": 2.86
+  },
+  {
+   "post_id": "6b259d646b833ff62320893c",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-18",
+   "hook": "In November 2019 Grinding Gear Games announced Path of Exile 2 as a giant update to the fi",
+   "views": 123,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 16222,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b256871a72582fc8b4d9367",
+   "platform": "instagram",
+   "series": "Fire Emblem",
+   "published": "2026-12-18",
+   "hook": "Fire Emblem Radiant Dawn reached the Wii in November 2007 with zero motion controls, GameC",
+   "views": 132,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 13173,
+   "engagement_rate": 0.76
+  },
+  {
    "post_id": "6b248d71d5296447a75d43d4",
    "platform": "instagram",
    "series": "Resident Evil",
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-12-17",
    "hook": "Game Informer listed a side-scrolling Metroid called Dread in June 2005, Nintendo shelved ",
-   "views": 130,
-   "likes": 0,
+   "views": 134,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10637,
-   "engagement_rate": 0.77
+   "avg_watch_ms": 11801,
+   "engagement_rate": 1.49
   },
   {
    "post_id": "6b24230041df495453720007",
@@ -270,15 +318,15 @@
    "series": "Fire Emblem",
    "published": "2026-12-15",
    "hook": "In 1997 Nintendo broadcast four Fire Emblem episodes by satellite to the Super Famicom, wi",
-   "views": 1261,
-   "likes": 44,
+   "views": 1262,
+   "likes": 45,
    "comments": 0,
    "shares": 8,
    "saves": 13,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16395,
-   "engagement_rate": 5.15
+   "avg_watch_ms": 16391,
+   "engagement_rate": 5.23
   },
   {
    "post_id": "6b20836abf48bb265982d237",
@@ -1412,8 +1460,8 @@
    "shares": 3,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0065,
-   "avg_watch_ms": 3330,
+   "completion": 0.0064,
+   "avg_watch_ms": 3280,
    "engagement_rate": 4.27
   },
   {
@@ -2037,7 +2085,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 3120,
+   "avg_watch_ms": 3040,
    "engagement_rate": 0
   },
   {
@@ -2254,14 +2302,14 @@
    "series": "Resident Evil",
    "published": "2026-11-07",
    "hook": "Resident Evil 2 filled two PlayStation discs, about 1.2 GB, and a team of around ten peopl",
-   "views": 1267,
+   "views": 1268,
    "likes": 15,
    "comments": 0,
    "shares": 0,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 18599,
+   "avg_watch_ms": 18588,
    "engagement_rate": 1.58
   },
   {
@@ -2926,7 +2974,7 @@
    "series": "Other",
    "published": "2026-10-28",
    "hook": "The best-selling game ever started as a one-person side project called Cave Game in May 20",
-   "views": 45,
+   "views": 46,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3342,14 +3390,14 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 372,
+   "views": 377,
    "likes": 13,
    "comments": 1,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.04,
-   "avg_watch_ms": 21030,
+   "completion": 0.0399,
+   "avg_watch_ms": 21090,
    "engagement_rate": 4.09
   },
   {
@@ -3374,7 +3422,7 @@
    "series": "WoW",
    "published": "2026-10-23",
    "hook": "WoW sold 240,000 copies in its first 24 hours in November 2004 and all 40 launch servers f",
-   "views": 435,
+   "views": 436,
    "likes": 19,
    "comments": 1,
    "shares": 0,
@@ -3412,8 +3460,8 @@
    "shares": 0,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0677,
-   "avg_watch_ms": 18990,
+   "completion": 0.0676,
+   "avg_watch_ms": 18950,
    "engagement_rate": 5.64
   },
   {
