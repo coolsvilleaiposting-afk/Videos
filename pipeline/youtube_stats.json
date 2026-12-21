@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-17T10:11:51+00:00",
+ "fetched": "2026-12-21T10:12:11+00:00",
  "channel_id": "UCvqNyI3jmHN1doZ2xCeEsIg",
  "range": {
-  "startDate": "2026-11-19",
-  "endDate": "2026-12-17"
+  "startDate": "2026-11-23",
+  "endDate": "2026-12-21"
  },
  "columns": [
   "video",
@@ -19,8 +19,20 @@
  ],
  "rows": [
   [
+   "M1dMF--XtKs",
+   2040,
+   1504,
+   1249,
+   74.6,
+   49,
+   6,
+   0,
+   2,
+   1
+  ],
+  [
    "eQdRQKIiME0",
-   1428,
+   1431,
    1058,
    647,
    52.33,
@@ -32,7 +44,7 @@
   ],
   [
    "zkNxtMqPrQM",
-   1200,
+   1203,
    877,
    691,
    68.83,
@@ -44,10 +56,10 @@
   ],
   [
    "b3DasE8UDUQ",
-   866,
-   623,
-   301,
-   42.3,
+   871,
+   625,
+   303,
+   42.39,
    28,
    9,
    3,
@@ -56,7 +68,7 @@
   ],
   [
    "7jkV7uKepew",
-   681,
+   682,
    468,
    151,
    25.670000000000005,
@@ -68,7 +80,7 @@
   ],
   [
    "XR8y2IKKHwo",
-   490,
+   491,
    355,
    188,
    48.1,
@@ -80,7 +92,7 @@
   ],
   [
    "ICYHK3hvopg",
-   465,
+   466,
    326,
    137,
    35.1,
@@ -91,11 +103,35 @@
    0
   ],
   [
-   "jZritbOPRy4",
-   193,
-   104,
+   "4DXUH_VsLYc",
+   397,
+   264,
    98,
-   70.63,
+   31.06,
+   21,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
+   "9DEwiaoRNJc",
+   205,
+   110,
+   56,
+   40.78,
+   29,
+   4,
+   0,
+   0,
+   0
+  ],
+  [
+   "jZritbOPRy4",
+   194,
+   105,
+   99,
+   70.9,
    55,
    3,
    0,
@@ -116,10 +152,10 @@
   ],
   [
    "VEssWYrVJiY",
-   180,
-   62,
+   183,
+   63,
    21,
-   26.43,
+   26.239999999999995,
    17,
    1,
    1,
@@ -140,12 +176,48 @@
   ],
   [
    "iiDv5tPsvCM",
-   165,
+   166,
    106,
    71,
    57.85,
    39,
    1,
+   0,
+   0,
+   0
+  ],
+  [
+   "LK04RwthGks",
+   149,
+   106,
+   35,
+   27.13,
+   19,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "X_e-TqGt5VE",
+   149,
+   77,
+   26,
+   27.36,
+   18,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "gwqjp4oCOqU",
+   145,
+   77,
+   41,
+   45.68,
+   31,
+   0,
    0,
    0,
    0
@@ -163,20 +235,8 @@
    0
   ],
   [
-   "gwqjp4oCOqU",
-   138,
-   76,
-   40,
-   45.37,
-   30,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
    "p7P6Fz6fRs8",
-   113,
+   114,
    56,
    21,
    31.53,
@@ -188,12 +248,24 @@
   ],
   [
    "VF_WiVF8faM",
-   109,
-   46,
-   29,
-   51.99,
-   33,
+   113,
+   47,
+   30,
+   52.849999999999994,
+   34,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "dWdO_aRmHEI",
+   98,
+   60,
+   17,
+   25.55,
+   16,
+   2,
    0,
    0,
    0
@@ -211,23 +283,11 @@
    0
   ],
   [
-   "dWdO_aRmHEI",
-   97,
-   60,
-   17,
-   25.55,
-   16,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
    "wEd0Abk5z5s",
-   95,
-   46,
-   39,
-   74.82,
+   97,
+   47,
+   40,
+   75.04,
    50,
    0,
    0,
@@ -271,12 +331,48 @@
    0
   ],
   [
+   "onNgim5znx8",
+   78,
+   35,
+   8,
+   19.01,
+   13,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
    "IbUo7zrVJN8",
-   68,
+   70,
    51,
    11,
    19.08,
    13,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "7lyusFNRxXo",
+   66,
+   9,
+   6,
+   54.010000000000005,
+   37,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "jjyZcQ8cB-w",
+   63,
+   27,
+   11,
+   35.77,
+   23,
    0,
    0,
    0,
@@ -295,6 +391,30 @@
    0
   ],
   [
+   "uWGgH2jKeWg",
+   59,
+   33,
+   11,
+   30.73,
+   20,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "7HjubXn9ng8",
+   57,
+   17,
+   6,
+   30.260000000000005,
+   19,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "goJu1Unw6OU",
    56,
    25,
@@ -307,24 +427,12 @@
    0
   ],
   [
-   "uWGgH2jKeWg",
-   56,
-   31,
-   11,
-   32.47,
-   21,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "7HjubXn9ng8",
+   "zhqm9aNdQs8",
    51,
-   14,
-   6,
-   34.59,
-   22,
+   24,
+   7,
+   22.47,
+   16,
    0,
    0,
    0,
@@ -332,36 +440,36 @@
   ],
   [
    "8Dw2gGHfEX0",
-   48,
-   19,
+   50,
+   20,
    10,
-   40.24,
-   30,
+   38.6,
+   28,
    0,
    0,
    0,
    0
   ],
   [
-   "onNgim5znx8",
-   48,
-   22,
-   5,
-   19.54,
-   13,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "zhqm9aNdQs8",
+   "A239GosB1lA",
    45,
-   23,
-   7,
-   23.38,
-   17,
+   20,
+   6,
+   26.979999999999997,
+   18,
    0,
+   0,
+   0,
+   0
+  ],
+  [
+   "s37mnaZZ3is",
+   44,
+   24,
+   70,
+   255.86,
+   173,
+   1,
    0,
    0,
    0
@@ -379,18 +487,6 @@
    0
   ],
   [
-   "s37mnaZZ3is",
-   43,
-   24,
-   70,
-   255.86,
-   173,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
    "ss-3bJ3SVLA",
    42,
    19,
@@ -398,6 +494,42 @@
    21.64,
    15,
    2,
+   0,
+   0,
+   0
+  ],
+  [
+   "uKdFKPa7S9E",
+   42,
+   24,
+   7,
+   29.25,
+   18,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   "9RpinnrOVLU",
+   40,
+   26,
+   7,
+   23.24,
+   16,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "AuubVh1YQ38",
+   40,
+   15,
+   4,
+   25.35,
+   17,
+   0,
    0,
    0,
    0
@@ -415,6 +547,30 @@
    0
   ],
   [
+   "qAvcOozJdk0",
+   40,
+   10,
+   1,
+   7.86,
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "wclxYlpkqxs",
+   40,
+   23,
+   9,
+   34.09,
+   23,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
    "UAsLJudMKsI",
    39,
    12,
@@ -427,59 +583,11 @@
    0
   ],
   [
-   "9RpinnrOVLU",
+   "VaXZuITvYtk",
    38,
-   25,
-   7,
-   23.28,
-   16,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "qAvcOozJdk0",
-   38,
-   10,
-   1,
-   7.86,
-   5,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "uKdFKPa7S9E",
-   38,
-   23,
-   7,
-   28.53,
-   18,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "A239GosB1lA",
-   35,
-   14,
-   4,
-   23.14,
-   15,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "AuubVh1YQ38",
-   33,
-   13,
-   4,
-   29.25,
+   26,
+   8,
+   30.85,
    20,
    0,
    0,
@@ -487,12 +595,12 @@
    0
   ],
   [
-   "7lyusFNRxXo",
-   32,
+   "bs-J5po-Nl4",
+   36,
+   13,
    5,
-   2,
-   30.11,
-   21,
+   31.269999999999996,
+   23,
    0,
    0,
    0,
@@ -500,119 +608,11 @@
   ],
   [
    "BztTdXMm-VM",
-   28,
-   11,
+   31,
+   12,
    4,
-   30.03,
-   20,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "XnF88jHUOvg",
-   28,
-   15,
-   6,
-   33.05,
-   22,
-   2,
-   0,
-   0,
-   0
-  ],
-  [
-   "dssj7C7NEUE",
-   27,
-   11,
-   2,
-   12.47,
-   8,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "vhUgHpTkDS8",
-   26,
+   27.800000000000004,
    18,
-   3,
-   14.92,
-   11,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "ruypZcISpRM",
-   24,
-   5,
-   2,
-   43.42,
-   29,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "FaSCcnH5Kpk",
-   23,
-   6,
-   5,
-   67.58,
-   50,
-   1,
-   0,
-   0,
-   0
-  ],
-  [
-   "SRJf7o7hxRk",
-   23,
-   8,
-   2,
-   28.1,
-   19,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "yS7SnY2kSaw",
-   23,
-   11,
-   5,
-   38.89,
-   28,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "25RsEEYzfoo",
-   22,
-   8,
-   2,
-   24.59,
-   16,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "1Esuk5HlWZY",
-   21,
-   8,
-   4,
-   37.85,
-   28,
    0,
    0,
    0,
@@ -1249,6 +1249,51 @@
    "title": "RuneScape's Falador Massacre Started at a House Party on 6/6/06",
    "hashtags": "#osrs #gaminghistory #runescape #faladormassacre #mmorpg",
    "published": "2026-12-13"
+  },
+  "M1dMF--XtKs": {
+   "title": "WoW Players Hated the Oculus So Much Blizzard Paid Them to Run It",
+   "hashtags": "#wow #gaminghistory #worldofwarcraft #wotlk #mmorpg",
+   "published": "2026-12-16"
+  },
+  "4DXUH_VsLYc": {
+   "title": "Path of Exile 2 Was Never Meant to Be Its Own Game",
+   "hashtags": "#pathofexile2 #gamingnews #gaminghistory #arpg #pathofexile",
+   "published": "2026-12-18"
+  },
+  "9DEwiaoRNJc": {
+   "title": "Capcom Was Making Three Zelda Games at Once. One Never Came Out",
+   "hashtags": "#zelda #gaminghistory #gameboycolor #capcom #oracleofseasons",
+   "published": "2026-12-19"
+  },
+  "LK04RwthGks": {
+   "title": "BioWare Turned Down a Movie-Era Star Wars Game to Make KOTOR",
+   "hashtags": "#kotor #gamingnews #gaminghistory #starwars #bioware",
+   "published": "2026-12-15"
+  },
+  "X_e-TqGt5VE": {
+   "title": "Disney Made a Kingdom Hearts Cartoon in 2003, Then Shelved It",
+   "hashtags": "#kingdomhearts #gaminghistory #disney #sora #squareenix",
+   "published": "2026-12-17"
+  },
+  "jjyZcQ8cB-w": {
+   "title": "Resident Evil 4 Had an Official Chainsaw Controller",
+   "hashtags": "#residentevil #gaminghistory #re4 #gamecube #chainsaw",
+   "published": "2026-12-18"
+  },
+  "wclxYlpkqxs": {
+   "title": "Dead Rising's Box Had to Say It Wasn't Dawn of the Dead",
+   "hashtags": "#deadrising #gamingnews #gaminghistory #capcom #zombies",
+   "published": "2026-12-16"
+  },
+  "VaXZuITvYtk": {
+   "title": "RuneScape's Creator Hoped 5,000 People Would Pay. A Million Did",
+   "hashtags": "#osrs #gaminghistory #runescape #jagex #mmorpg",
+   "published": "2026-12-16"
+  },
+  "bs-J5po-Nl4": {
+   "title": "Fans Hated Wind Waker's Look So Much Nintendo Cancelled Its Sequel",
+   "hashtags": "#zelda #gaminghistory #windwaker #gamecube #twilightprincess",
+   "published": "2026-12-15"
   }
  }
 }
