@@ -1,0 +1,22 @@
+{
+ "slug": "rollercoaster_tycoon_written_in_assembly_by_one_person_rct3_switch2",
+ "series": "ROLLERCOASTER TYCOON",
+ "accent": "#a78bfa",
+ "deep": "#140b2b",
+ "voice": "justin",
+ "footage": "fortnite_1.mp4",
+ "footage_offset": 22,
+ "title": "RollerCoaster Tycoon Was Written in Assembly by One Person",
+ "hook": "Chris Sawyer wrote the original RollerCoaster Tycoon almost entirely in x86 assembly, by himself, after getting stuck on a Transport Tycoon sequel. It became 1999's best-selling PC game, and this week RCT3 Complete Edition landed on Switch 2. Which park did you build first?",
+ "hashtags": "#rollercoastertycoon #gamingnews #gaminghistory #chrissawyer #switch2",
+ "sources": [
+  "https://chrissawyergames.com/faq3.htm",
+  "https://medium.com/atari-club/interview-with-rollercoaster-tycoons-creator-chris-sawyer-684a0efb0f13",
+  "https://www.pcgamesn.com/rollercoaster-tycoon/code-chris-sawyer",
+  "https://www.theringer.com/platform/amp/2019/4/1/18286916/rollercoaster-tycoon-game-20th-anniversary-legacy",
+  "https://www.gamespress.com/Atari-Launches-Nintendo-Switch-2-Physical-Edition-of-RollerCoaster-Tyc",
+  "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
+  "https://nintendoeverything.com/rollercoaster-tycoon-3-complete-edition-just-got-a-nintendo-switch-2-version/"
+ ],
+ "script": "Did you know the original RollerCoaster Tycoon was written almost entirely in assembly language by one person? Chris Sawyer built the game nearly by himself in the late nineties. By his own count, 99 percent of it is raw x86 machine code, with just a sliver of C to talk to Windows. He did not even plan to make a theme park game. Around 1996 he was working on a sequel to Transport Tycoon and lost his focus. So he took a break and started experimenting with roller coasters, and that side project took over. An artist named Simon Foster drew the graphics, and Sawyer handled the code and the design on his own. Hasbro Interactive released the game in March 1999. It went on to become the best selling PC game of that year. 27 years later the series is still rolling. This week Atari brought RollerCoaster Tycoon 3 Complete Edition to the Nintendo Switch 2, with 4K visuals and a new mouse mode. Not bad for a game that started as a distraction from another project. Which park did you build first? Follow for more gaming history."
+}
