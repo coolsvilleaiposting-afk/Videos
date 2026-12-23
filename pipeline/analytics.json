@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-22T10:20:28+00:00",
+ "generated": "2026-12-23T10:19:13+00:00",
  "followers": {
   "instagram": 25,
   "tiktok": 20
  },
- "channel_median_tiktok_views": 165,
+ "channel_median_tiktok_views": 166,
  "series": {
+  "Kingdom Hearts": {
+   "posts": 2,
+   "median_views": 231,
+   "mean_views": 231,
+   "engagement_per_view": 0.0647,
+   "avg_watch_s": 13.9,
+   "follows": 0,
+   "ig_median_views": 131,
+   "yt_posts": 3,
+   "yt_median_views": 63
+  },
+  "Other": {
+   "posts": 16,
+   "median_views": 106,
+   "mean_views": 123,
+   "engagement_per_view": 0.0742,
+   "avg_watch_s": 7.4,
+   "follows": 3,
+   "ig_median_views": 137,
+   "yt_posts": 16,
+   "yt_median_views": 24
+  },
+  "OSRS": {
+   "posts": 4,
+   "median_views": 303,
+   "mean_views": 296,
+   "engagement_per_view": 0.0364,
+   "avg_watch_s": 18.2,
+   "follows": 1,
+   "ig_median_views": 1156,
+   "yt_posts": 3,
+   "yt_median_views": 29
+  },
   "Resident Evil": {
    "posts": 1,
    "median_views": 457,
@@ -16,17 +49,6 @@
    "ig_median_views": 1157,
    "yt_posts": 12,
    "yt_median_views": 32
-  },
-  "Other": {
-   "posts": 16,
-   "median_views": 106,
-   "mean_views": 123,
-   "engagement_per_view": 0.0742,
-   "avg_watch_s": 7.4,
-   "follows": 3,
-   "ig_median_views": 138,
-   "yt_posts": 16,
-   "yt_median_views": 24
   },
   "Fire Emblem": {
    "posts": 3,
@@ -44,7 +66,7 @@
    "median_views": 281,
    "mean_views": 302,
    "engagement_per_view": 0.0432,
-   "avg_watch_s": 13.2,
+   "avg_watch_s": 13.3,
    "follows": 0,
    "ig_median_views": 1160,
    "yt_posts": 2,
@@ -71,28 +93,6 @@
    "ig_median_views": 1185,
    "yt_posts": 8,
    "yt_median_views": 230
-  },
-  "Kingdom Hearts": {
-   "posts": 2,
-   "median_views": 231,
-   "mean_views": 231,
-   "engagement_per_view": 0.0647,
-   "avg_watch_s": 13.9,
-   "follows": 0,
-   "ig_median_views": 133,
-   "yt_posts": 3,
-   "yt_median_views": 63
-  },
-  "OSRS": {
-   "posts": 4,
-   "median_views": 303,
-   "mean_views": 296,
-   "engagement_per_view": 0.0364,
-   "avg_watch_s": 18.2,
-   "follows": 1,
-   "ig_median_views": 1180,
-   "yt_posts": 3,
-   "yt_median_views": 29
   }
  },
  "weights": {
@@ -115,25 +115,73 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4140v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1052v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
-  "Weakest hooks: 32v  | 30v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
+  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1053v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 813v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Weakest hooks: 32v  | 31v  | 22v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
   {
-   "post_id": "6b29c6558d531aeeeb9b7179",
+   "post_id": "6b2b30bcd8028a4e87ec1689",
    "platform": "instagram",
-   "series": "Resident Evil",
-   "published": "2026-12-22",
-   "hook": "The VIII is hiding in the VILL of Resident Evil Village's logo, and Capcom never once call",
-   "views": 111,
+   "series": "Kingdom Hearts",
+   "published": "2026-12-23",
+   "hook": "When Kingdom Hearts HD 1.5 ReMIX hit PS3 in 2013, 358/2 Days wasn't playable at all: Squar",
+   "views": 108,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9184,
+   "avg_watch_ms": 8109,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b2af8188c48cc8f84c37de3",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-22",
+   "hook": "Luca Galante worked at a gambling company and launched Vampire Survivors on Steam for $2.9",
+   "views": 128,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 12897,
+   "engagement_rate": 0.78
+  },
+  {
+   "post_id": "6b2abf58c94d1cf22bb885c2",
+   "platform": "instagram",
+   "series": "OSRS",
+   "published": "2026-12-22",
+   "hook": "In September 2017 the last player standing in Old School RuneScape's $20,000 Deadman final",
+   "views": 119,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 11964,
+   "engagement_rate": 1.68
+  },
+  {
+   "post_id": "6b29c6558d531aeeeb9b7179",
+   "platform": "instagram",
+   "series": "Resident Evil",
+   "published": "2026-12-22",
+   "hook": "The VIII is hiding in the VILL of Resident Evil Village's logo, and Capcom never once call",
+   "views": 112,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 9107,
    "engagement_rate": 0
   },
   {
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-12-21",
    "hook": "In 2017 Square Enix put Hitman studio IO Interactive up for sale and wrote off $42 million",
-   "views": 115,
+   "views": 116,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15317,
-   "engagement_rate": 0.87
+   "avg_watch_ms": 15188,
+   "engagement_rate": 0.86
   },
   {
    "post_id": "6b295893a207ac8cfc39cdd9",
@@ -174,15 +222,15 @@
    "series": "Final Fantasy",
    "published": "2026-12-21",
    "hook": "At E3 2005 Square Enix showed Final Fantasy VII's opening rebuilt on PlayStation 3, then s",
-   "views": 1256,
+   "views": 1258,
    "likes": 27,
    "comments": 0,
    "shares": 1,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17970,
-   "engagement_rate": 2.63
+   "avg_watch_ms": 17946,
+   "engagement_rate": 2.62
   },
   {
    "post_id": "6b2844246a726b1e6c72a014",
@@ -206,14 +254,14 @@
    "series": "WoW",
    "published": "2026-12-20",
    "hook": "In 2003 a modder known only as Eul built a free Warcraft 3 map called Defense of the Ancie",
-   "views": 1191,
+   "views": 1192,
    "likes": 18,
    "comments": 2,
    "shares": 11,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 24949,
+   "avg_watch_ms": 24994,
    "engagement_rate": 3.02
   },
   {
@@ -462,15 +510,15 @@
    "series": "Fire Emblem",
    "published": "2026-12-15",
    "hook": "In 1997 Nintendo broadcast four Fire Emblem episodes by satellite to the Super Famicom, wi",
-   "views": 1263,
+   "views": 1264,
    "likes": 45,
    "comments": 0,
    "shares": 8,
    "saves": 13,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16407,
-   "engagement_rate": 5.23
+   "avg_watch_ms": 16399,
+   "engagement_rate": 5.22
   },
   {
    "post_id": "6b20836abf48bb265982d237",
@@ -1950,15 +1998,15 @@
    "series": "Zelda",
    "published": "2026-11-16",
    "hook": "In 1997 Miyamoto said Ocarina of Time could get an expansion disk on the 64DD. The add-on ",
-   "views": 1201,
+   "views": 1202,
    "likes": 10,
    "comments": 1,
    "shares": 0,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17947,
-   "engagement_rate": 1.17
+   "avg_watch_ms": 17931,
+   "engagement_rate": 1.16
   },
   {
    "post_id": "6afb3e1a644e0cddd3cacc91",
@@ -2222,7 +2270,7 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -2478,15 +2526,15 @@
    "series": "Fire Emblem",
    "published": "2026-11-06",
    "hook": "In 2013 Nintendo announced a Fire Emblem and Shin Megami Tensei crossover, then it vanishe",
-   "views": 1292,
+   "views": 1293,
    "likes": 20,
    "comments": 1,
    "shares": 4,
    "saves": 7,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12832,
-   "engagement_rate": 2.48
+   "avg_watch_ms": 12825,
+   "engagement_rate": 2.47
   },
   {
    "post_id": "6aed39727b433dbf4fb03526",
@@ -2868,9 +2916,9 @@
    "shares": 0,
    "saves": 2,
    "follows": 0,
-   "completion": 0.0234,
-   "avg_watch_ms": 8130,
-   "engagement_rate": 7.33
+   "completion": 0.0233,
+   "avg_watch_ms": 8120,
+   "engagement_rate": 7.28
   },
   {
    "post_id": "6ae53381604760eba92ecea2",
@@ -2926,14 +2974,14 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1052,
+   "views": 1053,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0785,
-   "avg_watch_ms": 23770,
+   "completion": 0.0784,
+   "avg_watch_ms": 23750,
    "engagement_rate": 1.82
   },
   {
@@ -3006,15 +3054,15 @@
    "series": "Other",
    "published": "2026-10-29",
    "hook": "Two weeks after four people stole the show with No Man's Sky at the 2013 VGX awards, a flo",
-   "views": 165,
+   "views": 166,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0176,
-   "avg_watch_ms": 9040,
-   "engagement_rate": 1.33
+   "completion": 0.0175,
+   "avg_watch_ms": 8990,
+   "engagement_rate": 1.32
   },
   {
    "post_id": "6ae3e2d1306acfe3053b74bb",
@@ -3540,9 +3588,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0395,
-   "avg_watch_ms": 20960,
-   "engagement_rate": 4.07
+   "completion": 0.0394,
+   "avg_watch_ms": 20900,
+   "engagement_rate": 4.06
   },
   {
    "post_id": "6adcd60dc67f18dfbce3f748",
@@ -3604,8 +3652,8 @@
    "shares": 0,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0676,
-   "avg_watch_ms": 18950,
+   "completion": 0.0675,
+   "avg_watch_ms": 18980,
    "engagement_rate": 5.64
   },
   {
@@ -3662,7 +3710,7 @@
    "series": "WoW",
    "published": "2026-10-22",
    "hook": "In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f",
-   "views": 4140,
+   "views": 4141,
    "likes": 87,
    "comments": 6,
    "shares": 22,
