@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-24T10:11:53+00:00",
+ "generated": "2026-12-25T10:19:23+00:00",
  "followers": {
   "instagram": 26,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 166,
  "series": {
+  "Fire Emblem": {
+   "posts": 3,
+   "median_views": 337,
+   "mean_views": 430,
+   "engagement_per_view": 0.0255,
+   "avg_watch_s": 13.3,
+   "follows": 0,
+   "ig_median_views": 838,
+   "yt_posts": 1,
+   "yt_median_views": 33
+  },
+  "Other": {
+   "posts": 16,
+   "median_views": 106,
+   "mean_views": 123,
+   "engagement_per_view": 0.0742,
+   "avg_watch_s": 7.4,
+   "follows": 3,
+   "ig_median_views": 136,
+   "yt_posts": 14,
+   "yt_median_views": 32
+  },
+  "Zelda": {
+   "posts": 4,
+   "median_views": 295,
+   "mean_views": 292,
+   "engagement_per_view": 0.0325,
+   "avg_watch_s": 11.2,
+   "follows": 0,
+   "ig_median_views": 1178,
+   "yt_posts": 4,
+   "yt_median_views": 121
+  },
   "Final Fantasy": {
    "posts": 6,
    "median_views": 281,
@@ -17,22 +50,11 @@
    "yt_posts": 3,
    "yt_median_views": 624
   },
-  "Other": {
-   "posts": 16,
-   "median_views": 106,
-   "mean_views": 123,
-   "engagement_per_view": 0.0742,
-   "avg_watch_s": 7.4,
-   "follows": 3,
-   "ig_median_views": 137,
-   "yt_posts": 14,
-   "yt_median_views": 32
-  },
   "WoW": {
    "posts": 11,
    "median_views": 328,
-   "mean_views": 655,
-   "engagement_per_view": 0.0397,
+   "mean_views": 656,
+   "engagement_per_view": 0.039,
    "avg_watch_s": 17.8,
    "follows": 2,
    "ig_median_views": 1185,
@@ -44,7 +66,7 @@
    "median_views": 231,
    "mean_views": 231,
    "engagement_per_view": 0.0645,
-   "avg_watch_s": 13.9,
+   "avg_watch_s": 14.0,
    "follows": 0,
    "ig_median_views": 131,
    "yt_posts": 4,
@@ -71,28 +93,6 @@
    "ig_median_views": 1157,
    "yt_posts": 12,
    "yt_median_views": 43
-  },
-  "Fire Emblem": {
-   "posts": 3,
-   "median_views": 337,
-   "mean_views": 430,
-   "engagement_per_view": 0.0255,
-   "avg_watch_s": 13.3,
-   "follows": 0,
-   "ig_median_views": 997,
-   "yt_posts": 1,
-   "yt_median_views": 33
-  },
-  "Zelda": {
-   "posts": 4,
-   "median_views": 295,
-   "mean_views": 292,
-   "engagement_per_view": 0.0325,
-   "avg_watch_s": 11.2,
-   "follows": 0,
-   "ig_median_views": 1182,
-   "yt_posts": 4,
-   "yt_median_views": 121
   }
  },
  "weights": {
@@ -115,11 +115,59 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1054v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
-  "Weakest hooks: 32v  | 31v  | 23v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
+  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1056v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Weakest hooks: 33v  | 32v  | 25v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
+  {
+   "post_id": "6b2dd5ff990651d734b8f5d5",
+   "platform": "instagram",
+   "series": "Fire Emblem",
+   "published": "2026-12-25",
+   "hook": "In February 2016 Fire Emblem Fates sold more than 300,000 copies in its first three days i",
+   "views": 201,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10505,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b2d9db5c6812fec5f630df0",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-24",
+   "hook": "In August 2013 three developers in Adelaide entered Ludum Dare 27, theme \"10 seconds\", and",
+   "views": 115,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 8421,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b2d64aca7e56b5ff53ad9f3",
+   "platform": "instagram",
+   "series": "Zelda",
+   "published": "2026-12-24",
+   "hook": "In 1987 Nintendo put a watch battery inside The Legend of Zelda's gold NES cartridge so it",
+   "views": 125,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10558,
+   "engagement_rate": 0.8
+  },
   {
    "post_id": "6b2c672b6a79c9cb82c794fd",
    "platform": "instagram",
@@ -1998,14 +2046,14 @@
    "series": "Other",
    "published": "2026-11-17",
    "hook": "Riot announced its first game on October 7, 2008 as League of Legends: Clash of Fates. The",
-   "views": 1302,
+   "views": 1303,
    "likes": 11,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 27186,
+   "avg_watch_ms": 27169,
    "engagement_rate": 1
   },
   {
@@ -2318,7 +2366,7 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 31,
+   "views": 33,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -2590,14 +2638,14 @@
    "series": "Final Fantasy",
    "published": "2026-11-06",
    "hook": "In 1991 Final Fantasy IV added a timer that let fast characters attack twice a turn, and S",
-   "views": 1209,
+   "views": 1210,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19173,
+   "avg_watch_ms": 19157,
    "engagement_rate": 1.74
   },
   {
@@ -3022,14 +3070,14 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1054,
+   "views": 1056,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0793,
-   "avg_watch_ms": 23790,
+   "completion": 0.0791,
+   "avg_watch_ms": 23770,
    "engagement_rate": 1.82
   },
   {
@@ -3342,15 +3390,15 @@
    "series": "WoW",
    "published": "2026-10-27",
    "hook": "In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
-   "views": 23,
+   "views": 25,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0435,
-   "avg_watch_ms": 12830,
-   "engagement_rate": 4.55
+   "completion": 0.0417,
+   "avg_watch_ms": 12330,
+   "engagement_rate": 4.35
   },
   {
    "post_id": "6ae0dfd58fa69ada29cfd477",
@@ -3605,7 +3653,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 5370,
+   "avg_watch_ms": 5330,
    "engagement_rate": 3.45
   },
   {
@@ -3630,7 +3678,7 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 378,
+   "views": 385,
    "likes": 13,
    "comments": 1,
    "shares": 0,
@@ -3797,7 +3845,7 @@
    "saves": 2,
    "follows": 0,
    "completion": 0.0542,
-   "avg_watch_ms": 19090,
+   "avg_watch_ms": 19070,
    "engagement_rate": 2.69
   },
   {
@@ -3876,9 +3924,9 @@
    "shares": 1,
    "saves": 4,
    "follows": 0,
-   "completion": 0.0626,
-   "avg_watch_ms": 20580,
-   "engagement_rate": 7.55
+   "completion": 0.0648,
+   "avg_watch_ms": 20700,
+   "engagement_rate": 7.53
   },
   {
    "post_id": "6ad952c874c167bb5d779e4c",
