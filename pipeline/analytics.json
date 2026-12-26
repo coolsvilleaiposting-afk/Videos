@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-25T10:19:23+00:00",
+ "generated": "2026-12-26T10:11:40+00:00",
  "followers": {
-  "instagram": 26,
+  "instagram": 27,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 166,
  "series": {
+  "Resident Evil": {
+   "posts": 1,
+   "median_views": 457,
+   "mean_views": 457,
+   "engagement_per_view": 0.046,
+   "avg_watch_s": 14.6,
+   "follows": 0,
+   "ig_median_views": 1148,
+   "yt_posts": 12,
+   "yt_median_views": 43
+  },
+  "WoW": {
+   "posts": 11,
+   "median_views": 328,
+   "mean_views": 657,
+   "engagement_per_view": 0.0389,
+   "avg_watch_s": 17.8,
+   "follows": 2,
+   "ig_median_views": 1186,
+   "yt_posts": 9,
+   "yt_median_views": 356
+  },
+  "OSRS": {
+   "posts": 4,
+   "median_views": 303,
+   "mean_views": 296,
+   "engagement_per_view": 0.0364,
+   "avg_watch_s": 18.2,
+   "follows": 1,
+   "ig_median_views": 1132,
+   "yt_posts": 3,
+   "yt_median_views": 106
+  },
   "Fire Emblem": {
    "posts": 3,
    "median_views": 337,
@@ -21,7 +54,7 @@
    "posts": 16,
    "median_views": 106,
    "mean_views": 123,
-   "engagement_per_view": 0.0742,
+   "engagement_per_view": 0.0741,
    "avg_watch_s": 7.4,
    "follows": 3,
    "ig_median_views": 136,
@@ -50,17 +83,6 @@
    "yt_posts": 3,
    "yt_median_views": 624
   },
-  "WoW": {
-   "posts": 11,
-   "median_views": 328,
-   "mean_views": 656,
-   "engagement_per_view": 0.039,
-   "avg_watch_s": 17.8,
-   "follows": 2,
-   "ig_median_views": 1185,
-   "yt_posts": 9,
-   "yt_median_views": 356
-  },
   "Kingdom Hearts": {
    "posts": 2,
    "median_views": 231,
@@ -71,28 +93,6 @@
    "ig_median_views": 131,
    "yt_posts": 4,
    "yt_median_views": 60
-  },
-  "OSRS": {
-   "posts": 4,
-   "median_views": 303,
-   "mean_views": 296,
-   "engagement_per_view": 0.0364,
-   "avg_watch_s": 18.2,
-   "follows": 1,
-   "ig_median_views": 1156,
-   "yt_posts": 3,
-   "yt_median_views": 106
-  },
-  "Resident Evil": {
-   "posts": 1,
-   "median_views": 457,
-   "mean_views": 457,
-   "engagement_per_view": 0.046,
-   "avg_watch_s": 14.6,
-   "follows": 0,
-   "ig_median_views": 1157,
-   "yt_posts": 12,
-   "yt_median_views": 43
   }
  },
  "weights": {
@@ -115,26 +115,74 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1056v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1058v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
   "Weakest hooks: 33v  | 32v  | 25v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
+  {
+   "post_id": "6b2f08656e5da18824db3f80",
+   "platform": "instagram",
+   "series": "Resident Evil",
+   "published": "2026-12-26",
+   "hook": "Shinji Mikami says Resident Evil 4's over-the-shoulder camera was never meant to be ground",
+   "views": 132,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 15037,
+   "engagement_rate": 0.76
+  },
+  {
+   "post_id": "6b2ed6b9caa38b21116847c8",
+   "platform": "instagram",
+   "series": "WoW",
+   "published": "2026-12-25",
+   "hook": "Battle.net went live with Diablo at the end of 1996, free, while a rival service charged a",
+   "views": 1188,
+   "likes": 12,
+   "comments": 0,
+   "shares": 1,
+   "saves": 3,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 18181,
+   "engagement_rate": 1.35
+  },
+  {
+   "post_id": "6b2e9fda8924fda1ea328e31",
+   "platform": "instagram",
+   "series": "OSRS",
+   "published": "2026-12-25",
+   "hook": "The man who wrote RuneScape left Jagex in 2010 and went quiet for 14 years. Then he shippe",
+   "views": 140,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 2,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 13237,
+   "engagement_rate": 2.14
+  },
   {
    "post_id": "6b2dd5ff990651d734b8f5d5",
    "platform": "instagram",
    "series": "Fire Emblem",
    "published": "2026-12-25",
    "hook": "In February 2016 Fire Emblem Fates sold more than 300,000 copies in its first three days i",
-   "views": 201,
-   "likes": 0,
-   "comments": 0,
+   "views": 338,
+   "likes": 3,
+   "comments": 1,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10505,
-   "engagement_rate": 0
+   "avg_watch_ms": 16015,
+   "engagement_rate": 1.18
   },
   {
    "post_id": "6b2d9db5c6812fec5f630df0",
@@ -206,14 +254,14 @@
    "series": "WoW",
    "published": "2026-12-23",
    "hook": "On October 13, 2020, Blizzard cut every level 120 WoW character down to level 50 in a sing",
-   "views": 1397,
+   "views": 1399,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19550,
+   "avg_watch_ms": 19571,
    "engagement_rate": 0.43
   },
   {
@@ -318,14 +366,14 @@
    "series": "Final Fantasy",
    "published": "2026-12-21",
    "hook": "At E3 2005 Square Enix showed Final Fantasy VII's opening rebuilt on PlayStation 3, then s",
-   "views": 1260,
+   "views": 1261,
    "likes": 27,
    "comments": 0,
    "shares": 1,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17939,
+   "avg_watch_ms": 17925,
    "engagement_rate": 2.62
   },
   {
@@ -350,14 +398,14 @@
    "series": "WoW",
    "published": "2026-12-20",
    "hook": "In 2003 a modder known only as Eul built a free Warcraft 3 map called Defense of the Ancie",
-   "views": 1196,
+   "views": 1198,
    "likes": 18,
    "comments": 2,
    "shares": 11,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 24961,
+   "avg_watch_ms": 24951,
    "engagement_rate": 3.01
   },
   {
@@ -606,15 +654,15 @@
    "series": "Fire Emblem",
    "published": "2026-12-15",
    "hook": "In 1997 Nintendo broadcast four Fire Emblem episodes by satellite to the Super Famicom, wi",
-   "views": 1265,
+   "views": 1266,
    "likes": 45,
    "comments": 0,
    "shares": 8,
    "saves": 13,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16387,
-   "engagement_rate": 5.22
+   "avg_watch_ms": 16374,
+   "engagement_rate": 5.21
   },
   {
    "post_id": "6b20836abf48bb265982d237",
@@ -3070,14 +3118,14 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1056,
+   "views": 1058,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0791,
-   "avg_watch_ms": 23770,
+   "completion": 0.079,
+   "avg_watch_ms": 23810,
    "engagement_rate": 1.82
   },
   {
@@ -3646,7 +3694,7 @@
    "series": "Other",
    "published": "2026-10-24",
    "hook": "Shigeru Miyamoto spent more than ten years on one idea: an island everyone would recognize",
-   "views": 148,
+   "views": 149,
    "likes": 1,
    "comments": 0,
    "shares": 3,
@@ -3678,7 +3726,7 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 385,
+   "views": 392,
    "likes": 13,
    "comments": 1,
    "shares": 0,
