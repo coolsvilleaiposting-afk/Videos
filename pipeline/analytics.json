@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-26T10:11:40+00:00",
+ "generated": "2026-12-27T10:11:42+00:00",
  "followers": {
   "instagram": 27,
   "tiktok": 20
  },
- "channel_median_tiktok_views": 166,
+ "channel_median_tiktok_views": 167,
  "series": {
+  "WoW": {
+   "posts": 11,
+   "median_views": 328,
+   "mean_views": 658,
+   "engagement_per_view": 0.0389,
+   "avg_watch_s": 17.6,
+   "follows": 2,
+   "ig_median_views": 1185,
+   "yt_posts": 9,
+   "yt_median_views": 356
+  },
+  "Other": {
+   "posts": 16,
+   "median_views": 106,
+   "mean_views": 124,
+   "engagement_per_view": 0.0741,
+   "avg_watch_s": 7.4,
+   "follows": 3,
+   "ig_median_views": 136,
+   "yt_posts": 14,
+   "yt_median_views": 32
+  },
+  "Kingdom Hearts": {
+   "posts": 2,
+   "median_views": 231,
+   "mean_views": 231,
+   "engagement_per_view": 0.0645,
+   "avg_watch_s": 14.0,
+   "follows": 0,
+   "ig_median_views": 130,
+   "yt_posts": 4,
+   "yt_median_views": 60
+  },
   "Resident Evil": {
    "posts": 1,
    "median_views": 457,
@@ -16,17 +49,6 @@
    "ig_median_views": 1148,
    "yt_posts": 12,
    "yt_median_views": 43
-  },
-  "WoW": {
-   "posts": 11,
-   "median_views": 328,
-   "mean_views": 657,
-   "engagement_per_view": 0.0389,
-   "avg_watch_s": 17.8,
-   "follows": 2,
-   "ig_median_views": 1186,
-   "yt_posts": 9,
-   "yt_median_views": 356
   },
   "OSRS": {
    "posts": 4,
@@ -41,25 +63,14 @@
   },
   "Fire Emblem": {
    "posts": 3,
-   "median_views": 337,
+   "median_views": 339,
    "mean_views": 430,
-   "engagement_per_view": 0.0255,
+   "engagement_per_view": 0.0254,
    "avg_watch_s": 13.3,
    "follows": 0,
    "ig_median_views": 838,
    "yt_posts": 1,
    "yt_median_views": 33
-  },
-  "Other": {
-   "posts": 16,
-   "median_views": 106,
-   "mean_views": 123,
-   "engagement_per_view": 0.0741,
-   "avg_watch_s": 7.4,
-   "follows": 3,
-   "ig_median_views": 136,
-   "yt_posts": 14,
-   "yt_median_views": 32
   },
   "Zelda": {
    "posts": 4,
@@ -82,17 +93,6 @@
    "ig_median_views": 1111,
    "yt_posts": 3,
    "yt_median_views": 624
-  },
-  "Kingdom Hearts": {
-   "posts": 2,
-   "median_views": 231,
-   "mean_views": 231,
-   "engagement_per_view": 0.0645,
-   "avg_watch_s": 14.0,
-   "follows": 0,
-   "ig_median_views": 131,
-   "yt_posts": 4,
-   "yt_median_views": 60
   }
  },
  "weights": {
@@ -115,26 +115,74 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1058v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
-  "Weakest hooks: 33v  | 32v  | 25v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
+  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1065v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Weakest hooks: 34v  | 32v  | 25v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
+  {
+   "post_id": "6b3072f89ff8a14a9609e008",
+   "platform": "instagram",
+   "series": "WoW",
+   "published": "2026-12-27",
+   "hook": "By January 2014 World of Warcraft had 100 million accounts and 500 million characters acro",
+   "views": 140,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 26624,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b303b16f91ffcfa39e3a888",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-26",
+   "hook": "Harvest Moon and Story of Seasons are the same series. Natsume owns the Harvest Moon name,",
+   "views": 110,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 4480,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b30042585663588dfe40f53",
+   "platform": "instagram",
+   "series": "Kingdom Hearts",
+   "published": "2026-12-26",
+   "hook": "Kingdom Hearts III shipped over 5 million copies in its first week back in 2019, the faste",
+   "views": 120,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 7702,
+   "engagement_rate": 0
+  },
   {
    "post_id": "6b2f08656e5da18824db3f80",
    "platform": "instagram",
    "series": "Resident Evil",
    "published": "2026-12-26",
    "hook": "Shinji Mikami says Resident Evil 4's over-the-shoulder camera was never meant to be ground",
-   "views": 132,
+   "views": 133,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 15037,
-   "engagement_rate": 0.76
+   "avg_watch_ms": 14927,
+   "engagement_rate": 0.75
   },
   {
    "post_id": "6b2ed6b9caa38b21116847c8",
@@ -142,15 +190,15 @@
    "series": "WoW",
    "published": "2026-12-25",
    "hook": "Battle.net went live with Diablo at the end of 1996, free, while a rival service charged a",
-   "views": 1188,
-   "likes": 12,
-   "comments": 0,
+   "views": 1207,
+   "likes": 14,
+   "comments": 1,
    "shares": 1,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 18181,
-   "engagement_rate": 1.35
+   "avg_watch_ms": 18126,
+   "engagement_rate": 1.57
   },
   {
    "post_id": "6b2e9fda8924fda1ea328e31",
@@ -158,15 +206,15 @@
    "series": "OSRS",
    "published": "2026-12-25",
    "hook": "The man who wrote RuneScape left Jagex in 2010 and went quiet for 14 years. Then he shippe",
-   "views": 140,
+   "views": 142,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13237,
-   "engagement_rate": 2.14
+   "avg_watch_ms": 13044,
+   "engagement_rate": 2.11
   },
   {
    "post_id": "6b2dd5ff990651d734b8f5d5",
@@ -174,14 +222,14 @@
    "series": "Fire Emblem",
    "published": "2026-12-25",
    "hook": "In February 2016 Fire Emblem Fates sold more than 300,000 copies in its first three days i",
-   "views": 338,
+   "views": 339,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16015,
+   "avg_watch_ms": 15967,
    "engagement_rate": 1.18
   },
   {
@@ -206,15 +254,15 @@
    "series": "Zelda",
    "published": "2026-12-24",
    "hook": "In 1987 Nintendo put a watch battery inside The Legend of Zelda's gold NES cartridge so it",
-   "views": 125,
+   "views": 126,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 10558,
-   "engagement_rate": 0.8
+   "avg_watch_ms": 10477,
+   "engagement_rate": 0.79
   },
   {
    "post_id": "6b2c672b6a79c9cb82c794fd",
@@ -254,14 +302,14 @@
    "series": "WoW",
    "published": "2026-12-23",
    "hook": "On October 13, 2020, Blizzard cut every level 120 WoW character down to level 50 in a sing",
-   "views": 1399,
+   "views": 1400,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19571,
+   "avg_watch_ms": 19560,
    "engagement_rate": 0.43
   },
   {
@@ -366,15 +414,15 @@
    "series": "Final Fantasy",
    "published": "2026-12-21",
    "hook": "At E3 2005 Square Enix showed Final Fantasy VII's opening rebuilt on PlayStation 3, then s",
-   "views": 1261,
+   "views": 1262,
    "likes": 27,
    "comments": 0,
    "shares": 1,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17925,
-   "engagement_rate": 2.62
+   "avg_watch_ms": 17913,
+   "engagement_rate": 2.61
   },
   {
    "post_id": "6b2844246a726b1e6c72a014",
@@ -590,15 +638,15 @@
    "series": "WoW",
    "published": "2026-12-16",
    "hook": "In January 2010 Blizzard started handing out a bonus loot bag, two extra badges and a shot",
-   "views": 144,
+   "views": 146,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 23959,
-   "engagement_rate": 1.39
+   "avg_watch_ms": 23802,
+   "engagement_rate": 1.37
   },
   {
    "post_id": "6b21d6426b45c4ecd4162343",
@@ -1934,14 +1982,14 @@
    "series": "Resident Evil",
    "published": "2026-11-21",
    "hook": "Lady Dimitrescu went so viral in January 2021 that Capcom's art director had to post her o",
-   "views": 1286,
+   "views": 1287,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 14345,
+   "avg_watch_ms": 14334,
    "engagement_rate": 0.39
   },
   {
@@ -2414,7 +2462,7 @@
    "series": "Other",
    "published": "2026-11-11",
    "hook": "",
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3086,7 +3134,7 @@
    "series": "Other",
    "published": "2026-10-30",
    "hook": "The first Grand Theft Auto began as a cops and robbers game called Race 'n' Chase, and pub",
-   "views": 146,
+   "views": 148,
    "likes": 3,
    "comments": 0,
    "shares": 0,
@@ -3118,7 +3166,7 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1058,
+   "views": 1065,
    "likes": 16,
    "comments": 0,
    "shares": 2,
@@ -3198,7 +3246,7 @@
    "series": "Other",
    "published": "2026-10-29",
    "hook": "Two weeks after four people stole the show with No Man's Sky at the 2013 VGX awards, a flo",
-   "views": 166,
+   "views": 167,
    "likes": 2,
    "comments": 0,
    "shares": 0,
@@ -3444,8 +3492,8 @@
    "shares": 0,
    "saves": 1,
    "follows": 0,
-   "completion": 0.0417,
-   "avg_watch_ms": 12330,
+   "completion": 0.0385,
+   "avg_watch_ms": 11380,
    "engagement_rate": 4.35
   },
   {
@@ -3662,7 +3710,7 @@
    "series": "Fire Emblem",
    "published": "2026-10-24",
    "hook": "The original Fire Emblem launched on the Famicom in April 1990 and did not get an official",
-   "views": 337,
+   "views": 339,
    "likes": 9,
    "comments": 0,
    "shares": 0,
@@ -3726,15 +3774,15 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 392,
+   "views": 394,
    "likes": 13,
    "comments": 1,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0394,
-   "avg_watch_ms": 20900,
-   "engagement_rate": 4.06
+   "completion": 0.0384,
+   "avg_watch_ms": 20490,
+   "engagement_rate": 3.92
   },
   {
    "post_id": "6adcd60dc67f18dfbce3f748",
