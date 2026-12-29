@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-28T10:19:33+00:00",
+ "generated": "2026-12-29T10:19:59+00:00",
  "followers": {
   "instagram": 28,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 167,
  "series": {
-  "Fire Emblem": {
-   "posts": 3,
-   "median_views": 339,
-   "mean_views": 430,
-   "engagement_per_view": 0.0254,
-   "avg_watch_s": 13.3,
-   "follows": 0,
-   "ig_median_views": 787,
-   "yt_posts": 3,
-   "yt_median_views": 32
+  "OSRS": {
+   "posts": 4,
+   "median_views": 303,
+   "mean_views": 297,
+   "engagement_per_view": 0.0364,
+   "avg_watch_s": 18.2,
+   "follows": 1,
+   "ig_median_views": 715,
+   "yt_posts": 4,
+   "yt_median_views": 143
   },
   "Other": {
    "posts": 16,
@@ -27,6 +27,28 @@
    "ig_median_views": 135,
    "yt_posts": 12,
    "yt_median_views": 31
+  },
+  "Zelda": {
+   "posts": 4,
+   "median_views": 296,
+   "mean_views": 292,
+   "engagement_per_view": 0.0325,
+   "avg_watch_s": 11.2,
+   "follows": 0,
+   "ig_median_views": 1165,
+   "yt_posts": 4,
+   "yt_median_views": 122
+  },
+  "Fire Emblem": {
+   "posts": 3,
+   "median_views": 339,
+   "mean_views": 430,
+   "engagement_per_view": 0.0254,
+   "avg_watch_s": 13.3,
+   "follows": 0,
+   "ig_median_views": 988,
+   "yt_posts": 3,
+   "yt_median_views": 32
   },
   "Final Fantasy": {
    "posts": 6,
@@ -71,28 +93,6 @@
    "ig_median_views": 1148,
    "yt_posts": 8,
    "yt_median_views": 50
-  },
-  "OSRS": {
-   "posts": 4,
-   "median_views": 303,
-   "mean_views": 296,
-   "engagement_per_view": 0.0364,
-   "avg_watch_s": 18.2,
-   "follows": 1,
-   "ig_median_views": 1132,
-   "yt_posts": 4,
-   "yt_median_views": 143
-  },
-  "Zelda": {
-   "posts": 4,
-   "median_views": 296,
-   "mean_views": 292,
-   "engagement_per_view": 0.0325,
-   "avg_watch_s": 11.2,
-   "follows": 0,
-   "ig_median_views": 1178,
-   "yt_posts": 4,
-   "yt_median_views": 122
   }
  },
  "weights": {
@@ -115,26 +115,74 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4141v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1068v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Top hooks: 4142v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1071v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
   "Weakest hooks: 35v  | 32v  | 25v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
+  {
+   "post_id": "6b33284c5f47b912217c5b68",
+   "platform": "instagram",
+   "series": "OSRS",
+   "published": "2026-12-29",
+   "hook": "Between 2009 and 2015 Jagex cancelled MechScape at a cost of tens of millions of pounds, s",
+   "views": 123,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 14776,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b32eb818621fb192e87fcad",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-28",
+   "hook": "Before Sonic launched in 1991, Sega artist Naoto Ohshima took his sketches to Central Park",
+   "views": 114,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 11432,
+   "engagement_rate": 0.88
+  },
+  {
+   "post_id": "6b32a547406ccbd5c9e55e19",
+   "platform": "instagram",
+   "series": "Zelda",
+   "published": "2026-12-28",
+   "hook": "In November 1998 Ocarina of Time became the first game in Famitsu's 12-year history to sco",
+   "views": 1128,
+   "likes": 12,
+   "comments": 0,
+   "shares": 14,
+   "saves": 4,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 22487,
+   "engagement_rate": 2.66
+  },
   {
    "post_id": "6b31bc73e5c52eef6afc942d",
    "platform": "instagram",
    "series": "Fire Emblem",
    "published": "2026-12-28",
    "hook": "In April 1990 the first Fire Emblem hit the Famicom, got low review scores, and barely sol",
-   "views": 736,
-   "likes": 15,
+   "views": 1139,
+   "likes": 22,
    "comments": 0,
-   "shares": 0,
-   "saves": 2,
+   "shares": 3,
+   "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 13873,
-   "engagement_rate": 2.31
+   "avg_watch_ms": 14502,
+   "engagement_rate": 2.46
   },
   {
    "post_id": "6b318414827a35af7e7ff648",
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-12-27",
    "hook": "Lara Croft started out as a South American adventurer named Laura Cruz, and about six peop",
-   "views": 128,
+   "views": 129,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 8555,
-   "engagement_rate": 1.56
+   "avg_watch_ms": 8495,
+   "engagement_rate": 1.55
   },
   {
    "post_id": "6b314fab378469fa1c578682",
@@ -158,7 +206,7 @@
    "series": "Final Fantasy",
    "published": "2026-12-27",
    "hook": "In 1995 the director of Tactics Ogre walked out of Quest and into Square, and two years la",
-   "views": 124,
+   "views": 126,
    "likes": 2,
    "comments": 0,
    "shares": 1,
@@ -166,7 +214,7 @@
    "follows": 0,
    "completion": 0,
    "avg_watch_ms": 6041,
-   "engagement_rate": 2.42
+   "engagement_rate": 2.38
   },
   {
    "post_id": "6b3072f89ff8a14a9609e008",
@@ -174,14 +222,14 @@
    "series": "WoW",
    "published": "2026-12-27",
    "hook": "By January 2014 World of Warcraft had 100 million accounts and 500 million characters acro",
-   "views": 145,
+   "views": 147,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 26100,
+   "avg_watch_ms": 26086,
    "engagement_rate": 0
   },
   {
@@ -238,14 +286,14 @@
    "series": "WoW",
    "published": "2026-12-25",
    "hook": "Battle.net went live with Diablo at the end of 1996, free, while a rival service charged a",
-   "views": 1208,
+   "views": 1212,
    "likes": 14,
    "comments": 1,
    "shares": 1,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 18111,
+   "avg_watch_ms": 18121,
    "engagement_rate": 1.57
   },
   {
@@ -462,14 +510,14 @@
    "series": "Final Fantasy",
    "published": "2026-12-21",
    "hook": "At E3 2005 Square Enix showed Final Fantasy VII's opening rebuilt on PlayStation 3, then s",
-   "views": 1262,
+   "views": 1264,
    "likes": 27,
    "comments": 0,
    "shares": 1,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17913,
+   "avg_watch_ms": 17958,
    "engagement_rate": 2.61
   },
   {
@@ -533,7 +581,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 7685,
+   "avg_watch_ms": 7649,
    "engagement_rate": 0
   },
   {
@@ -750,14 +798,14 @@
    "series": "Fire Emblem",
    "published": "2026-12-15",
    "hook": "In 1997 Nintendo broadcast four Fire Emblem episodes by satellite to the Super Famicom, wi",
-   "views": 1266,
+   "views": 1267,
    "likes": 45,
    "comments": 0,
    "shares": 8,
    "saves": 13,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 16374,
+   "avg_watch_ms": 16360,
    "engagement_rate": 5.21
   },
   {
@@ -3054,7 +3102,7 @@
    "series": "OSRS",
    "published": "2026-11-01",
    "hook": "On October 25, 2011 Jagex flipped on a new bot detector, banned about 1.5 million RuneScap",
-   "views": 322,
+   "views": 323,
    "likes": 9,
    "comments": 0,
    "shares": 0,
@@ -3188,9 +3236,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0426,
-   "avg_watch_ms": 6620,
-   "engagement_rate": 2.19
+   "completion": 0.0425,
+   "avg_watch_ms": 6600,
+   "engagement_rate": 2.17
   },
   {
    "post_id": "6ae50902604760eba927faaa",
@@ -3214,15 +3262,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1068,
+   "views": 1071,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0803,
+   "completion": 0.0809,
    "avg_watch_ms": 23940,
-   "engagement_rate": 1.81
+   "engagement_rate": 1.8
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -3701,7 +3749,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0.023,
-   "avg_watch_ms": 9570,
+   "avg_watch_ms": 9550,
    "engagement_rate": 2.21
   },
   {
@@ -3765,8 +3813,8 @@
    "saves": 2,
    "follows": 0,
    "completion": 0.0115,
-   "avg_watch_ms": 7840,
-   "engagement_rate": 3.63
+   "avg_watch_ms": 7800,
+   "engagement_rate": 3.62
   },
   {
    "post_id": "6add46379fe4f7b81da38a83",
@@ -3790,14 +3838,14 @@
    "series": "Other",
    "published": "2026-10-24",
    "hook": "Shigeru Miyamoto spent more than ten years on one idea: an island everyone would recognize",
-   "views": 150,
+   "views": 151,
    "likes": 2,
    "comments": 0,
    "shares": 3,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 5310,
+   "avg_watch_ms": 5420,
    "engagement_rate": 4.31
   },
   {
@@ -3822,15 +3870,15 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 394,
+   "views": 395,
    "likes": 13,
    "comments": 1,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0379,
-   "avg_watch_ms": 20270,
-   "engagement_rate": 3.92
+   "completion": 0.0377,
+   "avg_watch_ms": 20180,
+   "engagement_rate": 3.89
   },
   {
    "post_id": "6adcd60dc67f18dfbce3f748",
@@ -3950,7 +3998,7 @@
    "series": "WoW",
    "published": "2026-10-22",
    "hook": "In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f",
-   "views": 4141,
+   "views": 4142,
    "likes": 87,
    "comments": 6,
    "shares": 22,
