@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-29T10:19:59+00:00",
+ "generated": "2026-12-30T10:11:36+00:00",
  "followers": {
   "instagram": 28,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 167,
  "series": {
+  "Final Fantasy": {
+   "posts": 6,
+   "median_views": 281,
+   "mean_views": 302,
+   "engagement_per_view": 0.0432,
+   "avg_watch_s": 13.3,
+   "follows": 0,
+   "ig_median_views": 1101,
+   "yt_posts": 4,
+   "yt_median_views": 600
+  },
+  "Resident Evil": {
+   "posts": 1,
+   "median_views": 457,
+   "mean_views": 457,
+   "engagement_per_view": 0.046,
+   "avg_watch_s": 14.6,
+   "follows": 0,
+   "ig_median_views": 1132,
+   "yt_posts": 8,
+   "yt_median_views": 50
+  },
+  "Kingdom Hearts": {
+   "posts": 2,
+   "median_views": 231,
+   "mean_views": 231,
+   "engagement_per_view": 0.0645,
+   "avg_watch_s": 14.0,
+   "follows": 0,
+   "ig_median_views": 126,
+   "yt_posts": 5,
+   "yt_median_views": 58
+  },
   "OSRS": {
    "posts": 4,
    "median_views": 303,
@@ -21,7 +54,7 @@
    "posts": 16,
    "median_views": 107,
    "mean_views": 124,
-   "engagement_per_view": 0.0745,
+   "engagement_per_view": 0.0744,
    "avg_watch_s": 7.4,
    "follows": 3,
    "ig_median_views": 135,
@@ -50,49 +83,16 @@
    "yt_posts": 3,
    "yt_median_views": 32
   },
-  "Final Fantasy": {
-   "posts": 6,
-   "median_views": 281,
-   "mean_views": 302,
-   "engagement_per_view": 0.0432,
-   "avg_watch_s": 13.3,
-   "follows": 0,
-   "ig_median_views": 1106,
-   "yt_posts": 4,
-   "yt_median_views": 600
-  },
   "WoW": {
    "posts": 11,
    "median_views": 328,
-   "mean_views": 658,
+   "mean_views": 659,
    "engagement_per_view": 0.0389,
    "avg_watch_s": 17.6,
    "follows": 2,
    "ig_median_views": 1185,
    "yt_posts": 10,
    "yt_median_views": 234
-  },
-  "Kingdom Hearts": {
-   "posts": 2,
-   "median_views": 231,
-   "mean_views": 231,
-   "engagement_per_view": 0.0645,
-   "avg_watch_s": 14.0,
-   "follows": 0,
-   "ig_median_views": 130,
-   "yt_posts": 5,
-   "yt_median_views": 58
-  },
-  "Resident Evil": {
-   "posts": 1,
-   "median_views": 457,
-   "mean_views": 457,
-   "engagement_per_view": 0.046,
-   "avg_watch_s": 14.6,
-   "follows": 0,
-   "ig_median_views": 1148,
-   "yt_posts": 8,
-   "yt_median_views": 50
   }
  },
  "weights": {
@@ -115,25 +115,73 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Kingdom Hearts 16%, Zelda 16%, Fire Emblem 16%, Resident Evil 5%",
-  "Top hooks: 4142v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1071v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Top hooks: 4142v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1075v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
   "Weakest hooks: 35v  | 32v  | 25v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
   {
-   "post_id": "6b33284c5f47b912217c5b68",
+   "post_id": "6b3474efc52334e9586111e9",
    "platform": "instagram",
-   "series": "OSRS",
+   "series": "Final Fantasy",
+   "published": "2026-12-30",
+   "hook": "In March 2003 Square shipped 1.8 million copies of Final Fantasy X-2 on its first day in J",
+   "views": 451,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "saves": 2,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 11855,
+   "engagement_rate": 1.55
+  },
+  {
+   "post_id": "6b343e29577778d5e6564c5c",
+   "platform": "instagram",
+   "series": "Resident Evil",
    "published": "2026-12-29",
-   "hook": "Between 2009 and 2015 Jagex cancelled MechScape at a cost of tens of millions of pounds, s",
-   "views": 123,
+   "hook": "In February 2010 Resident Evil 5's five dollar Lost in Nightmares chapter sent Chris and J",
+   "views": 120,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 14776,
+   "avg_watch_ms": 13013,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b34075b0700bdf935db9e8a",
+   "platform": "instagram",
+   "series": "Kingdom Hearts",
+   "published": "2026-12-29",
+   "hook": "In 2009 Square Enix released Kingdom Hearts coded in episodes on Japanese mobile phones, a",
+   "views": 115,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 10256,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b33284c5f47b912217c5b68",
+   "platform": "instagram",
+   "series": "OSRS",
+   "published": "2026-12-29",
+   "hook": "Between 2009 and 2015 Jagex cancelled MechScape at a cost of tens of millions of pounds, s",
+   "views": 124,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 14658,
    "engagement_rate": 0
   },
   {
@@ -142,15 +190,15 @@
    "series": "Other",
    "published": "2026-12-28",
    "hook": "Before Sonic launched in 1991, Sega artist Naoto Ohshima took his sketches to Central Park",
-   "views": 114,
+   "views": 115,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 11432,
-   "engagement_rate": 0.88
+   "avg_watch_ms": 11342,
+   "engagement_rate": 0.87
   },
   {
    "post_id": "6b32a547406ccbd5c9e55e19",
@@ -158,15 +206,15 @@
    "series": "Zelda",
    "published": "2026-12-28",
    "hook": "In November 1998 Ocarina of Time became the first game in Famitsu's 12-year history to sco",
-   "views": 1128,
+   "views": 1151,
    "likes": 12,
    "comments": 0,
    "shares": 14,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 22487,
-   "engagement_rate": 2.66
+   "avg_watch_ms": 25365,
+   "engagement_rate": 2.61
   },
   {
    "post_id": "6b31bc73e5c52eef6afc942d",
@@ -190,15 +238,15 @@
    "series": "Other",
    "published": "2026-12-27",
    "hook": "Lara Croft started out as a South American adventurer named Laura Cruz, and about six peop",
-   "views": 129,
+   "views": 130,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 8495,
-   "engagement_rate": 1.55
+   "avg_watch_ms": 8456,
+   "engagement_rate": 1.54
   },
   {
    "post_id": "6b314fab378469fa1c578682",
@@ -206,15 +254,15 @@
    "series": "Final Fantasy",
    "published": "2026-12-27",
    "hook": "In 1995 the director of Tactics Ogre walked out of Quest and into Square, and two years la",
-   "views": 126,
+   "views": 127,
    "likes": 2,
    "comments": 0,
    "shares": 1,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 6041,
-   "engagement_rate": 2.38
+   "avg_watch_ms": 5999,
+   "engagement_rate": 2.36
   },
   {
    "post_id": "6b3072f89ff8a14a9609e008",
@@ -238,14 +286,14 @@
    "series": "Other",
    "published": "2026-12-26",
    "hook": "Harvest Moon and Story of Seasons are the same series. Natsume owns the Harvest Moon name,",
-   "views": 110,
+   "views": 112,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 4480,
+   "avg_watch_ms": 4524,
    "engagement_rate": 0
   },
   {
@@ -286,14 +334,14 @@
    "series": "WoW",
    "published": "2026-12-25",
    "hook": "Battle.net went live with Diablo at the end of 1996, free, while a rival service charged a",
-   "views": 1212,
+   "views": 1213,
    "likes": 14,
    "comments": 1,
    "shares": 1,
    "saves": 3,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 18121,
+   "avg_watch_ms": 18105,
    "engagement_rate": 1.57
   },
   {
@@ -366,15 +414,15 @@
    "series": "Final Fantasy",
    "published": "2026-12-24",
    "hook": "In February 2017 Guinness gave Final Fantasy XIV three world records at once: 384 original",
-   "views": 131,
+   "views": 132,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 9966,
-   "engagement_rate": 1.53
+   "avg_watch_ms": 9895,
+   "engagement_rate": 1.52
   },
   {
    "post_id": "6b2c2f0efc24e93707d7697b",
@@ -398,14 +446,14 @@
    "series": "WoW",
    "published": "2026-12-23",
    "hook": "On October 13, 2020, Blizzard cut every level 120 WoW character down to level 50 in a sing",
-   "views": 1400,
+   "views": 1401,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 19560,
+   "avg_watch_ms": 19547,
    "engagement_rate": 0.43
   },
   {
@@ -414,14 +462,14 @@
    "series": "Kingdom Hearts",
    "published": "2026-12-23",
    "hook": "When Kingdom Hearts HD 1.5 ReMIX hit PS3 in 2013, 358/2 Days wasn't playable at all: Squar",
-   "views": 111,
+   "views": 112,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 7886,
+   "avg_watch_ms": 7819,
    "engagement_rate": 0
   },
   {
@@ -2239,14 +2287,14 @@
    "published": "2026-11-17",
    "hook": "Riot announced its first game on October 7, 2008 as League of Legends: Clash of Fates. The",
    "views": 1303,
-   "likes": 11,
+   "likes": 10,
    "comments": 0,
    "shares": 0,
    "saves": 2,
    "follows": 0,
    "completion": 0,
    "avg_watch_ms": 27169,
-   "engagement_rate": 1
+   "engagement_rate": 0.92
   },
   {
    "post_id": "6afc935c0f4dea4458358ce8",
@@ -2814,14 +2862,14 @@
    "series": "Fire Emblem",
    "published": "2026-11-06",
    "hook": "In 2013 Nintendo announced a Fire Emblem and Shin Megami Tensei crossover, then it vanishe",
-   "views": 1293,
+   "views": 1295,
    "likes": 20,
    "comments": 1,
    "shares": 4,
    "saves": 7,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 12825,
+   "avg_watch_ms": 12809,
    "engagement_rate": 2.47
   },
   {
@@ -3262,15 +3310,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1071,
+   "views": 1075,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0809,
-   "avg_watch_ms": 23940,
-   "engagement_rate": 1.8
+   "completion": 0.0807,
+   "avg_watch_ms": 23970,
+   "engagement_rate": 1.79
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -3838,7 +3886,7 @@
    "series": "Other",
    "published": "2026-10-24",
    "hook": "Shigeru Miyamoto spent more than ten years on one idea: an island everyone would recognize",
-   "views": 151,
+   "views": 153,
    "likes": 2,
    "comments": 0,
    "shares": 3,
@@ -3876,8 +3924,8 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0377,
-   "avg_watch_ms": 20180,
+   "completion": 0.0376,
+   "avg_watch_ms": 20130,
    "engagement_rate": 3.89
   },
   {
@@ -4005,7 +4053,7 @@
    "saves": 7,
    "follows": 0,
    "completion": 0.0651,
-   "avg_watch_ms": 27620,
+   "avg_watch_ms": 27610,
    "engagement_rate": 3.16
   },
   {
