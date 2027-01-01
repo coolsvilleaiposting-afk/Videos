@@ -1,11 +1,44 @@
 {
- "generated": "2026-12-31T10:21:20+00:00",
+ "generated": "2027-01-01T10:22:03+00:00",
  "followers": {
   "instagram": 28,
   "tiktok": 20
  },
  "channel_median_tiktok_views": 167,
  "series": {
+  "Resident Evil": {
+   "posts": 1,
+   "median_views": 457,
+   "mean_views": 457,
+   "engagement_per_view": 0.046,
+   "avg_watch_s": 14.6,
+   "follows": 0,
+   "ig_median_views": 1117,
+   "yt_posts": 6,
+   "yt_median_views": 46
+  },
+  "Other": {
+   "posts": 16,
+   "median_views": 107,
+   "mean_views": 124,
+   "engagement_per_view": 0.0744,
+   "avg_watch_s": 7.4,
+   "follows": 3,
+   "ig_median_views": 135,
+   "yt_posts": 15,
+   "yt_median_views": 27
+  },
+  "Zelda": {
+   "posts": 4,
+   "median_views": 296,
+   "mean_views": 293,
+   "engagement_per_view": 0.0324,
+   "avg_watch_s": 11.2,
+   "follows": 0,
+   "ig_median_views": 1152,
+   "yt_posts": 6,
+   "yt_median_views": 122
+  },
   "Fire Emblem": {
    "posts": 3,
    "median_views": 339,
@@ -16,17 +49,6 @@
    "ig_median_views": 838,
    "yt_posts": 3,
    "yt_median_views": 33
-  },
-  "Other": {
-   "posts": 16,
-   "median_views": 107,
-   "mean_views": 124,
-   "engagement_per_view": 0.0744,
-   "avg_watch_s": 7.4,
-   "follows": 3,
-   "ig_median_views": 134,
-   "yt_posts": 15,
-   "yt_median_views": 27
   },
   "WoW": {
    "posts": 11,
@@ -50,23 +72,12 @@
    "yt_posts": 4,
    "yt_median_views": 601
   },
-  "Resident Evil": {
-   "posts": 1,
-   "median_views": 457,
-   "mean_views": 457,
-   "engagement_per_view": 0.046,
-   "avg_watch_s": 14.6,
-   "follows": 0,
-   "ig_median_views": 1132,
-   "yt_posts": 6,
-   "yt_median_views": 46
-  },
   "Kingdom Hearts": {
    "posts": 2,
    "median_views": 232,
    "mean_views": 232,
    "engagement_per_view": 0.0641,
-   "avg_watch_s": 14.0,
+   "avg_watch_s": 14.1,
    "follows": 0,
    "ig_median_views": 126,
    "yt_posts": 5,
@@ -82,24 +93,13 @@
    "ig_median_views": 715,
    "yt_posts": 4,
    "yt_median_views": 208
-  },
-  "Zelda": {
-   "posts": 4,
-   "median_views": 296,
-   "mean_views": 293,
-   "engagement_per_view": 0.0324,
-   "avg_watch_s": 11.2,
-   "follows": 0,
-   "ig_median_views": 1165,
-   "yt_posts": 6,
-   "yt_median_views": 122
   }
  },
  "weights": {
   "WoW": 3.0,
   "OSRS": 3.0,
   "Final Fantasy": 3.0,
-  "Kingdom Hearts": 2.89,
+  "Kingdom Hearts": 2.9,
   "Zelda": 3.0,
   "Fire Emblem": 3.0,
   "Resident Evil": 1.0
@@ -115,25 +115,73 @@
  },
  "lessons": [
   "Series ranked by weight: WoW 16%, OSRS 16%, Final Fantasy 16%, Zelda 16%, Fire Emblem 16%, Kingdom Hearts 15%, Resident Evil 5%",
-  "Top hooks: 4142v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1076v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
+  "Top hooks: 4142v In the 2004 beta WoW cut your XP to 50 percent after a couple of hours, and testers were f | 1079v In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t | 815v Shouzou Kaga made the first five Fire Emblem games, then left and built a PlayStation riva",
   "Weakest hooks: 35v  | 32v  | 25v In 2016 Blizzard shut down Nostalrius, a fan-run vanilla WoW server with over 800,000 acco",
   "Best completion: 8% In October 2008 Blizzard turned Stormwind into a z | 7% Final Fantasy VII started life as a Super Nintendo | 7% #gaminghistory #didyouknow #runescape #millennial "
  ],
  "posts": [
   {
-   "post_id": "6b35b3d2630704f8e7818fc4",
+   "post_id": "6b370222585b6097607f622e",
    "platform": "instagram",
-   "series": "Fire Emblem",
-   "published": "2026-12-31",
-   "hook": "Yusuke Kozaki, the artist who drew Chrom and Lucina for Fire Emblem Awakening in 2012, als",
-   "views": 122,
+   "series": "Resident Evil",
+   "published": "2027-01-01",
+   "hook": "The 2002 Resident Evil remake sold 1.35 million on GameCube. Its 2015 HD version became Ca",
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 5126,
+   "avg_watch_ms": 13602,
+   "engagement_rate": 0
+  },
+  {
+   "post_id": "6b36cc8afe4e5a58b73608dc",
+   "platform": "instagram",
+   "series": "Other",
+   "published": "2026-12-31",
+   "hook": "The 1987 Street Fighter cabinet had two pressure pads you punched instead of buttons, and ",
+   "views": 1094,
+   "likes": 8,
+   "comments": 2,
+   "shares": 0,
+   "saves": 1,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 18760,
+   "engagement_rate": 1.01
+  },
+  {
+   "post_id": "6b369624d700a584b60638f6",
+   "platform": "instagram",
+   "series": "Zelda",
+   "published": "2026-12-31",
+   "hook": "Tingle has starred in four games of his own since Majora's Mask, and only one of them ever",
+   "views": 412,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 13035,
+   "engagement_rate": 1.21
+  },
+  {
+   "post_id": "6b35b3d2630704f8e7818fc4",
+   "platform": "instagram",
+   "series": "Fire Emblem",
+   "published": "2026-12-31",
+   "hook": "Yusuke Kozaki, the artist who drew Chrom and Lucina for Fire Emblem Awakening in 2012, als",
+   "views": 125,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "completion": 0,
+   "avg_watch_ms": 5014,
    "engagement_rate": 0
   },
   {
@@ -142,14 +190,14 @@
    "series": "Other",
    "published": "2026-12-30",
    "hook": "In 2022 Silent Hill artist Masahiro Ito told fans the white dots falling through the 1999 ",
-   "views": 117,
+   "views": 118,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 8940,
+   "avg_watch_ms": 8857,
    "engagement_rate": 0
   },
   {
@@ -158,7 +206,7 @@
    "series": "WoW",
    "published": "2026-12-30",
    "hook": "In September 1999 Blizzard unveiled Warcraft 3 in London as a 'role-playing strategy' game",
-   "views": 126,
+   "views": 127,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -222,14 +270,14 @@
    "series": "OSRS",
    "published": "2026-12-29",
    "hook": "Between 2009 and 2015 Jagex cancelled MechScape at a cost of tens of millions of pounds, s",
-   "views": 124,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 14658,
+   "avg_watch_ms": 14550,
    "engagement_rate": 0
   },
   {
@@ -606,14 +654,14 @@
    "series": "Final Fantasy",
    "published": "2026-12-21",
    "hook": "At E3 2005 Square Enix showed Final Fantasy VII's opening rebuilt on PlayStation 3, then s",
-   "views": 1264,
+   "views": 1265,
    "likes": 27,
    "comments": 0,
    "shares": 1,
    "saves": 5,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17958,
+   "avg_watch_ms": 17945,
    "engagement_rate": 2.61
   },
   {
@@ -1518,14 +1566,14 @@
    "series": "Kingdom Hearts",
    "published": "2026-12-02",
    "hook": "In 2015 Sora topped Nintendo's worldwide Smash Ballot, but Sakurai says the deal only happ",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 17297,
+   "avg_watch_ms": 14502,
    "engagement_rate": 0
   },
   {
@@ -1982,14 +2030,14 @@
    "series": "WoW",
    "published": "2026-11-24",
    "hook": "On May 11, 2005 a guild called Pals for Life uploaded a WoW raid clip where Leeroy Jenkins",
-   "views": 1305,
+   "views": 1307,
    "likes": 19,
    "comments": 0,
    "shares": 4,
    "saves": 4,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 28674,
+   "avg_watch_ms": 28653,
    "engagement_rate": 2.07
   },
   {
@@ -2174,14 +2222,14 @@
    "series": "Resident Evil",
    "published": "2026-11-21",
    "hook": "Lady Dimitrescu went so viral in January 2021 that Capcom's art director had to post her o",
-   "views": 1287,
+   "views": 1288,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 14334,
+   "avg_watch_ms": 14323,
    "engagement_rate": 0.39
   },
   {
@@ -3198,15 +3246,15 @@
    "series": "OSRS",
    "published": "2026-11-01",
    "hook": "On October 25, 2011 Jagex flipped on a new bot detector, banned about 1.5 million RuneScap",
-   "views": 324,
+   "views": 325,
    "likes": 9,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 1,
-   "completion": 0.0452,
-   "avg_watch_ms": 14830,
-   "engagement_rate": 3.11
+   "completion": 0.045,
+   "avg_watch_ms": 14800,
+   "engagement_rate": 3.1
   },
   {
    "post_id": "6ae687b60da2bf5c5a193e24",
@@ -3262,15 +3310,15 @@
    "series": "Zelda",
    "published": "2026-10-31",
    "hook": "Link's Awakening, the first handheld Zelda, began in the early nineties as one Nintendo pr",
-   "views": 121,
+   "views": 122,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0328,
-   "avg_watch_ms": 9200,
-   "engagement_rate": 1.92
+   "completion": 0.0325,
+   "avg_watch_ms": 9150,
+   "engagement_rate": 1.9
   },
   {
    "post_id": "6ae607606bea4ee1dd494987",
@@ -3300,9 +3348,9 @@
    "shares": 0,
    "saves": 2,
    "follows": 0,
-   "completion": 0.0233,
-   "avg_watch_ms": 8120,
-   "engagement_rate": 7.28
+   "completion": 0.0231,
+   "avg_watch_ms": 8080,
+   "engagement_rate": 7.24
   },
   {
    "post_id": "6ae53381604760eba92ecea2",
@@ -3358,15 +3406,15 @@
    "series": "WoW",
    "published": "2026-10-30",
    "hook": "In October 2008 Blizzard turned Stormwind into a zombie outbreak on purpose, then pulled t",
-   "views": 1076,
+   "views": 1079,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0815,
-   "avg_watch_ms": 23990,
-   "engagement_rate": 1.79
+   "completion": 0.0812,
+   "avg_watch_ms": 23960,
+   "engagement_rate": 1.78
   },
   {
    "post_id": "6ae4b4498b41d88745c9c16c",
@@ -3412,9 +3460,9 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.04,
-   "avg_watch_ms": 7320,
-   "engagement_rate": 4.76
+   "completion": 0.0392,
+   "avg_watch_ms": 7470,
+   "engagement_rate": 4.65
   },
   {
    "post_id": "6ae3d798156b40fac105ec2e",
@@ -3941,7 +3989,7 @@
    "saves": 0,
    "follows": 0,
    "completion": 0,
-   "avg_watch_ms": 5410,
+   "avg_watch_ms": 5380,
    "engagement_rate": 4.31
   },
   {
@@ -3966,7 +4014,7 @@
    "series": "WoW",
    "published": "2026-10-24",
    "hook": "In 2007 Mr. T told TV audiences he played a Night Elf Mohawk, a class that did not exist. ",
-   "views": 395,
+   "views": 396,
    "likes": 13,
    "comments": 1,
    "shares": 0,
@@ -4324,8 +4372,8 @@
    "shares": 0,
    "saves": 0,
    "follows": 0,
-   "completion": 0.0192,
-   "avg_watch_ms": 14020,
+   "completion": 0.0191,
+   "avg_watch_ms": 13970,
    "engagement_rate": 3.86
   },
   {
@@ -4341,8 +4389,8 @@
    "saves": 1,
    "follows": 0,
    "completion": 0.0178,
-   "avg_watch_ms": 11540,
-   "engagement_rate": 4.05
+   "avg_watch_ms": 11510,
+   "engagement_rate": 4.04
   },
   {
    "post_id": "6ad7df3d554c3ac405ea55fc",
